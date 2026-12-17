@@ -1,0 +1,96 @@
+# Pengantar & Ringkasan Cepat {.unnumbered}
+
+- **No. Dokumen:** `CPS-OPR-MP-SOP-603`
+- **Revisi:** `01` (Tanggal efektif: 28 Mei 2020; Rev. `00`: 5 Mei 2015)
+- **Penerbit:** PT Cirebon Power Services (Operation / Management Procedure — *Prepared by* Unit Controller, *Checked by* Daily Shift Leader, Operation Supervisor, Operation Manager, *Reviewed by* Operation Director & Deputy Plant Manager, *Approved by* President Director)
+- **Sumber Terjemahan:** `cps-opr-mp-sop-603-ptw-rules.md` (hasil OCR 72 halaman dari PDF asli; baris-baris yang terpotong OCR telah diverifikasi ulang secara visual terhadap halaman PDF sumbernya)
+
+::: {.callout-note title="Panduan Membaca & Konvensi Terjemahan"}
+1. **Peran & Istilah Baku Tetap Bahasa Inggris:** Seluruh peran *Safety Persons* (`Competent Person`, `Authorised Person`, `Senior Authorised Person`, `Control Person`, `Selected Person`, `Nominated Supervisor`, `Nominated Engineer`), `Working Party`, nama dokumen (`LWC`, `PTW`, `PTW-ROMP`, `SFT`, `SPRS`, `Transfer Record`, `Verbal Instruction`), perangkat penguncian (`Key Safe`, `Key Safe Key`, `Safety Key`, `Control Key`, `Card Safe`, `Caution Notice`, `Danger Notice`), dan istilah teknis inti (`Plant`, `Apparatus`, `Safety from the System`, `General Safety`, `Safety Distance`, `Primary/Portable/Drain Earth`, `Immediate/Personal Supervision`, `Isolated`, `Locked`, `Vented`, `Purged`, `Clearance`, `Cancellation`, `Consent`) dipertahankan dalam bahasa Inggris agar tidak terjadi salah kaprah di lapangan.
+2. **Penandaan Tingkat Kewajiban Hukum (`shall` 3-Level):** Hanya 3 tingkatan kewajiban resmi dari Bab 4 (`shall`) beserta bentuk larangan/pembatasannya yang diberi penanda bahasa Inggris dalam kurung agar menonjol secara hukum:
+   - **`wajib (shall)`** — kewajiban mutlak, tanpa diskresi dan tanpa pertimbangan pengecualian *(termasuk bentuk larangan/pembatasan: `dilarang (shall not)`, `tidak boleh sekali pun (shall never)`, `hanya boleh (shall only)`, `tidak boleh ada (shall not be in force)`)*.
+   - **`wajib, sepanjang memungkinkan secara teknis (shall, where practicable)`** — jika secara ilmu/teknologi saat ini dapat dicapai, kewajiban tetap harus dipenuhi; **tidak boleh** dihindari karena alasan sulit, merepotkan, atau biaya.
+   - **`wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)`** — boleh menimbang keseimbangan antara besarnya risiko di satu sisi dengan biaya, waktu, kerepotan, atau upaya untuk mencegah risiko di sisi lain.
+   - Kata bantu biasa seperti *must*, *should*, dan *may* diterjemahkan langsung ke bahasa Indonesia yang natural (*harus*, *sebaiknya*, *dapat/boleh*) tanpa penanda kurung Inggris.
+3. **Catatan Ketidakkonsistenan Sumber Asli:** Beberapa salah ketik penomoran di dalam dokumen PDF asli (mis. kode lampiran `SOP-602` pada Daftar Isi vs `SOP-603` pada formulir, atau rujukan silang ayat tertentu) tetap dipertahankan sesuai aslinya dan diberi keterangan `[Catatan: ...]`.
+:::
+
+---
+
+## Ringkasan Cepat (*Cheat Sheet* Operasional)
+
+### 1. Peran 7 *Safety Persons*
+
+| Peran | Fungsi di Sistem PTW | Tanggung Jawab Inti |
+|---|---|---|
+| **`Control Person`** | *Safety Co-ordination* | Menyetujui pelepasan (*release*) `Plant`/`Apparatus`, mengoordinasi isolasi H.V. multi-sumber, dan bertindak sebagai *Safety Co-ordinator* pada batas interkoneksi **PLN**. |
+| **`Senior Authorised Person (SAP)`** | *Making Safe / Restoration* | Menyiapkan, menerbitkan (*issue*), mengawasi transfer (`Personal Supervision`), menangguhkan (*suspend*), dan membatalkan (*cancel*) `Safety Document`; mengunci `Key Safe` memakai `Control Key`. |
+| **`Authorised Person (AP)`** | *Making Safe / Restoration* | Melaksanakan pengamanan fisik di lapangan (switching, isolasi, `Primary Earth`, isi `SPRS`) sesuai instruksi `SAP`/`Control Person` (serta menerima/membersihkan `SFT` menurut pasal `7.5.5.6`). |
+| **`Competent Person (CP)`** | *Work* (Pelaksana) | Menerima `Safety Document` / `Verbal Instruction`, memimpin `Working Party`, menjaga keselamatan selama kerja, serta melakukan `Clearance` (Section 5) setelah kerja selesai. |
+| **`Nominated Supervisor (NS)`** | *Work* (Pengawas) | Memastikan `General Safety` sebelum kerja mulai, memegang kunci & mengamankan `Card Safe`, menugaskan `Working Party` tambahan, serta menyimpan dokumen sementara saat proses transfer. |
+| **`Nominated Engineer (NE)`** | *Work* (Pengawas Teknik) | Memiliki tanggung jawab `NS` sekaligus **wajib ikut menandatangani kolom `Clearance` (Section 5 PTW)** bersama `CP` untuk pekerjaan internal pada 5 peralatan kritikal (lihat pasal `7.5.3.5.3` & `7.6.8.1.5`). |
+| **`Selected Person`** | Spesialis Bahaya | Melakukan pengujian/pemeriksaan bahaya khusus dan menerbitkan laporan tertulis (`Selected Person's Report`) berisi rekomendasi pengamanan tambahan. |
+
+### 2. Matriks Pemilihan Izin Kerja & Mode Penyimpanan
+
+| Kondisi Pekerjaan / Pengujian | Izin yang Dipakai | Penyimpanan & Transfer |
+|---|---|---|
+| Pekerjaan/uji rutin pada `L.V.` ≤ 250 V (prosedur tertulis tersedia, `CP` mampu) | **`Normal Routine Instruction`** (tanpa `Safety Document`) | — |
+| Bahaya sistem dapat dihindari cukup dengan membatasi lingkup/area kerja secara lisan | **`Verbal Instruction`** (dicatat di `Verbal Permit Log`) | — |
+| Kerja/uji perlu pembatasan tertulis (mis. dekat konduktor H.V. terbuka di luar `Safety Distance`, atau `L.V.` > 250 V yang tidak dapat/tidak tetap `Isolated`) | **`Limited Work Certificate (LWC)`** | `Personally Retained` jika dekat H.V. atau ditetapkan `SAP`; selain itu `Card Safe Retained`. |
+| Kerja pada `Plant`/`Apparatus` yang memerlukan isolasi penuh, penguncian, `Caution Notice`, `Primary Earth` (H.V.), drain/vent/purge, pelepasan *stored energy* | **`Permit to Work (PTW)`** | `Personally Retained` jika pada `H.V. Apparatus` atau ditetapkan `SAP`; selain itu `Card Safe Retained`. |
+| Kerja di bawah `PTW` yang memerlukan penyalaan sementara tenaga penggerak (*motive power*) mengikuti prosedur `ROMP` *Approved* | **`Permit to Work with ROMP`** | **Wajib `Personally Retained`** & **eksklusif** (tidak boleh ada `Safety Document` lain aktif di peralatan yang sama). |
+| **Pengujian** (*testing*) pada `Plant`/`H.V. Apparatus` di mana isolasi atau `Primary Earth` perlu dilepas/pasang saat uji | **`Sanction for Test (SFT)`** | **Eksklusif** (tidak boleh ada `Safety Document` lain aktif di peralatan yang sama); transfer di bawah `Personal Supervision` dari `SAP`. |
+
+### 3. Angka & Daftar Kunci
+- **Batas Tegangan:** `High Voltage (H.V.)` = **> 1.000 V** · `Low Voltage (L.V.)` = **≤ 1.000 V** · Pekerjaan rutin tanpa PTW pada `L.V.` = **≤ 250 V**.
+- **`Safety Distance` H.V. (Pasal 7.4.2.3):** ≤ 33 kV = **0,8 m** · 66 kV = **1,0 m** · 132 kV = **1,4 m** · **CPS 150 kV = 1,59 m** · 275 kV = **2,4 m** · 400 kV = **3,1 m** · Ditambah jarak **300 mm** dari bagian isolator penyangga di luar `Safety Distance`.
+- **5 Peralatan Kerja Internal Wajib Tanda Tangan `Nominated Engineer` saat `Clearance` (Pasal 7.5.3.5.3):** `All fans ID, FD, PA` · `Main turbine` · `Gas Air Heater` · `CWP internal work` · `Cooling Tower`.
+
+---
+
+<!-- page 1 -->
+## Halaman Sampul & Pengesahan (Hal. 1)
+
+- **No. Dokumen:** `CPS-OPR-MP-SOP-603` | **Rev.:** `01` | **Tanggal:** 28 Mei 2020
+- **Judul:** **PERMIT TO WORK RULES** — *Standard Operational Procedure* — **PT. CIREBON POWER SERVICES**
+- **Disiapkan oleh (*Prepared by*):** Unit Controller
+- **Diperiksa oleh (*Checked by*):** Daily Shift Leader · Operation Supervisor · Operation Manager
+- **Ditinjau oleh (*Reviewed by*):** Operation Director · Deputy Plant Manager
+- **Disetujui oleh (*Approved by*):** President Director
+- *Hak cipta & Disclaimer: Satu-satunya salinan resmi dan terkendali adalah dokumen di folder publik Management System Documents. Dilarang menyalin dan menyebarluaskan dokumen ini tanpa izin dari President Director PT CPS.*
+
+<!-- page 2 -->
+## Daftar Revisi (Hal. 2)
+
+| Rev. | Tanggal | Catatan Revisi |
+|---|---|---|
+| `00` | 5 Mei 2015 | Penerbitan Pertama (*1st Issued*) |
+| `01` | 28 Mei 2020 | 1. Template & konten SOP baru berdasarkan implementasi IMS (ISO 9001, ISO 14001 & ISO 45001) serta perubahan logo perusahaan.<br>2. Penyesuaian isi tiap bagian berdasarkan implementasi IMS. |
+
+<!-- page 3 -->
+## Daftar Isi (Hal. 3)
+
+1. Objectives (*Tujuan*) — Hal. 4
+2. Scope (*Ruang Lingkup*) — Hal. 4
+3. Responsibilities and Authorities (*Tanggung Jawab dan Wewenang*) — Hal. 4
+4. Definitions (*Definisi*) — Hal. 4–10
+5. Reference (*Referensi*) — Hal. 11
+6. General Policy (*Kebijakan Umum*) — Hal. 11
+   - 6.1 Tools and Equipment Required — Hal. 11
+   - 6.2 Safety Precautions and Requirements — Hal. 11
+7. Procedure (*Prosedur*) — Hal. 11–61
+   - 7.1 CPS Permit to Work Rules — Hal. 11
+   - 7.2 Policy, Philosophy and Principle — Hal. 12
+   - 7.3 General Provisions — Hal. 17
+   - 7.4 The Basic PTW Rules — Hal. 19
+   - 7.5 Procedure For Safety Document And Keys — Hal. 27
+   - 7.6 Responsibilities Of Person For PTW Rules Implementation — Hal. 46
+8. Attachments (*Lampiran*) — Hal. 61 *(formulir aktual pada Hal. 62–72)*
+   - 8.1 `CPS-OPR-MP-FR-SOP-602-01` Limited Work Certification Form *(pada formulir tertulis `603-01`)*
+   - 8.2 `CPS-OPR-MP-FR-SOP-602-02` Permit To Work Form *(pada formulir tertulis `603-02`)*
+   - 8.3 `CPS-OPR-MP-FR-SOP-602-03` Permit To Work ROMP Form *(pada formulir tertulis `603-03`)*
+   - 8.4 `CPS-OPR-MP-FR-SOP-602-04` Sanction for Test Form *(pada formulir tertulis `603-04`)*
+   - 8.5 `CPS-OPR-MP-FR-SOP-602-05` Working Party Form *(pada formulir tertulis `603-05`)*
+   - 8.6 `CPS-OPR-MP-FR-SOP-602-06` Verbal Log *(pada formulir tertulis `603-06`)*
+   - 8.7 `CPS-OPR-MP-FR-SOP-602-07` SPRS Form *(pada formulir tertulis `603-07`)*

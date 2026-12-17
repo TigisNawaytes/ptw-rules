@@ -1,0 +1,164 @@
+# 7.4 The Basic PTW Rules (Aturan Dasar PTW)
+
+## Diagram Alur Sederhana Proses PTW (*Simplified Flowchart of PTW Workflow* — Hal. 19)
+
+```{mermaid}
+%%| fig-height: 7.2
+%%| fig-align: center
+flowchart TD
+    A["Competent Person Menyerahkan Work Order"] --> B["Perencanaan Pekerjaan oleh SAP"]
+    B --> C{"Pelepasan Plant/Apparatus oleh Control Person?"}
+    C -- "TIDAK" --> D["Ditunda / Pending"]
+    C -- "YA" --> E["Penyiapan Safety Document oleh SAP"]
+    E --> F{"Perlu Safety Document?"}
+    F -- "TIDAK (Verbal Instruction)" --> G["Competent Person Memulai Pekerjaan"]
+    F -- "YA: PTW, LWC, Sanction for Test, PTW with ROMP" --> H["Isolasi (Jika Ada) oleh AP"]
+    H --> I["Konfirmasi oleh SAP"]
+    I --> J["Penerbitan Safety Document oleh SAP"]
+    J --> G
+    G --> K["Pekerjaan Selesai / Clearance oleh Competent Person / SAP Lapor ke Control Person"]
+    K --> L["Penutupan / Pembatalan (Cancel) Safety Document oleh SAP"]
+    L --> M["Pemulihan (Restoration) & De-isolasi (Jika Ada) oleh AP"]
+```
+
+## 7.4.1 Application of the Rules (Penerapan Aturan)
+- **7.4.1.1** Perlindungan mendasar bagi personel yang bekerja pada atau menguji `Plant` dan `Apparatus`—yang dapat menimbulkan `Danger` apabila pekerjaan atau pengujian dilakukan saat `Plant` dan `Apparatus` berada dalam mode operasi normal—adalah tercapainya `Safety from the System`. `Safety from the System` `wajib (shall)` dicapai melalui pemenuhan dan pemeliharaan langkah pengamanan, prosedur, serta tanggung jawab yang ditetapkan dalam Aturan ini. Oleh karena itu, `PTW Rules` ini `wajib (shall)` diterapkan agar pekerjaan dan pengujian
+<!-- page 20 -->
+  pada `Plant` dan `Apparatus` dapat berlangsung tanpa `Danger` dari `System` maupun terhadap `System`.
+- **7.4.1.2** Langkah pengamanan (*safety precaution*) dibedakan menjadi yang menggunakan `Safety Document` dan yang tanpa `Safety Document` sebagai berikut:
+  - **7.4.1.2.1 Langkah Pengamanan dengan `Safety Document`:** Untuk pekerjaan atau pengujian, dokumen dapat diterbitkan sebagai:
+    - *(i) `Limited Work Certificate` (`LWC`):* Tunduk pada ketentuan `7.4.3.2`, `7.4.4.2`, `7.4.5.4 (iv)`, `7.4.5.6`. Contoh dokumen sebagai Lampiran 8.1 `CPS-OPR-MP-FR-SOP-602-01` *[pada formulir hal. 62 tertulis `SOP-603-01`]*.
+    - *(ii) `Permit to Work` (`PTW`):* Tunduk pada ketentuan `7.4.3.3`, `7.4.3.5`, `7.4.5.4 (iii)` *[tercetak `(ii)` pada OCR, merujuk sub-butir PTW]*. Contoh dokumen sebagai Lampiran 8.2 `CPS-OPR-MP-FR-SOP-602-02` *[pada formulir hal. 64 tertulis `SOP-603-02`]*.
+    - *(iii) `Permit to Work with Restoration of Motive Power` (`ROMP`):* Tunduk pada ketentuan `7.4.3.3`, `7.4.3.4`, `7.4.3.5`. Contoh dokumen sebagai Lampiran 8.3 `CPS-OPR-MP-FR-SOP-602-03` *[pada formulir hal. 66 tertulis `SOP-603-03`]*.
+    - *(iv) `Sanction for Test` (`SFT`):* Tunduk pada ketentuan `7.4.4.3`, `7.4.4.4`, `7.4.4.5`. Contoh dokumen sebagai Lampiran 8.4 `CPS-OPR-MP-FR-SOP-602-04` *[pada formulir hal. 68 tertulis `SOP-603-04`]*.
+  - **7.4.1.2.2 Langkah Pengamanan tanpa `Safety Document`:** Untuk pekerjaan atau pengujian dapat dilaksanakan di bawah:
+    - *(i) `Normal Routine Instruction`:* Tunduk pada ketentuan `7.4.5.4 (i)`, `7.4.5.5`.
+    - *(ii) `Verbal Instruction`:* Tunduk pada ketentuan `7.4.3.1`, `7.4.4.1`, `7.4.5.4 (ii)`.
+<!-- page 21 -->
+      Contoh buku catatan `Verbal` sebagai Lampiran 8.6 `CPS-OPR-MP-FR-SOP-602-06` *[pada formulir hal. 71 tertulis `SOP-603-06`]*.
+- **7.4.1.3** `Plant` dan `Apparatus` `wajib (shall)` ditambahkan ke dan dilepaskan dari `System` hanya sesuai prosedur yang `Approved`, yang juga akan menentukan kapan `PTW Rules` ini `wajib (shall)` berlaku.
+
+## 7.4.2 Approach to Exposed High Voltage Conductors / Insulators (Pendekatan ke Konduktor / Isolator Tegangan Tinggi Terbuka)
+- **7.4.2.1 Benda / Peralatan (*Objects*):**
+  - **7.4.2.1.1** Dengan tunduk pada ketentuan `7.4.2.2.1`, apabila konduktor `High Voltage` terbuka tidak dalam kondisi `Isolated`, satu-satunya benda yang boleh didekatkan ke konduktor tersebut atau ke isolator penyangganya dalam jarak `Safety Distances` yang ditetapkan pada `7.4.2.3` `wajib (shall)` berupa perangkat berinsulasi yang `Approved`.
+  - **7.4.2.1.2** Dengan tunduk pada ketentuan `7.4.2.2.1`, apabila konduktor terbuka telah `Isolated` tetapi masih berpotensi terkena `High Voltage`, satu-satunya benda yang boleh didekatkan ke konduktor tersebut atau isolator penyangganya dalam jarak `Safety Distances` yang ditetapkan pada `7.4.2.3` `wajib (shall)` berupa alat ukur tegangan yang `Approved` atau `Earthing Devices`.
+- **7.4.2.2 Personel (*Persons*):**
+  - **7.4.2.2.1** Bagian tubuh seseorang sebatas yang diperlukan untuk menggunakan perangkat yang `Approved` secara benar dalam kondisi `7.4.2.1.1` dan `7.4.2.1.2` dapat mendekat ke dalam jarak `Safety Distances` dari konduktor `High Voltage` terbuka yang ditetapkan pada `7.4.2.3`.
+  - **7.4.2.2.2** Dalam segala keadaan selain untuk penggunaan perangkat yang `Approved` menurut `7.4.2.2.1`, setiap personel `dilarang (shall not)` membiarkan bagian tubuhnya mana pun mendekati konduktor terbuka yang dirancang dan dioperasikan pada `High Voltage`, atau isolator yang menyangga
+<!-- page 22 -->
+    konduktor tersebut, dalam jarak `Safety Distances` yang ditetapkan pada `7.4.2.3`, kecuali apabila konduktor tersebut telah `Isolated` dan `Danger` telah disingkirkan.
+- **7.4.2.3 `Safety Distances` (Jarak Aman Tegangan Tinggi):**
+
+| Tegangan Sistem Terukur (*Rated System Voltage*, kV) | `Safety Distance` `'X'` dari Konduktor H.V. Bertegangan (m) | `Safety Distance` `'X'` (Ft-in) |
+|---|---|---|
+| s.d. 33 kV | 0,8 m | 2–8 |
+| 66 kV | 1,0 m | 3–4 |
+| 132 kV | 1,4 m | 4–7 |
+| 275 kV | 2,4 m | 7–11 |
+| 400 kV | 3,1 m | 10–2 |
+
+> **Nilai `Safety Distance` untuk PLTU Cirebon (150 kV): `1,59 m`** *(dihitung dari tabel di atas)*.
+>
+> Jarak sebesar **300 mm** `wajib (shall)` pula dijaga dari bagian isolator penyangga konduktor `High Voltage` terbuka yang berada di luar `Safety Distance` yang sesuai dari konduktor tersebut. *(Mengacu ilustrasi Post Insulator 400 kV & 132 kV pada dokumen asli).*
+
+<!-- page 23 -->
+## 7.4.3 Safety Precautions for Work On or Adjacent To Plant and High Voltage Apparatus (Langkah Pengamanan untuk Pekerjaan pada atau Berdekatan dengan `Plant` dan `H.V. Apparatus`)
+- **7.4.3.1** Apabila pekerjaan akan dilaksanakan pada atau berdekatan dengan `Plant` dan/atau `H.V. Apparatus` dan cara mencapai `Safety from the System` adalah dengan membatasi pekerjaan atau area kerja, instruksi yang mendefinisikan batas-batas tersebut secara jelas `wajib (shall)` diberikan (`Verbal Instruction`).
+- **7.4.3.2** Apabila dipandang perlu oleh seorang `Senior Authorised Person` untuk mengonfirmasi instruksi tersebut secara tertulis, ia dapat menuliskan batas-batasnya secara jelas dan menerbitkan sebuah `Limited Work Certificate` *[Catatan: pada dokumen asli tertulis "may write ... shall be issued"]*.
+- **7.4.3.3** Apabila membatasi pekerjaan atau area kerja tidak memadai untuk mencapai `Safety from the System`, maka keselamatan `wajib (shall)` dicapai dengan menerapkan langkah pengamanan berikut, dan sebelum pekerjaan dimulai, sebuah `Permit to Work` `wajib (shall)` diterbitkan:
+  - *(i)* `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` dibuat `Isolated`. Apabila digunakan `Isolating Devices`, perangkat tersebut `wajib, sepanjang memungkinkan secara teknis (shall, where practicable)` dilumpuhkan (*immobilised*) dan dikunci (`Locked`). `Caution Notices` `wajib (shall)` dipasang di seluruh titik isolasi;
+  - *(ii)* Untuk pekerjaan pada `H.V. Apparatus`, `Primary Earths` `wajib (shall)` dipasang di dalam zona `Isolated` dan, `wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)`, dilumpuhkan dan dikunci (`Locked`);
+  - *(iii)* Isi di dalam `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` diatur ke level yang menghindari `Danger`, dan apabila saluran buang (*drains*) dapat menimbulkan `Danger`, saluran tersebut `wajib (shall)` dikunci (`Locked`) pada posisi yang sesuai;
+  - *(iv)* Apabila `Danger` dapat timbul dari tekanan (*pressurisation*), `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` diberi ventilasi (`Vented`), dan apabila *vents* dapat menimbulkan `Danger`, *vents* tersebut `wajib (shall)` dikunci (`Locked`) pada posisi yang sesuai;
+  - *(v)* Apabila diperlukan akses masuk ke bagian dalam (*internal access*), `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` dibilas/dibersihkan (`Purged`) apabila sisa isi di dalamnya dapat menyebabkan `Danger`;
+<!-- page 24 -->
+  - *(vi)* Apabila `Danger` dapat timbul dari pelepasan energi tersimpan (*stored energy*), tindakan `wajib (shall)` diambil untuk menahan atau membuang (*contain or dissipate*) energi tersebut secara aman.
+- **7.4.3.4** Apabila pekerjaan akan dilaksanakan pada `Plant` dan/atau `H.V. Apparatus`, mungkin penting untuk memulihkan pasokan tenaga penggerak (*Restoration of Motive Power* / `RoMP`) bagi pekerjaan `Approved` tertentu selama masa berlakunya `Permit to Work`. Ketika tenaga penggerak akan dipulihkan, tindakan `wajib (shall)` diambil untuk memastikan bahwa `Safety from the System` tetap terjaga sebelum maupun sesudah melepas isolasi yang memungkinkan pemulihan tersebut. Apabila suatu `Permit to Work` akan diterbitkan yang mengizinkan pemulihan pasokan tenaga penggerak, prosedur tertulis yang `Approved` (prosedur `RoMP`) `wajib (shall)` merinci persyaratan untuk mempertahankan `Safety from the System`.
+- **7.4.3.5** Apabila `Danger` dari tegangan induksi (*induced voltages*) dapat timbul selama pekerjaan berlangsung, `Drain Earths` `wajib (shall)` dipasang. Setiap `Portable Drain Earths` `wajib (shall)` diterbitkan bersama `Permit to Work` beserta sebuah `Earthing Schedule`.
+
+## 7.4.4 Safety Precautions for Testing Plant and High Voltage Apparatus (Langkah Pengamanan untuk Pengujian `Plant` dan `H.V. Apparatus`)
+- **7.4.4.1** Apabila pengujian akan dilaksanakan pada `Plant` dan/atau `H.V. Apparatus` dan cara mencapai `Safety from the System` adalah dengan membatasi pengujian tersebut, instruksi yang mendefinisikan batas-batasnya secara jelas `wajib (shall)` diberikan (`Verbal Instruction`).
+- **7.4.4.2** Apabila dipandang perlu untuk mengonfirmasi instruksi secara tertulis, sebuah `Limited Work Certificate` `wajib (shall)` diterbitkan.
+- **7.4.4.3** Apabila membatasi pengujian tidak memadai untuk mencapai `Safety from the System`, keselamatan `wajib (shall)` dicapai dengan menerapkan langkah pengamanan berikut dan menerbitkan sebuah `Sanction for Test` sebelum pengujian diizinkan dimulai:
+  - *(i)* `Plant` dan/atau `H.V. Apparatus` tempat pengujian akan dilakukan `wajib (shall)` ditetapkan dengan jelas;
+  - *(ii)* `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` dibuat `Isolated`. Apabila digunakan `Isolating Devices` untuk mencapai `Safety from the System`, perangkat tersebut `wajib, sepanjang memungkinkan secara teknis (shall, where practicable)` dilumpuhkan dan dikunci (`Locked`). `Caution Notices` `wajib (shall)` dipasang di seluruh titik isolasi tersebut.
+<!-- page 25 -->
+    Isolasi yang perlu dilepas agar pengujian dapat dilakukan—termasuk isolasi yang diperlukan untuk menyediakan pasokan uji yang esensial—dapat dilepas atau dipasang kembali selama pengujian berlangsung, asalkan `Safety from the System` tetap terjaga, dan `wajib (shall)` dirinci pada `Sanction for Test`;
+  - *(iii)* Untuk pengujian `H.V. Apparatus`, `Primary Earths` `wajib (shall)` dipasang di dalam `System` yang `Isolated` apabila diperlukan untuk mencapai `Safety from the System`. Pembumian ini, apabila digunakan, dapat dilepas atau dipasang kembali untuk memfasilitasi pengujian, asalkan `Safety from the System` tetap terjaga, dan `wajib (shall)` dicantumkan pada `Sanction for Test`. Apabila `Primary Earths` digunakan untuk mencapai `Safety from the System`, pembumian tersebut `wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)` dikunci (`Locked`);
+  - *(iv)* Isi di dalam `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` diatur ke level yang menghindari `Danger`, dan apabila *drains* dapat menimbulkan `Danger`, *drains* tersebut `wajib (shall)` dikunci (`Locked`) pada posisi yang sesuai;
+  - *(v)* Apabila `Danger` dapat timbul dari tekanan (*pressurisation*), `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` dibuat `Vented`, dan apabila *vents* dapat menimbulkan `Danger`, *vents* tersebut `wajib (shall)` dikunci (`Locked`) pada posisi yang sesuai;
+  - *(vi)* Apabila diperlukan akses internal, `Plant` dan/atau `H.V. Apparatus` `wajib (shall)` dibuat `Purged` apabila sisa isi di dalamnya dapat menyebabkan `Danger`;
+  - *(vii)* Apabila `Danger` dapat timbul dari pelepasan energi tersimpan (*stored energy*), tindakan `wajib (shall)` diambil untuk menahan atau membuang energi tersebut secara aman.
+- **7.4.4.4** Apabila `Danger` dari tegangan induksi (*induced voltages*) dapat timbul selama berlangsungnya pengujian, `Drain Earths` `wajib (shall)` dipasang. Setiap `Portable Drain Earths` `wajib (shall)` diterbitkan bersama `Sanction for Test` beserta sebuah `Earthing Schedule`.
+- **7.4.4.5** Pekerjaan bersifat minor yang esensial untuk menyelesaikan pengujian dapat dilaksanakan di bawah ketentuan `Sanction for Test`, asalkan `Safety from the System` tetap terjaga.
+
+<!-- page 26 -->
+## 7.4.5 Safety Precautions for Work on or Testing Of Low Voltage Apparatus (Langkah Pengamanan untuk Pekerjaan atau Pengujian pada `Low Voltage Apparatus`)
+- **7.4.5.1** Apabila pekerjaan atau pengujian akan dilaksanakan pada `L.V. Apparatus`, langkah pengamanan `wajib (shall)` diambil untuk mencapai `Safety from the System`.
+- **7.4.5.2** `Wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)`, `L.V. Apparatus` dibuat `Isolated`. Apabila digunakan `Isolating Devices`, perangkat tersebut `wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)` dilumpuhkan dan dikunci (`Locked`).
+- **7.4.5.3** Apabila pekerjaan atau pengujian akan dilaksanakan pada `L.V. Apparatus`, `Caution Notices` `wajib, sepanjang wajar dan layak diterapkan (shall, where reasonably practicable)` dipasang di seluruh titik isolasi.
+- **7.4.5.4** Pekerjaan pada atau pengujian terhadap `L.V. Apparatus` `wajib (shall)` dilaksanakan di bawah salah satu dari:
+  - *(i)* `Normal routine instructions`, tunduk pada ketentuan `7.4.5.5`, atau
+  - *(ii)* `Verbal Instructions`, apabila dinilai memadai, atau
+  - *(iii)* sebuah `Permit to Work`, yang `wajib (shall)` diterbitkan apabila `L.V. Apparatus` akan tetap `Isolated` sepanjang durasi pekerjaan dan `Verbal Instructions` dinilai tidak memadai, atau
+  - *(iv)* sebuah `Limited Work Certificate`, yang `wajib (shall)` diterbitkan apabila `L.V. Apparatus` belum dibuat `Isolated`, atau tidak akan tetap `Isolated` sepanjang durasi pekerjaan atau pengujian, dan `Verbal Instructions` dinilai tidak memadai, atau
+  - *(v)* `Personal Supervision`.
+- **7.4.5.5** Apabila tegangan operasi normal `L.V. Apparatus` tidak melebihi **250 V**, pekerjaan atau pengujian yang bersifat reguler atau rutin dapat dilaksanakan pada `L.V. Apparatus` tersebut di bawah `Normal routine instructions`, dengan syarat persyaratan keselamatannya ditetapkan secara tertulis dan penerapannya berada dalam kemampuan `Competent Person` yang akan melaksanakan pekerjaan atau pengujian tersebut.
+- **7.4.5.6** Untuk `L.V. Apparatus` dengan tegangan operasi normal melebihi **250 V**, apabila pekerjaan atau pengujian akan dilaksanakan dan tidak wajar serta layak secara praktis untuk mengisolasi `Apparatus` guna menghilangkan bahaya yang dapat
+<!-- page 27 -->
+  menimbulkan `Danger`—atau apabila selama berlangsungnya pekerjaan atau pengujian diperlukan pelepasan isolasi tersebut—maka pekerjaan atau pengujian `wajib (shall)` dilaksanakan di bawah sebuah `Limited Work Certificate` yang `wajib (shall)` merinci metode penanganan bahaya tersebut.
+
+## 7.4.6 Operation of Plant and Apparatus (Pengoperasian `Plant` dan `Apparatus`)
+- **7.4.6.1** Pengoperasian `Plant` dan/atau `Apparatus` untuk mencapai `Safety from the System` `tidak boleh sekali pun (shall never)` melibatkan sinyal yang dijanjikan sebelumnya (*pre-arranged signals*) atau penggunaan jeda waktu (*time intervals*).
+
+## 7.4.7 Demarcation of Work Areas (Pembatasan Area Kerja)
+- **7.4.7.1** Area kerja `wajib (shall)` ditetapkan secara jelas dan, apabila diperlukan, `wajib (shall)` dilindungi secara fisik untuk mencegah `Danger` bagi personel di area kerja dari bahaya `System` yang berdekatan dengan area kerja.
+
+## 7.4.8 Identification of Plant and Apparatus (Identifikasi `Plant` dan `Apparatus`)
+- **7.4.8.1** Pekerjaan atau pengujian `hanya boleh (shall only)` diizinkan dimulai pada `Plant` dan/atau `Apparatus` yang mudah diidentifikasi atau telah dipasangi penanda identifikasi yang akan tetap efektif sepanjang berlangsungnya pekerjaan atau pengujian.
+
+## Alat Bantu Visual (Tambahan Penyusun) — Pohon Keputusan `SAP` Memilih Jenis Izin (Pasal `7.4.1`–`7.4.5`)
+
+::: {.callout-tip title="Catatan Alat Bantu Visual"}
+Kedua diagram berikut adalah rangkuman visual tambahan penyusun (bukan bagian dari tata letak PDF SOP asli) untuk memudahkan `SAP` menentukan jenis izin kerja/pengujian beserta mode penyimpanannya (`Personally Retained` vs `Card Safe`, Pasal `7.5.2.3.1`, `7.5.3.3.1`, `7.5.5.4`, dan `7.5.5.7`).
+
+- **Bahaya Tegangan Induksi (`7.4.3.5` / `7.4.4.4`):** Jika berisiko tegangan induksi, `SAP` `wajib (shall)` menerbitkan `Portable Drain Earths` beserta `Earthing Schedule` bersama `PTW` atau `SFT`.
+- **Bahaya Khusus Lain (`7.5.2.1.4` / `7.5.3.1.4` / `7.5.4.1.4`):** Jika diperlukan, `SAP` `wajib (shall)` meminta `Selected Person's Report` dan mencantumkan rekomendasinya di Section 2(ii) `Safety Document`.
+:::
+
+### A. Jalur `Plant` dan/atau `H.V. Apparatus` (> 1.000 V) — Pasal `7.4.3` & `7.4.4`
+
+```{mermaid}
+%%| fig-width: 6.2
+%%| fig-align: center
+flowchart TD
+    S1["Objek: Plant dan/atau H.V. Apparatus (lebih dari 1.000 V)"] --> ACT{"Jenis Aktivitas?"}
+
+    ACT -- "Pekerjaan / Work (7.4.3)" --> W1{"Cukup membatasi lingkup/area kerja?"}
+    W1 -- "YA, cukup lisan (7.4.3.1)" --> W_V["Verbal Instruction (catat di Verbal Permit Log)"]
+    W1 -- "YA, perlu tertulis / dekat H.V. di luar Safety Distance (7.4.3.2)" --> W_LWC["Limited Work Certificate / LWC (Personally Retained jika dekat H.V.)"]
+    W1 -- "TIDAK: wajib Isolated, Locked, Caution Notice, Primary Earth/Drain/Vent/Purge" --> W2{"Perlu pulihkan tenaga penggerak sementara?"}
+    W2 -- "TIDAK (7.4.3.3)" --> W_PTW["Permit to Work / PTW (Personally Retained jika H.V. atau ketetapan SAP; selain itu boleh Card Safe)"]
+    W2 -- "YA, dengan prosedur ROMP Approved (7.4.3.4)" --> W_ROMP["PTW with ROMP (Wajib Personally Retained dan Eksklusif)"]
+
+    ACT -- "Pengujian / Testing (7.4.4)" --> T1{"Cukup membatasi pengujian?"}
+    T1 -- "YA, cukup lisan (7.4.4.1)" --> T_V["Verbal Instruction (catat di Verbal Permit Log)"]
+    T1 -- "YA, perlu tertulis (7.4.4.2)" --> T_LWC["Limited Work Certificate / LWC"]
+    T1 -- "TIDAK: isolasi, Primary Earth, atau pasokan uji perlu dilepas-pasang (7.4.4.3)" --> T_SFT["Sanction for Test / SFT (Eksklusif; transfer di bawah Personal Supervision SAP)"]
+```
+
+### B. Jalur `L.V. Apparatus` (≤ 1.000 V) — Pekerjaan atau Pengujian (Pasal `7.4.5`)
+
+```{mermaid}
+%%| fig-height: 6.0
+%%| fig-align: center
+flowchart TD
+    L0["Objek: L.V. Apparatus (s.d. 1.000 V) — Pekerjaan atau Pengujian (7.4.5)"] --> L1{"Tegangan operasi s.d. 250 V dan bersifat rutin/reguler?"}
+    L1 -- "YA: syarat keselamatan tertulis ada dan sesuai kemampuan CP (7.4.5.5)" --> L_ROUT["Normal Routine Instruction (7.4.5.4 i)"]
+    L1 -- "TIDAK" --> L2{"Verbal Instruction dinilai cukup?"}
+    L2 -- "YA (7.4.5.4 ii)" --> L_VERB["Verbal Instruction (catat di Verbal Permit Log)"]
+    L2 -- "TIDAK" --> L3{"Peralatan tetap Isolated penuh sepanjang pekerjaan?"}
+    L3 -- "YA (7.4.5.4 iii)" --> L_PTW["Permit to Work / PTW (boleh Card Safe kecuali ditetapkan SAP)"]
+    L3 -- "TIDAK: tidak/belum Isolated atau isolasi perlu dilepas, termasuk lebih dari 250 V (7.4.5.4 iv, 7.4.5.6)" --> L_LWC["Limited Work Certificate / LWC (merinci metode penanganan bahaya)"]
+    L2 -- "Alternatif pengawasan langsung (7.4.5.4 v)" --> L_SUP["Personal Supervision"]
+```

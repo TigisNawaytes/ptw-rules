@@ -1,0 +1,106 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap');
+
+// Dark Theme — Warm Graphite Reader (Anti-Halation Night / Control Room Mode)
+$primary: #6ca8d8;
+$secondary: #58baa8;
+$body-bg: #171a20;
+$body-color: #ced4dc;
+$link-color: #77b2e0;
+$link-hover-color: #9ec9eb;
+$border-color: #282e38;
+
+// Typography Defaults
+$font-family-sans-serif: 'Inter', 'Ubuntu', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+$font-family-monospace: 'JetBrains Mono', 'JetBrainsMono NF', 'DejaVu Sans Mono', monospace;
+$headings-font-family: 'Plus Jakarta Sans', 'Inter', 'Ubuntu', system-ui, sans-serif;
+$font-size-root: 16.25px;
+$line-height-base: 1.78;
+$headings-font-weight: 700;
+$headings-color: #edf0f4;
+
+/*-- scss:rules --*/
+:root {
+  --wtp-font-sans: 'Inter', 'Ubuntu', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+  --wtp-font-heading: 'Plus Jakarta Sans', 'Inter', 'Ubuntu', system-ui, sans-serif;
+  --wtp-font-mono: 'JetBrains Mono', 'JetBrainsMono NF', 'DejaVu Sans Mono', monospace;
+
+  --wtp-brand: #6ca8d8;
+  --wtp-brand-strong: #9cc7ea;
+  --wtp-brand-soft: rgba(108, 168, 216, 0.14);
+  --wtp-teal: #58baa8;
+  --wtp-teal-soft: rgba(88, 186, 168, 0.14);
+
+  --wtp-bg: #171a20;
+  --wtp-surface: #1e222a;
+  --wtp-surface-subtle: #21262f;
+  --wtp-surface-elevated: #282e39;
+  --wtp-sidebar-bg: #13161b;
+  --wtp-topbar-bg: rgba(23, 26, 32, 0.90);
+
+  --wtp-ink: #ced4dc;
+  --wtp-ink-strong: #edf0f4;
+  --wtp-ink-muted: #949da9;
+  --wtp-ink-faint: #6c7582;
+
+  --wtp-border: #282e38;
+  --wtp-border-subtle: #222730;
+  --wtp-border-strong: #373f4d;
+
+  --wtp-nav-active-bg: rgba(108, 168, 216, 0.15);
+  --wtp-nav-hover-bg: rgba(255, 255, 255, 0.04);
+
+  --wtp-code-bg: #232832;
+  --wtp-code-ink: #9cc7ea;
+  --wtp-cite-bg: #1f242d;
+  --wtp-cite-ink: #97a1ae;
+  --wtp-cite-border: #2f3643;
+  --wtp-kks-bg: rgba(108, 168, 216, 0.15);
+  --wtp-kks-ink: #bce0fb;
+  --wtp-kks-border: rgba(108, 168, 216, 0.32);
+  --wtp-align-bg: rgba(217, 148, 52, 0.14);
+  --wtp-align-ink: #f6cd8b;
+  --wtp-align-border: rgba(217, 148, 52, 0.34);
+
+  --wtp-hero-bg: linear-gradient(135deg, #1b212b 0%, #1d2734 55%, #1a2829 100%);
+  --wtp-hero-border: #2d3a4b;
+
+  --wtp-table-head-bg: #232832;
+  --wtp-table-head-border: #353d4b;
+  --wtp-table-stripe: #1b1f27;
+  --wtp-table-hover: rgba(108, 168, 216, 0.08);
+
+  --wtp-note-accent: #6ca8d8;
+  --wtp-note-bg: #1b222c;
+  --wtp-note-head: rgba(108, 168, 216, 0.13);
+  --wtp-note-border: rgba(108, 168, 216, 0.27);
+  --wtp-note-title: #bedcf5;
+
+  --wtp-tip-accent: #58baa8;
+  --wtp-tip-bg: #192425;
+  --wtp-tip-head: rgba(88, 186, 168, 0.13);
+  --wtp-tip-border: rgba(88, 186, 168, 0.27);
+  --wtp-tip-title: #a9e8dc;
+
+  --wtp-warn-accent: #e09b3d;
+  --wtp-warn-bg: #24201a;
+  --wtp-warn-head: rgba(224, 155, 61, 0.14);
+  --wtp-warn-border: rgba(224, 155, 61, 0.29);
+  --wtp-warn-title: #f5d39c;
+
+  --wtp-caution-accent: #e56b6b;
+  --wtp-caution-bg: #261c1e;
+  --wtp-caution-head: rgba(229, 107, 107, 0.14);
+  --wtp-caution-border: rgba(229, 107, 107, 0.29);
+  --wtp-caution-title: #f8bcbc;
+
+  --wtp-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.22);
+  --wtp-shadow-sm: 0 2px 10px -2px rgba(0, 0, 0, 0.32);
+  --wtp-shadow-md: 0 10px 24px -6px rgba(0, 0, 0, 0.45);
+}
+
+// Keep Mermaid diagrams crisp & comfortable in Dark Mode
+.quarto-dark .cell-output-display svg,
+body.quarto-dark pre.mermaid {
+  filter: invert(0.88) hue-rotate(180deg) contrast(0.94);
+}

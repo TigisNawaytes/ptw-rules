@@ -1,0 +1,90 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "CPS-OPR-MP-SOP-603 — Permit To Work Rules (Rev. 01)"
+  subtitle: "Terjemahan Bahasa Indonesia & Panduan Praktis · PT Cirebon Power Services"
+  author: "PT Cirebon Power Services (Terjemahan: Sigit Setyawan)"
+  date: "2020-05-28"
+  date-format: "DD MMMM YYYY"
+  favicon: assets/ptw-logo.svg
+  reader-mode: true
+  page-navigation: true
+  search:
+    location: sidebar
+    type: textbox
+  sidebar:
+    style: docked
+    logo: assets/ptw-logo.svg
+    collapse-level: 1
+    pinned: true
+  page-footer:
+    border: true
+    left: "CPS-OPR-MP-SOP-603 (Rev. 01) — Permit To Work Rules"
+    right: "PT Cirebon Power Services · Terjemahan Bahasa Indonesia"
+  chapters:
+    - index.qmd
+    - chapters/01-objectives-scope-authorities.qmd
+    - chapters/02-definitions.qmd
+    - chapters/03-reference-general-policy.qmd
+    - chapters/04-policy-philosophy-provisions.qmd
+    - chapters/05-basic-ptw-rules.qmd
+    - chapters/06-safety-document-and-keys.qmd
+    - chapters/07-responsibilities-of-person.qmd
+    - chapters/08-attachments.qmd
+
+lang: id
+language:
+  title-block-author-single: "Penerbit / Penyusun"
+  title-block-published: "Tanggal Efektif"
+  toc-title-document: "Daftar Isi Sub-bab"
+  search-text-placeholder: "Cari pasal, peran, formulir..."
+
+format:
+  html:
+    theme:
+      light:
+        - cosmo
+        - styles/custom.scss
+        - styles/book-components.scss
+      dark:
+        - cosmo
+        - styles/custom-dark.scss
+        - styles/book-components.scss
+    grid:
+      sidebar-width: 300px
+      body-width: 860px
+      margin-width: 250px
+      gutter-width: 2.25rem
+    toc: true
+    toc-depth: 3
+    toc-expand: 2
+    number-sections: false
+    smooth-scroll: true
+    anchor-sections: true
+    link-external-newwindow: true
+    code-fold: true
+    code-copy: hover
+    include-after-body: assets/book-enhancements.html
+    mermaid:
+      theme: neutral
+  typst:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    papersize: a4
+    margin:
+      x: 2.2cm
+      y: 2.2cm
+    mainfont: "Ubuntu"
+    monofont: "JetBrainsMono NF"
+    fontsize: 9.8pt
+    linkcolor: "#1b5e91"
+    include-before-body:
+      text: |
+        #set heading(numbering: none)
+  docx:
+    toc: true
+    toc-depth: 3
+    number-sections: false

@@ -1,0 +1,18 @@
+# 5–6. Reference & General Policy
+
+## 5. Reference (Referensi)
+
+| No. | No. Dokumen / Gambar | Deskripsi |
+|---|---|---|
+| 1 | `CPS-OPR-OP-SF-III-12-0001` | PTW Rules |
+
+## 6. General Policy (Kebijakan Umum)
+
+### 6.1. Tools and Equipment Required (Perkakas dan Peralatan yang Diperlukan)
+- **6.1.1.** Operator, Maintenance, dan Kontraktor harus menyediakan sendiri perkakas dan peralatan untuk pekerjaan yang menjadi tanggung jawab masing-masing. Mereka juga harus memastikan bahwa seluruh perkakas dan peralatan yang disediakan tiap pihak dirawat dalam kondisi layak pakai, sesuai peruntukannya (*fit for purpose*), dan hanya digunakan sesuai fungsi yang dimaksudkan.
+- **6.1.2.** Operator, Maintenance, dan Kontraktor harus memastikan bahwa seluruh personelnya dibekali APD/PPE yang sesuai untuk pekerjaan yang dilaksanakan.
+
+### 6.2. Safety Precautions and Requirements (Langkah Pengamanan dan Persyaratan Keselamatan)
+- **6.2.1.** Alat Pelindung Diri (PPE) tersedia bagi personel Operation, Maintenance, dan Kontraktor.
+- **6.2.2.** Personel harus diberi arahan mengenai prosedur yang harus segera dilakukan apabila terjadi kecelakaan atau keadaan darurat.
+- **6.2.3.** Komunikasi yang baik antara berbagai stasiun kendali, area peralatan, dan ruang kendali (*control room*) harus dibangun sebelum pekerjaan dimulai.

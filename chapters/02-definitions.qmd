@@ -1,0 +1,69 @@
+# 4. Definitions (Definisi)
+
+- **`Apparatus`** : Seluruh peralatan yang di dalamnya menggunakan, menopang, atau menjadi bagian dari konduktor listrik, dan menjadi tanggung jawab pemeliharaan CPS.
+<!-- page 5 -->
+- **`Approved`** :
+  - *(i) Prosedur:* Disahkan oleh *President Director* untuk digunakan.
+  - *(ii) Perkakas, Peralatan, dan Proses:* Disahkan penggunaannya oleh *Section Head* yang bertanggung jawab atas `Location` tersebut.
+- **`Card Safe`** : Perangkat dengan tipe yang `Approved` untuk menampilkan sekaligus menyimpan `Safety Document` beserta `Key Safe Key` terkait secara aman.
+- **`Caution Notice`** : Pemberitahuan/label dalam bentuk yang `Approved` yang menyampaikan peringatan agar tidak mengganggu/mengubah kondisi peralatan (*warning against interference*).
+- **`Circuit Identification`** : Warna atau simbol yang digunakan untuk mengidentifikasi sirkit saluran udara (*overhead line circuits*).
+- **`Consent`** : Konfirmasi oleh `Control Person` sebelum diterbitkannya suatu `Safety Document` oleh perusahaan lain di area `Plant` dan/atau `Apparatus` milik CPS, yang menyatakan bahwa: `Plant` dan/atau `Apparatus` terkait telah dilepaskan untuk pekerjaan atau pengujian dan diidentifikasi dengan benar pada `Safety Document`; tanggung jawabnya terkait langkah pengamanan yang menjadi bagiannya telah ditunaikan; serta prosedur telah dijalankan untuk mempertahankan langkah pengamanan tersebut hingga `Safety Document` dibatalkan (*cancelled*).
+- **`Danger`** : Risiko terhadap kesehatan atau risiko cedera fisik (*bodily injury*).
+- **`Danger Notice`** : Pemberitahuan/label dalam bentuk yang `Approved` bertuliskan *‘Danger’*.
+- **`Earthed`** : Terhubung ke bumi melalui suatu `Earthing Device`.
+- **`Earthing Device`** : Sarana yang `Approved` untuk menghubungkan suatu konduktor ke bumi, berupa salah satu dari:
+  - *(i) `Portable Earth`:* Suatu `Earthing Device` yang bagian mana pun darinya tidak terpasang permanen.
+  - *(ii) `Primary Earth`:* Suatu `Earthing Device` tetap (*fixed*) atau `Portable Earth` yang dipasang pada posisi yang ditetapkan dalam suatu `Safety Document`.
+<!-- page 6 -->
+  - *(iii) `Drain Earth`:* Suatu `Earthing Device` tetap atau `Portable Earth` yang dipasang untuk tujuan perlindungan terhadap tegangan induksi (*induced voltages*).
+  - *(iv) `Metalclad Switchgear Movable Earth`:* Suatu `Portable Earth` yang dipasang pada *spout* *metalclad switchgear* sebelum suatu `Permit to Work` diterbitkan, yang dapat dilepas dan dipasang kembali satu fasa pada satu waktu selama berlangsungnya pekerjaan di bawah `Permit for Work` tersebut.
+- **`Earthing Schedule`** : Daftar/jadwal yang menunjukkan kebutuhan `Drain Earth` untuk setiap tahapan pekerjaan atau pengujian.
+- **`General Safety`** : Penyediaan akses yang aman menuju dan dari tempat kerja, tempat kerja yang aman, metode kerja yang aman, serta penggunaan peralatan kerja dan alat pelindung diri (APD/PPE) yang tepat.
+- **`High Voltage (H.V.)`** : Tegangan yang melebihi **1.000 volt**.
+- **`Isolated`** : Terputus (*disconnected*) dari `Plant` dan/atau `Apparatus` terkait melalui `Isolating Device` pada posisi isolasi, atau melalui pemisahan fisik yang memadai atau celah yang cukup.
+- **`Isolating Device`** : Perangkat untuk membuat `Plant` dan `Apparatus` berada dalam kondisi `Isolated`.
+- **`Keys`** : Berupa salah satu dari kunci berikut:
+  - *(i) `Control Key`:* Kunci yang dapat mengoperasikan kunci kendali (*control lock*) pada suatu `Key Safe`.
+  - *(ii) `Safety Key`:* Kunci yang unik di suatu `Location` yang dapat mengoperasikan gembok/pengunci sehingga suatu `Isolating Device`, `Earthing Device`, *vent*, atau *drain* menjadi `Locked`.
+  - *(iii) `Key Safe Key`:* Kunci yang unik di suatu `Location` yang dapat mengoperasikan gembok/kunci lain—selain kunci kendali (*control lock*)—pada suatu `Key Safe`.
+- **`Key Safe`** : Perangkat dengan tipe yang `Approved` untuk penyimpanan kunci secara aman.
+- **`Live`** : Bertegangan / bermuatan listrik (*electrically charged*).
+- **`Location`** : Setiap tempat di mana pekerjaan atau pengujian di bawah `CPS PTW Rules` dilaksanakan.
+<!-- page 7 -->
+- **`Locked`** : Kondisi `Plant` dan/atau `Apparatus` yang tidak dapat diubah tanpa mengoperasikan perangkat pengunci dengan standar yang dapat diterima oleh Manajer yang membawahi `Location` tersebut.
+- **`Low Voltage (L.V.)`** : Tegangan yang tidak melebihi **1.000 volt**.
+- **`Person`** : Berupa salah satu dari peran berikut:
+  - *(i) `Competent Person (CP)`:* Personel Maintenance yang memiliki pengetahuan teknis dan/atau pengalaman memadai sehingga mampu menghindari `Danger`, yang telah ditunjuk (*nominated*) oleh pejabat CPS yang berwenang untuk menjalankan tanggung jawab sesuai pengetahuan dan/atau pengalamannya—yang dapat meliputi penerimaan (*receipt*), pengalihan (*transfer*), dan penyelesaian (*clearance*) atas `Safety Document` tertentu serta dapat meliputi penerimaan dan penyelesaian `Verbal Instruction`.
+  - *(ii) `Authorised Person (AP)`:* Personel Operation yang telah ditunjuk (*nominated*) oleh pejabat CPS yang berwenang untuk melaksanakan tugas-tugas yang ditetapkan secara tertulis.
+  - *(iii) `Senior Authorised Person (SAP)`:* Seorang `Authorised Person` di bagian Operation yang ditunjuk oleh pejabat CPS yang berwenang untuk melaksanakan tugas-tugas yang ditetapkan secara tertulis, termasuk penyiapan (*preparation*), penerbitan (*issuance*), dan pembatalan (*cancellation*) `Safety Document` tertentu.
+  - *(iv) `Control Person`:* Seorang `Senior Authorised Person` di bagian Operation yang telah ditunjuk oleh pejabat CPS yang berwenang untuk bertanggung jawab menyetujui pelepasan (*release*) `Plant` dan `Apparatus` guna pekerjaan atau pengujian serta—dalam keadaan yang ditetapkan dalam Aturan ini dan/atau instruksi manajemen CPS—mengendalikan dan mengoordinasi aktivitas keselamatan yang diperlukan guna mencapai `Safety from the System`.
+<!-- page 8 -->
+  - *(v) `Selected Person`:* Personel Operation yang memenuhi kualifikasi berdasarkan pengetahuan teknis dan pengalaman serta ditunjuk oleh pejabat CPS yang berwenang untuk melaksanakan pengujian dan pemeriksaan, serta membuat rekomendasi mengenai langkah pengamanan khusus tambahan yang harus diambil untuk melindungi personel.
+  - *(vi) `Nominated Supervisor (NS)`:* Seorang `Competent Person` di bagian Maintenance yang telah ditunjuk oleh pejabat CPS yang berwenang untuk menugaskan `Working Party` bekerja dan mengawasi prosedur `PTW Rules` terkait tertentu.
+  - *(vii) `Nominated Engineer (NE)`:* Seorang `Nominated Supervisor` di bagian Maintenance untuk menandatangani pasal `7.5.2.5.3` *[Catatan: rujukan asli dalam dokumen tertulis `7.5.2.5.3`, sedangkan daftar peralatan internal dan tanda tangan `Nominated Engineer` pada Section 5 PTW diatur pada pasal `7.5.3.5.3` dan `7.6.8.1.5`]* ketika pekerjaan telah selesai atau ketika `Senior Authorised Person` meminta suatu `Permit to Work` dibatalkan.
+- **`Plant`** : Peralatan tetap maupun bergerak—selain `Apparatus`—yang pemeliharaannya menjadi tanggung jawab CPS.
+- **`Purged`** : Kondisi `Plant` dan/atau `Apparatus` di mana seluruh isi berbahaya di dalamnya telah dikeluarkan atau diturunkan ke tingkat kerja yang aman.
+- **`Safety Distance`** : Jarak dari konduktor `High Voltage` terbuka terdekat yang tidak `Earthed`, atau dari isolator yang menopang konduktor `High Voltage`, yang harus dijaga untuk menghindari `Danger`.
+- **`Safety Documents`** : Berupa salah satu dari dokumen berikut:
+  - *(i) `Limited Work Certificate` (`LWC`):* `Safety Document` dengan format yang ditunjukkan dalam Aturan ini yang menetapkan batas-batas pelaksanaan pekerjaan atau pengujian serta merinci langkah pengamanan yang diperlukan.
+  - *(ii) `Permit to Work` (`PTW`):* `Safety Document` dengan format yang ditunjukkan dalam Aturan ini yang merinci `Plant` dan/atau `Apparatus` yang akan dikerjakan, pekerjaan yang akan dilaksanakan, dan tindakan yang telah diambil untuk mencapai `Safety from the System`.
+<!-- page 9 -->
+  - *(iii) `Permit to Work with ROMP` (*Restoration of Motive Power*):* `Safety Document` dengan format yang ditunjukkan dalam Aturan ini yang merinci `Plant` dan/atau `Apparatus` yang akan dikerjakan ketika pekerjaan dilaksanakan pada `Plant` dan/atau `H.V. Apparatus` yang mengharuskan pemulihan pasokan tenaga penggerak (*motive power supplies*) untuk pekerjaan `Approved` tertentu selama masa berlakunya `Permit to Work`. Suatu prosedur tertulis yang `Approved` (prosedur `ROMP`) `wajib (shall)` menetapkan persyaratan untuk mempertahankan `Safety from the System`.
+  - *(iv) `Sanction for Test` (`SFT`):* `Safety Document` dengan format yang ditunjukkan dalam Aturan ini yang merinci `Plant` dan/atau `Apparatus` yang akan diuji, menyampaikan kondisi pelaksanaan pengujian, serta mengonfirmasi tindakan yang telah diambil untuk mencapai `Safety from the System`.
+- **`Safety From The System`** : Kondisi yang melindungi personel yang sedang bekerja pada atau menguji `Plant` dan/atau `Apparatus` dari `Danger` yang melekat (*inherent*) di dalam `System`.
+- **`System Safety Key`** : Lihat definisi `Keys` (`Safety Key`).
+- **`Shall`** : Apabila kata *‘shall’* digunakan dalam aturan ini tanpa kualifikasi tambahan, hal ini menunjukkan persyaratan wajib mutlak (*mandatory requirement*) tanpa ruang diskresi dan tanpa pertimbangan penilaian pribadi.
+- **`Shall, Where Practicable`** : Apabila kata *‘shall’* hanya dikualifikasikan oleh kata *‘practicable’*, maka diterapkan standar yang sedikit lebih longgar. Artinya, apabila suatu hal mungkin dicapai menurut pengetahuan dan temuan teknologi saat ini—dengan tetap mempertimbangkan bahaya yang terkait dengan pekerjaan yang akan dilakukan—maka persyaratan tersebut harus dipenuhi. Seseorang tidak diperbolehkan menghindari persyaratan tersebut dengan alasan kesulitan, ketidaknyamanan, atau biaya.
+- **`Shall, Where Reasonably Practicable`** : Apabila *‘shall where reasonably practicable’* digunakan untuk mengkualifikasikan suatu persyaratan, maka harus dibuat penilaian mengenai apa yang wajar (*reasonable*), dengan mempertimbangkan besarnya risiko di satu sisi
+<!-- page 10 -->
+  serta biaya, waktu, kerepotan, atau upaya yang diperlukan untuk mencegah risiko tersebut di sisi lain.
+- **`Supervision`** : Berupa salah satu dari bentuk pengawasan berikut:
+  - *(i) `Immediate Supervision`:* Pengawasan oleh seorang `Person` yang terus-menerus tersedia di `Location` tempat pekerjaan atau pengujian berlangsung dan mendatangi area kerja sebagaimana diperlukan demi pelaksanaan pekerjaan yang aman.
+  - *(ii) `Personal Supervision`:* Pengawasan oleh seorang `Person` sedemikian rupa sehingga `Person` yang mengawasi berada setiap saat di hadapan personel yang diawasi selama berlangsungnya pekerjaan atau pengujian.
+- **`Switching`** : Pengoperasian *circuit breaker*, *disconnector/isolator*, atau metode lain untuk menyambung atau memutus sirkit listrik, dan/atau pemasangan serta pelepasan `Primary Earth` maupun *fuse*.
+- **`System`** : Unit-unit `Plant` dan `Apparatus` yang digunakan secara terpisah maupun terkombinasi dalam proses apa pun yang berkaitan dengan bisnis CPS.
+- **`Transfer Record`** : Dokumen dengan format yang ditunjukkan dalam Aturan ini yang digunakan untuk mencatat pengalihan (*transfer*) suatu `Limited Work Certificate`, `Permit to Work`, atau `Sanction for Test`.
+- **`Vented`** : Memiliki saluran keluar yang terbuka ke atmosfer, dan diatur sedemikian rupa sehingga tekanan dapat menyamai tekanan atmosfer.
+- **`Verbal`** : Pekerjaan yang tidak memerlukan langkah pengamanan khusus apa pun untuk mencapai `Safety from the System`.
+- **`Working Party`** : Personel yang bekerja di bawah `Supervision` seorang `Competent Person`, termasuk seorang `Competent Person` yang bekerja sendirian.

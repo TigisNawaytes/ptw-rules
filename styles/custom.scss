@@ -1,0 +1,103 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap');
+
+// Light Theme — Warm Matte Paper & Deep Hydro-Marine (Zero-Glare Eye Comfort)
+$primary: #1b5e91;
+$secondary: #1b7a6e;
+$body-bg: #fbfbf9;
+$body-color: #252a34;
+$link-color: #1b5e91;
+$link-hover-color: #13446b;
+$border-color: #e4e2dc;
+
+// Typography Defaults
+$font-family-sans-serif: 'Inter', 'Ubuntu', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+$font-family-monospace: 'JetBrains Mono', 'JetBrainsMono NF', 'DejaVu Sans Mono', monospace;
+$headings-font-family: 'Plus Jakarta Sans', 'Inter', 'Ubuntu', system-ui, sans-serif;
+$font-size-root: 16.25px;
+$line-height-base: 1.78;
+$headings-font-weight: 700;
+$headings-color: #141820;
+
+/*-- scss:rules --*/
+:root {
+  --wtp-font-sans: 'Inter', 'Ubuntu', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+  --wtp-font-heading: 'Plus Jakarta Sans', 'Inter', 'Ubuntu', system-ui, sans-serif;
+  --wtp-font-mono: 'JetBrains Mono', 'JetBrainsMono NF', 'DejaVu Sans Mono', monospace;
+
+  --wtp-brand: #1b5e91;
+  --wtp-brand-strong: #13446b;
+  --wtp-brand-soft: rgba(27, 94, 145, 0.09);
+  --wtp-teal: #1b7a6e;
+  --wtp-teal-soft: rgba(27, 122, 110, 0.10);
+
+  // Warm Matte Paper Surfaces (anti-glare for long technical reading)
+  --wtp-bg: #fbfbf9;
+  --wtp-surface: #ffffff;
+  --wtp-surface-subtle: #f4f3ef;
+  --wtp-surface-elevated: #edece6;
+  --wtp-sidebar-bg: #f4f3ef;
+  --wtp-topbar-bg: rgba(251, 251, 249, 0.90);
+
+  // Soft High-Contrast Charcoal Ink
+  --wtp-ink: #252a34;
+  --wtp-ink-strong: #141820;
+  --wtp-ink-muted: #5b6370;
+  --wtp-ink-faint: #8a929e;
+
+  --wtp-border: #e4e2dc;
+  --wtp-border-subtle: #eceae4;
+  --wtp-border-strong: #d0cec6;
+
+  --wtp-nav-active-bg: rgba(27, 94, 145, 0.10);
+  --wtp-nav-hover-bg: rgba(20, 24, 32, 0.045);
+
+  --wtp-code-bg: #f0efe9;
+  --wtp-code-ink: #184e7a;
+  --wtp-cite-bg: #f4f3ef;
+  --wtp-cite-ink: #555e6b;
+  --wtp-cite-border: #dcdad2;
+  --wtp-kks-bg: #edf4fa;
+  --wtp-kks-ink: #164973;
+  --wtp-kks-border: #c5daec;
+  --wtp-align-bg: #fbf5e9;
+  --wtp-align-ink: #94550d;
+  --wtp-align-border: #ebd4a7;
+
+  --wtp-hero-bg: linear-gradient(135deg, #f5f8fb 0%, #eef4f8 55%, #f1f7f5 100%);
+  --wtp-hero-border: #d2e0ec;
+
+  --wtp-table-head-bg: #f1f0eb;
+  --wtp-table-head-border: #cfcdc5;
+  --wtp-table-stripe: #fafaf7;
+  --wtp-table-hover: rgba(27, 94, 145, 0.045);
+
+  // Low-saturation Matte Callouts (restful on eyes)
+  --wtp-note-accent: #1b5e91;
+  --wtp-note-bg: #f7fafd;
+  --wtp-note-head: rgba(27, 94, 145, 0.09);
+  --wtp-note-border: rgba(27, 94, 145, 0.23);
+  --wtp-note-title: #14446b;
+
+  --wtp-tip-accent: #1b7a6e;
+  --wtp-tip-bg: #f6fbf9;
+  --wtp-tip-head: rgba(27, 122, 110, 0.09);
+  --wtp-tip-border: rgba(27, 122, 110, 0.24);
+  --wtp-tip-title: #12564d;
+
+  --wtp-warn-accent: #b86e14;
+  --wtp-warn-bg: #fdfaf3;
+  --wtp-warn-head: rgba(184, 110, 20, 0.10);
+  --wtp-warn-border: rgba(184, 110, 20, 0.26);
+  --wtp-warn-title: #824b0b;
+
+  --wtp-caution-accent: #be3434;
+  --wtp-caution-bg: #fdf7f7;
+  --wtp-caution-head: rgba(190, 52, 52, 0.09);
+  --wtp-caution-border: rgba(190, 52, 52, 0.24);
+  --wtp-caution-title: #8c2222;
+
+  --wtp-shadow-xs: 0 1px 2px rgba(20, 24, 32, 0.035);
+  --wtp-shadow-sm: 0 2px 8px -2px rgba(20, 24, 32, 0.055), 0 1px 3px -1px rgba(20, 24, 32, 0.035);
+  --wtp-shadow-md: 0 8px 20px -6px rgba(20, 24, 32, 0.08), 0 2px 6px -2px rgba(20, 24, 32, 0.04);
+}

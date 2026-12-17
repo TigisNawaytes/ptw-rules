@@ -1,0 +1,1291 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+
+// ============================================================================
+// 1. BASE TYPOGRAPHY & READING ERGONOMICS
+// ============================================================================
+html {
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  background-color: var(--wtp-bg);
+  color: var(--wtp-ink);
+  font-family: var(--wtp-font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.004em;
+  line-height: 1.78;
+}
+
+main.content {
+  padding-top: 1.25rem;
+  padding-bottom: 3rem;
+}
+
+main.content p {
+  margin-bottom: 1.12rem;
+  color: var(--wtp-ink);
+}
+
+main.content strong,
+main.content b {
+  color: var(--wtp-ink-strong);
+  font-weight: 600;
+}
+
+main.content ul,
+main.content ol {
+  padding-left: 1.45rem;
+  margin-bottom: 1.2rem;
+}
+
+main.content li {
+  margin-bottom: 0.42rem;
+  line-height: 1.7;
+}
+
+main.content li::marker {
+  color: var(--wtp-brand);
+  font-weight: 600;
+}
+
+main.content a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+// Blockquote — Editorial Reference Highlight
+main.content blockquote.blockquote {
+  background: var(--wtp-surface-subtle);
+  border-left: 3.5px solid var(--wtp-brand);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.35rem 0;
+  font-size: 0.95rem;
+  color: var(--wtp-ink);
+  box-shadow: var(--wtp-shadow-xs);
+}
+
+main.content blockquote.blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+// Eliminate redundant <hr> placed directly before a new <section> heading
+main.content section > hr:last-child {
+  display: none;
+}
+
+main.content hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--wtp-border-strong) 0%, var(--wtp-border) 75%, transparent 100%);
+  margin: 2.1rem 0;
+  opacity: 0.7;
+}
+
+// ============================================================================
+// 2. HEADINGS & SECTION NUMBERING HIERARCHY
+// ============================================================================
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--wtp-font-heading);
+  color: var(--wtp-ink-strong);
+  letter-spacing: -0.022em;
+  line-height: 1.3;
+}
+
+main.content h1.unnumbered {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--wtp-border);
+}
+
+main.content h2 {
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--wtp-ink-strong);
+  margin-top: 2.65rem;
+  margin-bottom: 0.95rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--wtp-border);
+}
+
+main.content h3 {
+  font-size: 1.13rem;
+  font-weight: 700;
+  color: var(--wtp-ink-strong);
+  margin-top: 1.9rem;
+  margin-bottom: 0.75rem;
+}
+
+main.content h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 1.45rem;
+  margin-bottom: 0.55rem;
+}
+
+main.content h2 .header-section-number,
+main.content h3 .header-section-number {
+  display: inline-block;
+  font-family: var(--wtp-font-mono);
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--wtp-brand);
+  background: var(--wtp-brand-soft);
+  padding: 0.08rem 0.45rem;
+  margin-right: 0.4rem;
+  border-radius: 5px;
+  letter-spacing: -0.01em;
+  vertical-align: baseline;
+}
+
+// ============================================================================
+// 3. HERO COVER (index.html) & CHAPTER TITLE HEADERS
+// ============================================================================
+#title-block-header.wtp-hero-cover {
+  position: relative;
+  background: var(--wtp-hero-bg);
+  border: 1px solid var(--wtp-hero-border);
+  border-top: 4px solid var(--wtp-brand);
+  border-radius: 14px;
+  padding: 2rem 2.15rem 1.65rem;
+  margin-bottom: 2.1rem;
+  box-shadow: var(--wtp-shadow-sm);
+}
+
+.wtp-cover-eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.wtp-eyebrow-tag {
+  background: var(--wtp-brand);
+  color: #ffffff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+}
+
+.wtp-eyebrow-sep {
+  color: var(--wtp-ink-faint);
+}
+
+.wtp-eyebrow-plant {
+  color: var(--wtp-teal);
+  font-family: var(--wtp-font-mono);
+  font-size: 0.74rem;
+}
+
+#title-block-header.wtp-hero-cover h1.title {
+  font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.2;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.55rem;
+  color: var(--wtp-ink-strong);
+}
+
+#title-block-header.wtp-hero-cover .subtitle.lead {
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--wtp-ink-muted);
+  font-weight: 400;
+  margin-bottom: 1.35rem;
+}
+
+#title-block-header.wtp-hero-cover .quarto-title-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--wtp-hero-border);
+}
+
+#title-block-header .quarto-title-meta-heading {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--wtp-ink-muted);
+  margin-bottom: 0.15rem;
+}
+
+#title-block-header .quarto-title-meta-contents p {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--wtp-ink-strong);
+  margin-bottom: 0;
+}
+
+// Chapter Title Block (Chapters 1..11 & Appendices)
+#title-block-header.wtp-chapter-header {
+  margin-bottom: 1.85rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 2px solid var(--wtp-border);
+  position: relative;
+}
+
+#title-block-header.wtp-chapter-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 84px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--wtp-brand), var(--wtp-teal));
+}
+
+#title-block-header .quarto-title-breadcrumbs .breadcrumb {
+  margin-bottom: 0.75rem;
+  font-size: 0.77rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+#title-block-header .quarto-title-breadcrumbs .breadcrumb-item a {
+  color: var(--wtp-ink-muted);
+  text-decoration: none;
+}
+
+#title-block-header .quarto-title-breadcrumbs .breadcrumb-item a:hover {
+  color: var(--wtp-brand);
+}
+
+#title-block-header.wtp-chapter-header h1.title {
+  font-size: clamp(1.5rem, 2.45vw, 1.88rem);
+  font-weight: 800;
+  line-height: 1.25;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.3rem;
+}
+
+#title-block-header.wtp-chapter-header h1.title .chapter-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.3rem;
+  height: 2.3rem;
+  padding: 0 0.55rem;
+  border-radius: 9px;
+  background: var(--wtp-brand-soft);
+  border: 1px solid var(--wtp-kks-border);
+  color: var(--wtp-brand);
+  font-family: var(--wtp-font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 0.08rem;
+}
+
+.wtp-reading-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--wtp-ink-muted);
+}
+
+.wtp-reading-meta i {
+  color: var(--wtp-brand);
+  margin-right: 0.2rem;
+}
+
+.wtp-reading-meta .wtp-meta-dot {
+  color: var(--wtp-ink-faint);
+}
+
+// ============================================================================
+// 4. INLINE CODE & SEMANTIC ENGINEERING CHIPS
+// ============================================================================
+code, pre {
+  font-family: var(--wtp-font-mono);
+}
+
+:not(pre) > code {
+  background-color: var(--wtp-code-bg);
+  color: var(--wtp-code-ink);
+  padding: 0.12rem 0.4rem;
+  border-radius: 5px;
+  font-size: 0.84em;
+  font-weight: 500;
+}
+
+// Bracketed Source Citations: `[EPRI 1019635, ...]` / `[O&M WTP Vol.1, ...]`
+code.wtp-cite-chip {
+  background-color: var(--wtp-cite-bg) !important;
+  color: var(--wtp-cite-ink) !important;
+  border: 1px solid var(--wtp-cite-border);
+  font-family: var(--wtp-font-sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  padding: 0.08rem 0.42rem;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  letter-spacing: 0;
+  vertical-align: baseline;
+}
+
+// KKS Plant Equipment Codes: `P1GB`, `P1GBB10–40BB001`
+code.wtp-kks-chip {
+  background-color: var(--wtp-kks-bg) !important;
+  color: var(--wtp-kks-ink) !important;
+  border: 1px solid var(--wtp-kks-border);
+  font-size: 0.81em;
+  font-weight: 600;
+  padding: 0.1rem 0.42rem;
+  border-radius: 5px;
+}
+
+// Alignment / Gap IDs: `ALIGN-01`
+code.wtp-align-chip {
+  background-color: var(--wtp-align-bg) !important;
+  color: var(--wtp-align-ink) !important;
+  border: 1px solid var(--wtp-align-border);
+  font-size: 0.8em;
+  font-weight: 700;
+  padding: 0.1rem 0.42rem;
+  border-radius: 5px;
+}
+
+// ============================================================================
+// 5. 4-LAYER SEMANTIC CALLOUT SYSTEM
+// ============================================================================
+div.callout {
+  border-radius: 10px !important;
+  margin: 1.4rem 0 !important;
+  box-shadow: var(--wtp-shadow-xs);
+  overflow: hidden;
+}
+
+div.callout .callout-header {
+  padding: 0.65rem 1rem !important;
+  font-family: var(--wtp-font-heading);
+  font-weight: 700;
+  font-size: 0.9rem !important;
+  letter-spacing: -0.01em;
+}
+
+div.callout .callout-body-container {
+  padding: 0.9rem 1.1rem !important;
+  font-size: 0.935rem;
+  line-height: 1.68;
+}
+
+div.callout .callout-body > :last-child,
+div.callout .callout-body ul:last-child,
+div.callout .callout-body ol:last-child,
+div.callout .callout-body p:last-child {
+  margin-bottom: 0 !important;
+}
+
+// Layer 1: Plant Design Basis — CPS P1GB (Note)
+div.callout-note.callout {
+  background-color: var(--wtp-note-bg) !important;
+  border: 1px solid var(--wtp-note-border) !important;
+  border-left: 4.5px solid var(--wtp-note-accent) !important;
+}
+div.callout-note.callout .callout-header {
+  background-color: var(--wtp-note-head) !important;
+  color: var(--wtp-note-title) !important;
+}
+
+// Layer 2: Standar & Teori — EPRI 1019635 (Tip)
+div.callout-tip.callout {
+  background-color: var(--wtp-tip-bg) !important;
+  border: 1px solid var(--wtp-tip-border) !important;
+  border-left: 4.5px solid var(--wtp-tip-accent) !important;
+}
+div.callout-tip.callout .callout-header {
+  background-color: var(--wtp-tip-head) !important;
+  color: var(--wtp-tip-title) !important;
+}
+
+// Layer 3: Catatan Penyelarasan & Verifikasi Teknis (Warning)
+div.callout-warning.callout {
+  background-color: var(--wtp-warn-bg) !important;
+  border: 1px solid var(--wtp-warn-border) !important;
+  border-left: 4.5px solid var(--wtp-warn-accent) !important;
+}
+div.callout-warning.callout .callout-header {
+  background-color: var(--wtp-warn-head) !important;
+  color: var(--wtp-warn-title) !important;
+}
+
+// Layer 4: Peringatan Operasi & Interlock (Caution)
+div.callout-caution.callout {
+  background-color: var(--wtp-caution-bg) !important;
+  border: 1px solid var(--wtp-caution-border) !important;
+  border-left: 4.5px solid var(--wtp-caution-accent) !important;
+}
+div.callout-caution.callout .callout-header {
+  background-color: var(--wtp-caution-head) !important;
+  color: var(--wtp-caution-title) !important;
+}
+
+// ============================================================================
+// 6. ENGINEERING DATA TABLES
+// ============================================================================
+.wtp-table-card {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--wtp-surface);
+  border: 1px solid var(--wtp-border);
+  border-radius: 10px;
+  box-shadow: var(--wtp-shadow-xs);
+  margin: 1.25rem 0 1.65rem;
+}
+
+.wtp-table-card table,
+main.content table.table {
+  width: 100%;
+  margin-bottom: 0 !important;
+  border: none !important;
+  border-collapse: collapse;
+  table-layout: auto !important;
+  font-size: 0.89rem;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  background-color: transparent;
+}
+
+// Fix Pandoc proportional pipe-table col widths distorting narrow vs wide columns
+.wtp-table-card table colgroup col,
+main.content table colgroup col {
+  width: auto !important;
+}
+
+main.content thead th {
+  background-color: var(--wtp-table-head-bg) !important;
+  color: var(--wtp-ink-strong) !important;
+  font-family: var(--wtp-font-heading);
+  font-size: 0.79rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  padding: 0.75rem 0.95rem !important;
+  border-bottom: 2px solid var(--wtp-table-head-border) !important;
+  border-top: none !important;
+  vertical-align: middle;
+}
+
+main.content tbody td {
+  padding: 0.7rem 0.95rem !important;
+  border-bottom: 1px solid var(--wtp-border-subtle) !important;
+  color: var(--wtp-ink);
+  vertical-align: top;
+}
+
+main.content tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+main.content tbody tr:nth-child(even) {
+  background-color: var(--wtp-table-stripe);
+}
+
+main.content tbody tr {
+  transition: background-color 0.12s ease;
+}
+
+main.content tbody tr:hover {
+  background-color: var(--wtp-table-hover) !important;
+}
+
+// ============================================================================
+// 7. MERMAID PROCESS FLOW DIAGRAMS
+// ============================================================================
+main.content .cell-output-display:has(svg),
+main.content .cell-output-display:has(.mermaid-js),
+main.content pre.mermaid {
+  background-color: var(--wtp-surface);
+  border: 1px solid var(--wtp-border);
+  border-radius: 12px;
+  padding: 1.25rem 1.15rem 1rem;
+  margin: 1.25rem 0 1.6rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  text-align: center;
+  box-shadow: var(--wtp-shadow-xs);
+}
+
+main.content .cell-output-display figure.figure {
+  margin-bottom: 0;
+}
+
+main.content .cell-output-display svg {
+  height: auto;
+}
+
+.wtp-diagram-hint {
+  font-size: 0.74rem;
+  color: var(--wtp-ink-muted);
+  margin-top: 0.55rem;
+  text-align: right;
+  font-style: italic;
+}
+
+// Editorial Figure & Chart Cards (PNG/SVG charts in chapters)
+main.content .quarto-figure {
+  background-color: var(--wtp-surface);
+  border: 1px solid var(--wtp-border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem 0.85rem;
+  margin: 1.35rem 0 1.65rem;
+  box-shadow: var(--wtp-shadow-xs);
+}
+
+main.content .quarto-figure figure.figure {
+  margin-bottom: 0;
+  width: 100%;
+}
+
+main.content .quarto-figure p {
+  margin-bottom: 0.65rem;
+}
+
+main.content .quarto-figure img.figure-img {
+  border-radius: 7px;
+  display: block;
+  margin: 0 auto;
+}
+
+main.content .quarto-figure figcaption {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--wtp-ink-muted);
+  text-align: center;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--wtp-border-subtle);
+}
+
+// ============================================================================
+// 8. LEFT SIDEBAR NAVIGATION & RIGHT MARGIN TOC
+// ============================================================================
+#quarto-sidebar {
+  background-color: var(--wtp-sidebar-bg) !important;
+  border-right: 1px solid var(--wtp-border) !important;
+}
+
+#quarto-sidebar .sidebar-header {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--wtp-border);
+  margin-bottom: 0.5rem;
+}
+
+#quarto-sidebar .sidebar-logo {
+  max-height: 38px;
+  width: auto;
+  margin-bottom: 0.35rem;
+}
+
+#quarto-sidebar .sidebar-title a {
+  font-family: var(--wtp-font-heading);
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--wtp-ink-strong) !important;
+  text-decoration: none;
+}
+
+.wtp-sidebar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.wtp-plant-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--wtp-font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--wtp-teal);
+  background: var(--wtp-teal-soft);
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+}
+
+.wtp-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-family: var(--wtp-font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--wtp-ink-strong) !important;
+  background: var(--wtp-surface);
+  border: 1px solid var(--wtp-border-strong);
+  padding: 0.16rem 0.52rem;
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+
+.wtp-pdf-btn i {
+  color: #dc2626;
+}
+
+.wtp-pdf-btn:hover {
+  border-color: var(--wtp-brand);
+  color: var(--wtp-brand) !important;
+  box-shadow: var(--wtp-shadow-xs);
+}
+
+// Sidebar Search Input
+#quarto-search .aa-Form,
+#quarto-sidebar .quarto-search- results,
+#quarto-sidebar input.form-control {
+  border-radius: 8px !important;
+  border-color: var(--wtp-border-strong) !important;
+  background-color: var(--wtp-surface) !important;
+  font-size: 0.83rem !important;
+}
+
+// Sidebar Part Section Headers ("BAGIAN I — FONDASI & AIR BAKU")
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container {
+  margin-top: 0.95rem;
+  margin-bottom: 0.2rem;
+  padding: 0.2rem 0.4rem;
+}
+
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-family: var(--wtp-font-heading);
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--wtp-ink-muted) !important;
+}
+
+// Sidebar Chapter Links with Hanging Number Alignment
+#quarto-sidebar .sidebar-section .sidebar-item-container .sidebar-link,
+#quarto-sidebar > .sidebar-menu-container > ul > .sidebar-item:not(.sidebar-item-section) .sidebar-link {
+  border-radius: 7px;
+  padding: 0.4rem 0.6rem;
+  margin: 0.08rem 0.2rem;
+  font-size: 0.85rem;
+  line-height: 1.38;
+  color: var(--wtp-ink) !important;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+#quarto-sidebar .sidebar-section .sidebar-link .menu-text {
+  display: flex;
+  align-items: baseline;
+  gap: 0.42rem;
+}
+
+#quarto-sidebar .sidebar-section .sidebar-link .chapter-number {
+  font-family: var(--wtp-font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--wtp-ink-faint);
+  min-width: 1.3rem;
+  flex-shrink: 0;
+}
+
+#quarto-sidebar .sidebar-link:hover {
+  background-color: var(--wtp-nav-hover-bg);
+  color: var(--wtp-ink-strong) !important;
+}
+
+#quarto-sidebar .sidebar-link.active {
+  background-color: var(--wtp-nav-active-bg) !important;
+  color: var(--wtp-brand) !important;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--wtp-brand);
+}
+
+#quarto-sidebar .sidebar-link.active .chapter-number {
+  color: var(--wtp-brand);
+  font-weight: 700;
+}
+
+// Mobile / Tablet Top Secondary Navbar
+header#quarto-header .quarto-secondary-nav {
+  background-color: var(--wtp-topbar-bg) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--wtp-border);
+}
+
+// Right Margin Table of Contents ("Daftar Isi Bab")
+#TOC {
+  padding-left: 0.25rem;
+}
+
+#TOC #toc-title {
+  font-family: var(--wtp-font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--wtp-ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+#TOC > ul {
+  border-left: 1.5px solid var(--wtp-border);
+  padding-left: 0;
+}
+
+#TOC ul li a.nav-link {
+  font-size: 0.815rem;
+  line-height: 1.42;
+  padding: 0.28rem 0.6rem 0.28rem 0.8rem;
+  color: var(--wtp-ink-muted) !important;
+  border-left: 2px solid transparent;
+  margin-left: -1.5px;
+  border-radius: 0 6px 6px 0;
+  transition: all 0.14s ease;
+}
+
+#TOC ul li a.nav-link .header-section-number {
+  font-family: var(--wtp-font-mono);
+  font-size: 0.75rem;
+  color: var(--wtp-ink-faint);
+  margin-right: 0.25rem;
+}
+
+#TOC ul li a.nav-link:hover {
+  color: var(--wtp-ink-strong) !important;
+}
+
+#TOC ul li a.nav-link.active {
+  color: var(--wtp-brand) !important;
+  font-weight: 600;
+  border-left-color: var(--wtp-brand);
+  background-color: var(--wtp-nav-active-bg);
+}
+
+#TOC ul li a.nav-link.active .header-section-number {
+  color: var(--wtp-brand);
+}
+
+// ============================================================================
+// 9. PREVIOUS / NEXT CHAPTER PAGINATION CARDS & FOOTER
+// ============================================================================
+nav.page-navigation {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--wtp-border);
+}
+
+nav.page-navigation .nav-page {
+  max-width: 100%;
+}
+
+nav.page-navigation .pagination-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 0.95rem 1.15rem;
+  background-color: var(--wtp-surface);
+  border: 1px solid var(--wtp-border);
+  border-radius: 10px;
+  text-decoration: none !important;
+  box-shadow: var(--wtp-shadow-xs);
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+nav.page-navigation .nav-page-next .pagination-link {
+  text-align: right;
+  align-items: flex-end;
+}
+
+nav.page-navigation .nav-page-previous .pagination-link {
+  text-align: left;
+  align-items: flex-start;
+}
+
+nav.page-navigation .pagination-link > i.bi {
+  display: none;
+}
+
+nav.page-navigation .wtp-nav-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--wtp-ink-muted);
+  margin-bottom: 0.28rem;
+}
+
+nav.page-navigation .nav-page-text {
+  font-family: var(--wtp-font-heading);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--wtp-ink-strong);
+}
+
+nav.page-navigation .pagination-link:hover {
+  border-color: var(--wtp-brand);
+  box-shadow: var(--wtp-shadow-md);
+  transform: translateY(-1px);
+}
+
+nav.page-navigation .pagination-link:hover .nav-page-text,
+nav.page-navigation .pagination-link:hover .wtp-nav-eyebrow {
+  color: var(--wtp-brand);
+}
+
+footer.footer .nav-footer {
+  background-color: var(--wtp-surface-subtle);
+  border-top: 1px solid var(--wtp-border);
+  font-size: 0.79rem;
+  color: var(--wtp-ink-muted);
+  padding: 0.85rem 1.25rem;
+}
+
+// ============================================================================
+// 10. TOP READING PROGRESS BAR & FLOATING BACK-TO-TOP
+// ============================================================================
+#wtp-reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 2000;
+  background: transparent;
+  pointer-events: none;
+}
+
+#wtp-reading-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--wtp-brand) 0%, var(--wtp-teal) 100%);
+  transition: width 0.08s linear;
+}
+
+#wtp-back-to-top {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.35rem;
+  width: 2.45rem;
+  height: 2.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--wtp-border-strong);
+  background-color: var(--wtp-surface);
+  color: var(--wtp-ink-strong);
+  box-shadow: var(--wtp-shadow-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: all 0.2s ease;
+  z-index: 1050;
+}
+
+#wtp-back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#wtp-back-to-top:hover {
+  background-color: var(--wtp-brand);
+  border-color: var(--wtp-brand);
+  color: #ffffff;
+}
+
+// ============================================================================
+// 11. RESPONSIVE MOBILE / TABLET & PRINT POLISH
+// ============================================================================
+@media (max-width: 991.98px) {
+  // Reclaim horizontal reading space on mobile/tablet (override wide desktop gutter)
+  #quarto-content.page-columns {
+    grid-template-columns: [screen-start] 0.65rem [screen-start-inset page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, 1fr) [body-content-end body-end body-end-outset page-end-inset page-end screen-end-inset] 0.65rem [screen-end] !important;
+    column-gap: 0 !important;
+  }
+
+  main.content {
+    padding: 0.85rem 0.35rem 2.5rem !important;
+    font-size: 0.96rem;
+    line-height: 1.72;
+  }
+
+  // Clean single-line mobile top navbar & breadcrumb
+  header#quarto-header .quarto-secondary-nav {
+    padding: 0.35rem 0.6rem !important;
+    min-height: 46px;
+  }
+
+  header#quarto-header .quarto-secondary-nav .container-fluid {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  header#quarto-header .quarto-page-breadcrumbs {
+    min-width: 0;
+    flex: 1 1 auto;
+    overflow: hidden;
+  }
+
+  header#quarto-header .quarto-page-breadcrumbs .breadcrumb {
+    flex-wrap: nowrap !important;
+    overflow: hidden;
+    margin-bottom: 0;
+    font-size: 0.8rem;
+    line-height: 1.25;
+  }
+
+  header#quarto-header .quarto-page-breadcrumbs .breadcrumb-item {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  // Hide parent part in mobile top bar when chapter title is present so title stays readable
+  header#quarto-header .quarto-page-breadcrumbs .breadcrumb-item:not(:last-child) {
+    display: none;
+  }
+
+  header#quarto-header .quarto-page-breadcrumbs .breadcrumb-item:last-child::before {
+    display: none !important;
+    padding: 0 !important;
+  }
+
+  // Mobile Sidebar Drawer (Daftar Isi) — compact, full word-wrap, no clipped titles
+  #quarto-sidebar {
+    width: min(82vw, 290px) !important;
+    max-width: 82vw !important;
+    padding: 0.55rem 0.65rem 2.5rem !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #quarto-sidebar > * {
+    padding-right: 0 !important;
+  }
+
+  #quarto-sidebar .sidebar-header {
+    padding-top: 0.15rem;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.35rem;
+  }
+
+  #quarto-sidebar .sidebar-logo {
+    max-height: 28px;
+    margin-bottom: 0.25rem;
+  }
+
+  #quarto-sidebar .sidebar-title a {
+    font-size: 0.88rem;
+    line-height: 1.25;
+  }
+
+  .wtp-sidebar-meta {
+    margin-top: 0.4rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .wtp-plant-pill,
+  .wtp-pdf-btn {
+    font-size: 0.66rem;
+    padding: 0.14rem 0.42rem;
+  }
+
+  #quarto-sidebar .sidebar-menu-container {
+    white-space: normal !important;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  #quarto-sidebar .sidebar-item-section > .sidebar-item-container {
+    margin-top: 0.6rem;
+    margin-bottom: 0.1rem;
+    padding: 0.15rem 0.3rem;
+  }
+
+  #quarto-sidebar .sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+    font-size: 0.66rem;
+    white-space: normal !important;
+    line-height: 1.3;
+  }
+
+  #quarto-sidebar .sidebar-section .sidebar-item-container .sidebar-link,
+  #quarto-sidebar > .sidebar-menu-container > ul > .sidebar-item:not(.sidebar-item-section) .sidebar-link {
+    padding: 0.34rem 0.5rem;
+    margin: 0.05rem 0;
+    font-size: 0.8rem;
+    line-height: 1.32;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  #quarto-sidebar .sidebar-section .sidebar-link .menu-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.38rem;
+    white-space: normal !important;
+    min-width: 0;
+  }
+
+  #quarto-sidebar .sidebar-section .sidebar-link .chapter-title {
+    white-space: normal !important;
+    word-break: break-word;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  #quarto-sidebar .sidebar-section .sidebar-link .chapter-number {
+    font-size: 0.72rem;
+    min-width: 1.15rem;
+    padding-top: 0.06rem;
+  }
+
+  // Hero cover (index.html)
+  #title-block-header.wtp-hero-cover {
+    padding: 1.25rem 1.1rem 1.15rem;
+    border-radius: 11px;
+    margin-bottom: 1.5rem;
+  }
+
+  .wtp-cover-eyebrow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .wtp-eyebrow-sep {
+    display: none;
+  }
+
+  #title-block-header.wtp-hero-cover h1.title {
+    font-size: 1.48rem;
+  }
+
+  #title-block-header.wtp-hero-cover .subtitle.lead {
+    font-size: 0.92rem;
+    margin-bottom: 1rem;
+  }
+
+  #title-block-header.wtp-hero-cover .quarto-title-meta {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    padding-top: 0.85rem;
+  }
+
+  // Chapter header
+  #title-block-header.wtp-chapter-header {
+    margin-bottom: 1.35rem;
+    padding-bottom: 0.95rem;
+  }
+
+  #title-block-header.wtp-chapter-header h1.title {
+    font-size: 1.38rem;
+    gap: 0.55rem;
+    line-height: 1.28;
+  }
+
+  #title-block-header.wtp-chapter-header h1.title .chapter-number {
+    min-width: 1.95rem;
+    height: 1.95rem;
+    font-size: 0.92rem;
+    border-radius: 7px;
+  }
+
+  .wtp-reading-meta {
+    font-size: 0.76rem;
+    gap: 0.45rem;
+    margin-top: 0.6rem;
+  }
+
+  .wtp-reading-meta .wtp-meta-dot {
+    display: none;
+  }
+
+  // Headings
+  main.content h1.unnumbered {
+    font-size: 1.38rem;
+    margin-top: 1.25rem;
+  }
+
+  main.content h2 {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  main.content h3 {
+    font-size: 1.04rem;
+    margin-top: 1.45rem;
+  }
+
+  main.content ul,
+  main.content ol {
+    padding-left: 1.2rem;
+  }
+
+  main.content blockquote.blockquote {
+    padding: 0.8rem 0.95rem;
+    font-size: 0.9rem;
+    margin: 1rem 0;
+  }
+
+  // Callouts
+  div.callout {
+    margin: 1.1rem 0 !important;
+    border-radius: 8px !important;
+  }
+
+  div.callout .callout-header {
+    padding: 0.55rem 0.85rem !important;
+    font-size: 0.86rem !important;
+  }
+
+  div.callout .callout-body-container {
+    padding: 0.75rem 0.85rem !important;
+    font-size: 0.89rem;
+    line-height: 1.62;
+  }
+
+  // Inline code & citation chips
+  :not(pre) > code {
+    font-size: 0.82em;
+    padding: 0.08rem 0.32rem;
+    word-break: break-word;
+  }
+
+  code.wtp-cite-chip {
+    font-size: 0.72rem;
+    padding: 0.05rem 0.34rem;
+  }
+
+  // Engineering tables on mobile: smooth horizontal scroll, never squished
+  .wtp-table-card {
+    margin: 1rem 0 1.35rem;
+    border-radius: 8px;
+  }
+
+  .wtp-table-card table,
+  main.content table.table {
+    font-size: 0.82rem;
+    line-height: 1.48;
+    min-width: 520px;
+  }
+
+  main.content thead th {
+    font-size: 0.75rem;
+    padding: 0.55rem 0.65rem !important;
+  }
+
+  main.content tbody td {
+    padding: 0.52rem 0.65rem !important;
+  }
+
+  // Diagrams & images
+  main.content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  main.content .cell-output-display:has(svg),
+  main.content .cell-output-display:has(.mermaid-js) {
+    padding: 0.85rem 0.75rem 0.7rem;
+    border-radius: 8px;
+  }
+
+  // Bottom pagination & footer
+  nav.page-navigation {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    margin-top: 2rem;
+    padding-top: 1.1rem;
+  }
+
+  nav.page-navigation .pagination-link {
+    padding: 0.75rem 0.9rem;
+  }
+
+  nav.page-navigation .nav-page-next .pagination-link {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  footer.footer .nav-footer {
+    flex-direction: column;
+    gap: 0.35rem;
+    text-align: center;
+    padding: 0.8rem 0.75rem;
+    font-size: 0.74rem;
+  }
+
+  #wtp-back-to-top {
+    right: 0.85rem;
+    bottom: 0.85rem;
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+@media print {
+  #quarto-sidebar,
+  #quarto-margin-sidebar,
+  #quarto-header,
+  #wtp-reading-progress,
+  #wtp-back-to-top,
+  nav.page-navigation,
+  footer.footer {
+    display: none !important;
+  }
+
+  body,
+  main.content {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10.5pt;
+  }
+
+  .wtp-table-card,
+  div.callout {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,16 @@
+# 1–3. Pendahuluan: Tujuan, Ruang Lingkup & Wewenang
+
+## 1. Objectives (Tujuan)
+
+`CPS PTW Rules` disediakan untuk memastikan bahwa setiap personel yang bekerja pada `Plant` dan `Apparatus` yang tercakup dalam `PTW Rules` ini berada dalam kondisi aman dan terlindungi dari bahaya yang timbul dari sistem elektro-mekanik. Seluruh pekerjaan yang direncanakan harus dikaji oleh personel dengan kompetensi yang memadai untuk menentukan langkah pengamanan (*precautions*) apa saja yang diperlukan guna mencapai keselamatan dari sistem tersebut (*safety from that system*), rincian pekerjaan yang diperlukan untuk memperbaiki kerusakan (*defect*), serta instruksi rutinnya.
+
+## 2. Scope (Ruang Lingkup)
+
+Ruang lingkup prosedur ini adalah mengelola secara aman seluruh aktivitas pemeliharaan (*maintenance*) yang dilaksanakan pada seluruh `Plant` dan peralatan di lokasi Cirebon Power Services. Prosedur ini berlaku bagi seluruh pekerjaan yang dilaksanakan baik oleh Operator, Tim Maintenance, maupun Kontraktor, serta setiap karyawan pada `Plant` dan peralatannya.
+
+## 3. Responsibilities and Authorities (Tanggung Jawab dan Wewenang)
+
+- **3.1.** *Section Chief* dan *Shift Leader* bertanggung jawab untuk merencanakan, mengawasi, dan melapor kepada *Operations Manager* sesuai dengan proses produksi dan `PTW Rules`.
+- **3.2.** *Operations Manager* bertanggung jawab mengendalikan agar proses kerja dijalankan sesuai prosedur, berkoordinasi dengan tim lain selama perencanaan, serta melaporkan aktivitas kepada *Operations Director*.
+- **3.3.** *Operations Director* memegang tanggung jawab keseluruhan atas prosedur ini dan pembaruan instruksi ini.
+- **3.4.** Tim Operator, Tim Maintenance, dan Tim HSE bertanggung jawab memastikan kepatuhan terhadap prosedur ini.

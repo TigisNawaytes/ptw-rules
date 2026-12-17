@@ -1,0 +1,96 @@
+# 7.1–7.3 Kebijakan, Filosofi, Prinsip & Ketentuan Umum
+
+## 7.1 CPS Permit to Work Rules (Aturan PTW CPS)
+
+`CPS PTW Rules` disediakan untuk memastikan bahwa setiap personel yang bekerja pada `Plant` dan `Apparatus` yang tercakup dalam `PTW Rules` ini terlindungi dari bahaya yang timbul dari sistem elektro-mekanik.
+
+`PTW Rules`—yang bersifat wajib (*mandatory*)—tersusun atas *General Provisions* (Ketentuan Umum) dan *Basic PTW Rules* (Aturan Dasar PTW), bersama bagian-bagian yang mengatur *Procedures for Safety Documents and Keys* (Prosedur Dokumen Keselamatan dan Kunci), *Responsibilities of Persons* (Tanggung Jawab Personel), dan *Definitions* (Definisi). Aturan ini didukung oleh prosedur pendukung CPS yang bersifat wajib serta dokumen wajib dan dokumen panduan lainnya.
+<!-- page 12 -->
+
+Pernyataan mengenai *Policy, Philosophy and Principles* (Kebijakan, Filosofi, dan Prinsip) yang disetujui oleh CPS sebagai landasan aturan ini juga disertakan. Pernyataan tersebut tidak menjadi bagian dari pasal aturan yang mengikat, namun dicantumkan sebagai informasi umum bagi pihak-pihak yang terkait dengan penerapan aturan ini.
+
+Merupakan kewajiban bagi seluruh pihak yang terlibat dalam pengendalian, penyiapan, serta pelaksanaan pekerjaan atau pengujian pada—atau berdekatan dengan—sistem elektro-mekanik yang tercakup dalam Aturan ini untuk memahami secara menyeluruh aspek `PTW Rules` dan dokumen pendukung yang relevan dengan aktivitasnya masing-masing. Selain tanggung jawab dan persyaratan spesifik yang ditetapkan oleh Aturan ini, seluruh pihak memiliki kewajiban umum untuk memahami dan mematuhi peraturan perundang-undangan yang berlaku atas setiap aktivitas yang mereka jalani.
+
+## 7.2 Policy, Philosophy and Principle (Kebijakan, Filosofi, dan Prinsip)
+
+### 7.2.1 Policy (Kebijakan)
+Tujuan utamanya adalah, sejauh wajar dan layak diterapkan, mencegah seluruh kecelakaan, cedera, atau risiko terhadap kesehatan.
+
+CPS akan, sejauh wajar dan layak diterapkan, menetapkan standar yang mematuhi seluruh ketentuan perundang-undangan terkait kesehatan dan keselamatan kerja sehubungan dengan dampaknya terhadap karyawan, pelanggan, kontraktor, tamu, dan masyarakat umum.
+
+Kebijakan ini—yang didukung oleh prosedur yang `Approved` serta `PTW Rules` yang terperinci—diterapkan pada seluruh aktivitas yang dilaksanakan oleh CPS.
+
+Setiap karyawan `wajib (shall)` menyadari tanggung jawab pribadi dalam mematuhi aturan dan prosedur PTW CPS, serta akan didorong untuk mengembangkan pengetahuan, kepedulian, dan semangat terhadap kesehatan dan keselamatan kerja.
+
+Agar berjalan efektif, kebijakan kesehatan dan keselamatan kerja ini menuntut komitmen serta keterlibatan aktif Direksi, Manajer, Supervisor, dan seluruh staf guna menumbuhkan kesadaran keselamatan, sikap positif, serta upaya berkelanjutan dalam meningkatkan kinerja keselamatan.
+
+<!-- page 13 -->
+### 7.2.2 Philosophy (Filosofi)
+- **7.2.2.1** Peralatan listrik (`Apparatus`) dan peralatan mekanis (`Plant`) milik CPS saling terhubung membentuk sistem elektro-mekanik. Karena karakteristik listrik dan mekanisnya, sistem tersebut mengandung bahaya bawaan (*inherent dangers*). Sistem ini dirancang sedemikian rupa sehingga ketika berada dalam mode operasi normal, sistem dapat dioperasikan tanpa bahaya apabila prosedur rutin dan peralatan yang sesuai digunakan secara benar.
+- **7.2.2.2** Apabila pekerjaan selain pengoperasian harus dilaksanakan dan memengaruhi `Plant` serta `Apparatus`—sehingga perlu keluar dari mode operasi normal atau menyimpang dari prosedur operasi rutin—maka perlu ditetapkan aturan untuk mencapai keselamatan dari bahaya bawaan (*inherent dangers*) tersebut.
+- **7.2.2.3** `Electrical and Mechanical PTW Rules` ini didasarkan pada filosofi bahwa aturan sebaiknya merumuskan secara ringkas dan jelas tindakan-tindakan yang harus dilaksanakan, serta mengidentifikasi praktik yang sebaiknya diikuti, guna menciptakan kondisi di mana personel yang harus bekerja pada `Plant` dan `Apparatus` terlindungi dari bahaya bawaan dan berada dalam kondisi *“safe from the system”* (`Safety from the System`).
+- **7.2.2.4** Setiap kali pekerjaan dilaksanakan dan memengaruhi `Plant` serta `Apparatus` yang merupakan bagian dari `System`, dapat timbul dua jenis bahaya:
+  - *(i)* Jenis pertama adalah bahaya yang melekat pada `System` (*inherent in the system*) akibat fungsi desain `Plant` dan `Apparatus`; filosofi ini mensyaratkan agar Aturan, ketika diterapkan, mewujudkan keselamatan personel saat bekerja dari bahaya bawaan tersebut pada awal maupun sepanjang pelaksanaan pekerjaan;
+  - *(ii)* Jenis kedua adalah bahaya yang timbul dari lingkungan di dan sekitar titik kerja yang tidak terkait dengan `System`. Aturan ini tidak dirancang untuk merinci cara
+<!-- page 14 -->
+  mencapai keselamatan dari jenis bahaya kedua ini—yang dapat timbul kapan pun pekerjaan dilakukan, misalnya dari metode kerja atau sarana akses—tetapi Aturan ini menetapkan pembagian tanggung jawab atas pencapaian keselamatan dari bahaya jenis tersebut.
+- **7.2.2.5** Untuk melaksanakan pekerjaan yang memengaruhi `Plant` dan `Apparatus` di dalam suatu `System`, prosedur yang harus dijalankan dapat dibagi ke dalam tahapan berikut:
+  - *(i)* Menyediakan/melepaskan `Plant` dan `Apparatus` terkait agar siap untuk pekerjaan yang diperlukan;
+  - *(ii)* Menetapkan kondisi untuk melindungi personel dari bahaya bawaan `System`;
+  - *(iii)* Melaksanakan pekerjaan yang diperlukan;
+  - *(iv)* Menyatakan `Clearance` atas `Plant` dan `Apparatus` setelah pekerjaan selesai atau dihentikan;
+  - *(v)* Memulihkan (*restoration*) `Plant` dan `Apparatus` ke kondisi normalnya di dalam `System`.
+- **7.2.2.6** Untuk mencapai keselamatan pada tahapan-tahapan di atas, Aturan ini mensyaratkan agar peran-peran tertentu (*defined persons*) diberi tanggung jawab untuk:
+  - *(i)* Menetapkan kondisi aman bagi personel untuk bekerja pada `Plant` dan `Apparatus`;
+  - *(ii)* Memeriksa bahwa kondisi aman telah terbentuk untuk pekerjaan pada `Plant` dan `Apparatus` yang telah diisolasi (`Isolated`) dari `System`, **atau**
+  - *(iii)* Mengidentifikasi prosedur khusus yang tepat untuk diterapkan apabila pekerjaan harus dilakukan pada `Plant` dan `Apparatus` yang tetap berenergi (*energized*), serta
+  - *(iv)* Selanjutnya menerbitkan kewenangan tertulis (*written authority*) untuk memulai pekerjaan, dan pada akhirnya membatalkan (`canceling`) kewenangan tertulis tersebut saat pekerjaan berakhir;
+  - *(v)* Menerima kewenangan tertulis untuk memulai pekerjaan, mengawasi keselamatan selama pekerjaan berlangsung, dan menyelesaikan (`clearing`) kewenangan tertulis tersebut ketika pekerjaan berakhir.
+<!-- page 15 -->
+- **7.2.2.7** Oleh karena itu, Aturan untuk mencapai keselamatan pekerja dari bahaya bawaan `System` dibatasi pada penentuan:
+  - *(i)* Tindakan yang diperlukan guna menjamin keselamatan pada tiap tahapan di atas di mana bahaya dapat timbul dari fungsi desain `Plant` dan `Apparatus`;
+  - *(ii)* Tanggung jawab personel dalam menjamin keselamatan pada tiap tahapan di atas dari bahaya yang timbul akibat fungsi desain `Plant` dan `Apparatus`; dan terkait bahaya umum (`General Safety`) yang muncul kapan pun pekerjaan dilakukan, Aturan ini dibatasi pada:
+  - *(iii)* Mengidentifikasi peran personel yang bertanggung jawab mewujudkan keselamatan dari bahaya umum tersebut.
+- **7.2.2.8** Aturan ini akan didukung oleh *CPS PTW Rules Codes of Practice* dan *Local Management Instructions* untuk merinci prosedur penerapan Aturan secara efektif dan efisien, serta memastikan Aturan diterapkan secara konsisten di seluruh lingkungan CPS.
+
+### 7.2.3 Principle (Prinsip)
+- **7.2.3.1** Untuk memenuhi persyaratan filosofi tersebut, prinsip-prinsip berikut diadopsi dalam menyusun Aturan:
+  - *(i)* Aturan ini mengutamakan keselamatan manusia (`persons`) terlebih dahulu, baru kemudian `Plant` dan `Apparatus`;
+  - *(ii)* Apabila pekerjaan akan dilaksanakan pada `High Voltage Apparatus`, sarana utama mencapai keselamatan adalah melalui isolasi (`Isolation`) dari `System` yang diikuti dengan pembumian (`Earthing`), kecuali saat bekerja pada atau menguji `Apparatus` yang bertegangan (`Live`). Untuk pengecualian tersebut, sarana mencapai keselamatan adalah melalui penerapan prosedur khusus;
+  - *(iii)* Pada `Low Voltage Apparatus`, sarana utama mencapai keselamatan adalah—apabila wajar dan layak diterapkan—melalui isolasi dari `System`. Jika isolasi tidak wajar dan layak diterapkan, keselamatan dicapai melalui penerapan prosedur khusus;
+<!-- page 16 -->
+  - *(iv)* Apabila pekerjaan akan dilaksanakan pada sistem mekanis (`mechanical plant systems`), sarana utama mencapai keselamatan adalah melalui isolasi dari `System` yang diikuti pengosongan (`draining`), pelepas tekanan (`venting`), dan pembilasan/pembersihan (`purging`) sebagaimana mestinya, kecuali apabila pekerjaan mengharuskan `Plant` tetap berenergi (*energised*). Untuk pengecualian tersebut, sarana mencapai keselamatan adalah melalui penerapan prosedur khusus;
+  - *(v)* Sarana mendasar untuk melindungi personel yang bekerja adalah penerapan dan pemeliharaan sarana pengamanan utama pada `7.2.3.1 (ii)`, `(iii)`, dan `(iv)` yang didukung tindakan yang tepat untuk menjaga efektivitasnya, misalnya penguncian (`locking off`) perangkat isolasi;
+  - *(vi)* Penunjukan (*nomination*) personel untuk menjalankan tugas tertentu di bawah Aturan ini bersifat formal, meskipun dapat merupakan bagian dari tanggung jawab rutin mereka;
+  - *(vii)* Penerapan Aturan ini `wajib (shall)` memastikan terciptanya situasi aman di seluruh batas area kendali (*control area boundaries*) dan antarmuka operasional (*operational interfaces*), baik yang seluruhnya maupun sebagian berada dalam yurisdiksi CPS;
+  - *(viii)* Untuk mencapai *“safety from the system”* (`Safety from the System`)—yakni keselamatan dari bahaya yang timbul akibat fungsi desain `Plant` dan `Apparatus`—masing-masing dari lima tahapan pada bagian filosofi `7.2.2.5` akan melibatkan satu atau lebih fungsi berikut:
+    - *(a) ‘Safety Co-ordination’ (Koordinasi Keselamatan):* meliputi pemberian instruksi sebelum pekerjaan dimulai untuk menerapkan langkah pengamanan, dan—setelah pekerjaan selesai—pemberian instruksi untuk mencabut langkah pengamanan;
+    - *(b) ‘Making Safe / Restoration of Plant and Apparatus’ (Pengamanan / Pemulihan Peralatan):* meliputi tindakan sebelum pekerjaan dimulai untuk mengamankan `Plant` dan `Apparatus` agar siap dikerjakan tanpa mengganggu pengoperasian sistem lain serta menerbitkan `Safety Document`; dan setelah pekerjaan selesai serta `Safety Document`
+<!-- page 17 -->
+      dibatalkan (*cancellation*), mengambil tindakan untuk mengembalikan `Plant` dan `Apparatus` beroperasi kembali atau ke kondisi *stand-by* tanpa mengganggu pengoperasian sistem lain;
+    - *(c) ‘Work’ (Pelaksanaan Kerja):* meliputi penerimaan `Safety Document`, pelaksanaan pekerjaan yang diperlukan hingga selesai atau dihentikan, serta—setelah area kerja dibersihkan—penyelesaian (`Clearance`) atas `Safety Document`.
+- **7.2.3.2** Ketiga fungsi di atas mencakup tanggung jawab terpisah yang berbeda satu sama lain dan diperlakukan secara tersendiri dalam Aturan ini.
+- **7.2.3.3** Aturan ini tidak menetapkan jumlah personel yang diperlukan untuk menjalankan ketiga fungsi tersebut. Namun, agar Aturan dapat diterapkan secara efisien, sering kali diperlukan dua orang atau lebih untuk menjalankan ketiga fungsi terpisah tersebut mengingat kompleksitas teknis dan geografis pada sistem CPS.
+- **7.2.3.4** Aturan ini tidak melarang satu individu menjalankan ketiga fungsi tersebut secara pribadi; untuk tugas tertentu, satu orang dapat mengambil tanggung jawab koordinasi keselamatan, menyiapkan `Plant` dan `Apparatus` berdasarkan instruksinya sendiri, menerbitkan `Safety Document` kepada dirinya sendiri, melaksanakan pekerjaan, melakukan `Clearance` dan `Cancellation` atas `Safety Document`, serta memulihkan `Plant` dan `Apparatus` ke kondisi operasi.
+
+---
+
+## 7.3 General Provisions (Ketentuan Umum)
+
+### 7.3.1 General Safety (Keselamatan Umum)
+Selain persyaratan yang ditetapkan dalam `CPS PTW Rules` untuk mewujudkan `Safety from the System`, keselamatan pekerja `wajib (shall)` pula dicapai dengan menjaga `General Safety` setiap saat di dan sekitar tempat kerja.
+
+Sebelum pekerjaan atau pengujian dimulai, menjadi tanggung jawab pribadi `Nominated Supervisor` yang bersangkutan untuk memastikan sendiri bahwa langkah pengamanan telah diambil guna mewujudkan `General Safety` di dan sekitar tempat kerja.
+
+Setelah pekerjaan atau pengujian dimulai, `Person` yang bertanggung jawab atas pekerjaan atau pengujian tersebut `wajib (shall)` terus menjaga kondisi yang menjamin `General Safety`.
+<!-- page 18 -->
+`Person` tersebut `wajib (shall)` juga memastikan bahwa kondisi area kerja lain tidak terganggu oleh aktivitas yang menjadi tanggung jawabnya. Pelaksanaan tanggung jawab atas `General Safety` akan dicapai sebagai bagian dari pola normal pendelegasian dan pengendalian manajemen dengan memastikan seluruh aktivitas sesuai dengan instruksi dan panduan yang berlaku.
+
+### 7.3.2 Additional PTW Rules And Procedures (Aturan dan Prosedur PTW Tambahan)
+Selain `CPS PTW Rules`, aturan terkait lain yang diterbitkan oleh CPS atau otoritas lain serta persyaratan dalam dokumen wajib pendukung `wajib (shall)` dipatuhi. Dokumen panduan sebaiknya dipatuhi sesuai instruksi manajemen. Daftar prosedur pendukung `PTW Rules` tercantum sebagai Lampiran 6 *[Catatan: merujuk pada daftar lampiran dalam SOP asli]*.
+
+### 7.3.3 Special Instructions (Instruksi Khusus)
+Pekerjaan pada atau pengujian terhadap `Plant` dan `Apparatus` yang tidak dapat—atau karena alasan khusus sebaiknya tidak—diterapkan Aturan ini, sebaiknya dilaksanakan dengan cara yang `Approved` yang `wajib (shall)` dikonfirmasi secara tertulis.
+
+### 7.3.4 Objections On Safety Grounds (Keberatan atas Dasar Keselamatan)
+Setiap `Person` yang menerima instruksi dalam penerapan Aturan ini `wajib (shall)` melaporkan kepada `Person` yang menerbitkan instruksi tersebut apabila memiliki keberatan atas dasar keselamatan (*objections on safety grounds*) untuk melaksanakannya. Setiap keberatan tersebut `wajib (shall)` kemudian ditangani dengan cara yang `Approved`.

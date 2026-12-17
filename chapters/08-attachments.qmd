@@ -1,0 +1,123 @@
+# 8. Attachments (Lampiran — Hal. 61–72)
+
+Daftar lampiran pada halaman 61 (di TOC/Bab 8 tertulis kode `602-01..07`, sedangkan pada kepala formulir aktual hal. 62–72 tertulis `603-01..07`):
+- **8.1** `CPS-OPR-MP-FR-SOP-602-01` (`603-01` Rev.01) — *Limited Work Certificate Form* (Hal. 62–63)
+- **8.2** `CPS-OPR-MP-FR-SOP-602-02` (`603-02` Rev.01) — *Permit To Work Form* (Hal. 64–65)
+- **8.3** `CPS-OPR-MP-FR-SOP-602-03` (`603-03` Rev.01) — *Permit To Work ROMP Form* (Hal. 66–67)
+- **8.4** `CPS-OPR-MP-FR-SOP-602-04` (`603-04` Rev.01) — *Sanction for Test Form* (Hal. 68–69)
+- **8.5** `CPS-OPR-MP-FR-SOP-602-05` (`603-05` Rev.01) — *Working Party Form* (Hal. 70)
+- **8.6** `CPS-OPR-MP-FR-SOP-602-06` (`603-06` Rev.01) — *Verbal Log* (Hal. 71)
+- **8.7** `CPS-OPR-MP-FR-SOP-602-07` (`603-07` Rev.00) — *SPRS Form* (Hal. 72)
+
+Berikut panduan terjemahan isi kolom dari ketujuh formulir lampiran tersebut:
+
+---
+
+<!-- page 62 -->
+## 8.1 Formulir `Limited Work Certificate` (`CPS-OPR-MP-FR-SOP-603-01 Rev.01` — Hal. 62–63)
+
+- **Kop Formulir:** Nomor Dokumen (`NO`) & Nomor `KEY SAFE` (`NO`). *(Pada PDF hal. 62 terdapat contoh pengisian: Location `CIREBON POWER PLANT`, Plant/Apparatus `UNIT 1 EMERGANCY BATTERY SYSTEM`, Work `EQUALIZING CHARGE OF BATTERY SYSTEM`, dengan catatan koordinasi Operator CCR, bahaya kejut tegangan tinggi, isolasi tambahan dengan CCR, kerja sesuai lampiran, serta penggunaan perkakas dan PPE yang tepat).*
+- **Section 1:**
+  - `(i) LOCATION` → Lokasi pekerjaan/pengujian.
+  - `(ii) PLANT/APPARATUS IDENTIFICATION` → Identitas `Plant`/`Apparatus`.
+  - `(iii) WORK / TESTING TO BE DONE` → Uraian pekerjaan/pengujian yang akan dilakukan.
+- **Section 2:**
+  - `(i) LIMITS OF WORK/TESTING OR WORK AREA OR OTHER PRECAUTION TAKEN TO ACHIEVE SAFETY FROM THE SYSTEM` → Batas pekerjaan/pengujian atau area kerja atau langkah pengamanan lain yang diambil untuk mencapai `Safety from the System`.
+    - Pernyataan cek: *"`Caution Notices` telah dipasang di seluruh titik isolasi\*"* (`*N/A` jika tidak berlaku).
+  - `(ii) FURTHER PRECAUTIONS TO BE TAKEN DURING THE COURSE OF WORK/TESTING TO AVOID SYSTEM DERIVED HAZARDS` → Langkah pengamanan lanjutan yang harus diambil selama pekerjaan/pengujian berlangsung untuk menghindari bahaya yang berasal dari `System`.
+  - Pernyataan pengalihan: *"This `Limited Work Certificate` `must` only be transferred under the `Personal Supervision` of a `Senior Authorised Person`\*"* → `LWC` ini hanya boleh dialihkan di bawah `Personal Supervision` dari `Senior Authorised Person` (`*N/A` jika tidak berlaku). Ditandatangani `Senior Authorised Person` (jam & tanggal).
+- **Section 3 — `ISSUE` (Penerbitan):**
+  - Mencatat: `(i) Key Safe Key (No.)*`, `(ii) Safety Keys (No. off)*`, `(iii) Selected Person's Report (No)*`, `(iv) Other items*`.
+  - Persetujuan `Control Person`: *"Persetujuan `Control Person(s)` telah diperoleh untuk pekerjaan/pengujian pada Section 1\*"* *(hanya diperlukan apabila pekerjaan/pengujian dapat memengaruhi `Plant` dan/atau `Apparatus` yang sedang beroperasi)*.
+  - Ditandatangani `Senior Authorised Person` yang bertanggung jawab menerbitkan dokumen (jam & tanggal).
+- **Section 4 — `RECEIPT` (Penerimaan):**
+  - Pernyataan: *"Saya memahami dan menerima tanggung jawab saya di bawah Dokumen ini serta mengakui penerimaan item-item pada Section 3."*
+  - Ditandatangani, Nama (*huruf balok*), selaku `Competent Person` dari Perusahaan/Departemen (jam & tanggal).
+<!-- page 63 -->
+- **Section 5 — `CLEARANCE` (Penyelesaian):**
+  - Pernyataan: *"Saya mensertifikasi bahwa seluruh personel yang bekerja di bawah Dokumen ini telah ditarik mundur dari, dan diperingatkan untuk tidak melanjutkan pekerjaan pada, `Plant`/`Apparatus` pada Section 1. Seluruh perlengkapan, perkakas, `Drain Earths`, dan material lepas telah disingkirkan serta pelindung (*guards*) dan pintu akses telah dipasang kembali, kecuali untuk\*"* (ruang isian pengecualian).
+  - Ditandatangani `Competent Person` yang bertanggung jawab melakukan `Clearance` Dokumen ini (jam & tanggal).
+- **Section 6 — `CANCELLATION` (Pembatalan):**
+  - Pernyataan: *"Saya mensertifikasi bahwa seluruh item yang diterbitkan pada Section 3 telah dipertanggungjawabkan. `Control Person(s)` telah diberi tahu mengenai selesainya pekerjaan di bawah Dokumen ini dan pembatasan apa pun untuk mengembalikan `Plant`/`Apparatus` ke kondisi operasi."*
+  - Ditandatangani `Senior Authorised Person` yang bertanggung jawab membatalkan Dokumen ini (jam & tanggal).
+- **Tabel `TRANSFER RECORD` (Catatan Pengalihan):**
+  - **PART 1:** *Person Surrendering Document* (Orang yang Menyerahkan Dokumen), Jam/Tanggal.
+  - **PART 2:** *Senior Authorised Person receiving suspended Document* (`SAP` yang menerima dokumen yang ditangguhkan), Jam/Tanggal.
+  - **PART 3:** *Person receiving reissued Document* (Orang yang menerima dokumen terbit ulang), *Senior Authorised Person* (pengawas pengalihan / penerima dokumen ditangguhkan), Jam/Tanggal.
+
+---
+
+<!-- page 64 -->
+## 8.2 Formulir `Permit To Work` (`CPS-OPR-MP-FR-SOP-603-02 Rev.01` — Hal. 64–65)
+
+- **Kop Formulir:** `PERMIT TO WORK`, Nomor Dokumen (`NO`), Nomor `KEY SAFE` (`NO`).
+- **Section 1:** `(i) LOCATION`, `(ii) PLANT/APPARATUS IDENTIFICATION`, `(iii) WORK / TESTING TO BE DONE`.
+- **Section 2:**
+  - `(i) PRECAUTIONS TAKEN TO ACHIEVE SAFETY FROM THE SYSTEM` → Nyatakan titik-titik di mana `Plant`/`Apparatus` telah dibuat `Isolated` dan rinci posisi `Earthing Devices` yang dipasang. Nyatakan tindakan yang diambil untuk menghindari `Danger` melalui *draining*, *venting*, *purging*, serta penahanan atau pembuangan energi tersimpan (*stored energy*). Disertai pernyataan *"`Caution Notices` telah dipasang di seluruh titik isolasi\*"*.
+  - `(ii) FURTHER PRECAUTIONS TO BE TAKEN DURING THE COURSE OF WORK/TESTING TO AVOID SYSTEM DERIVED HAZARDS` → Langkah pengamanan lanjutan selama pekerjaan/pengujian.
+  - Sertifikasi `SAP`: *"Saya mensertifikasi bahwa langkah pengamanan pada Section 2(i) bersama langkah pengamanan pada Section 2(ii) memadai untuk mewujudkan `Safety from the System` sehubungan dengan pekerjaan pada Section 1."*
+  - Pernyataan transfer: *"`Permit To Work` ini hanya boleh dialihkan di bawah `Personal Supervision` dari `Senior Authorised Person`\*"* + tanda tangan `SAP` (jam & tanggal).
+- **Section 3 (`ISSUE`), Section 4 (`RECEIPT`), Section 5 (`CLEARANCE` — hal. 65), Section 6 (`CANCELLATION` — hal. 65), dan `TRANSFER RECORD`:** Format pernyataan sama dengan Formulir `LWC` (8.1). *(Catatan: untuk pekerjaan internal pada 5 peralatan di pasal `7.5.3.5.3`, Section 5 wajib ikut ditandatangani `Nominated Engineer`.)*
+
+---
+
+<!-- page 66 -->
+## 8.3 Formulir `Permit To Work with Restoration of Motive Power` (`CPS-OPR-MP-FR-SOP-603-03 Rev.01` — Hal. 66–67)
+
+- **Kop Formulir:** `PERMIT TO WORK WITH RESTORATION OF MOTIVE POWER`, Nomor Dokumen (`NO`), Nomor `KEY SAFE` (`NO`).
+- **Section 1:** `(i) LOCATION`, `(ii) PLANT/APPARATUS IDENTIFICATION`, `(iii) WORK / TESTING TO BE DONE`.
+- **Section 2:**
+  - `(i) PRECAUTIONS TAKEN TO ACHIEVE SAFETY FROM THE SYSTEM` → Titik isolasi, posisi `Earthing Devices`, tindakan *draining/venting/purging*/pelepasan *stored energy*, dan pemasangan `Caution Notices`.
+  - `(ii) MOTIVE POWER SUPPLIES AVAILABLE FOR RESTORATION` → **Khusus PTW-ROMP:** rincian pasokan tenaga penggerak (*motive power supplies*) yang tersedia untuk dipulihkan selama pekerjaan.
+  - `(iii) FURTHER PRECAUTIONS TO BE TAKEN DURING THE COURSE OF WORK/TESTING TO AVOID SYSTEM DERIVED HAZARDS` *(pada formulir tercetak `ii)`)* → Langkah pengamanan lanjutan selama pekerjaan/pengujian.
+  - Sertifikasi `SAP`: *"Saya mensertifikasi bahwa langkah pengamanan pada Section 2(i) bersama langkah pengamanan pada Section 2(iii) serta prosedur `Approved` `Restoration Of Motive Power (ROMP)` memadai untuk mewujudkan `Safety From the System` sehubungan dengan pekerjaan pada Section 1."*
+  - Pernyataan wajib (tanpa tanda bintang `*`): *"`Permit for Work (ROMP)` ini harus hanya dialihkan di bawah `Personal Supervision` dari `Senior Authorised Person`"* + tanda tangan `SAP`.
+- **Section 3 (`ISSUE`), Section 4 (`RECEIPT`), Section 5 (`CLEARANCE` — hal. 67), Section 6 (`CANCELLATION` — hal. 67), dan `TRANSFER RECORD`:** Format sama dengan Formulir PTW (8.2) *(pada Section 3 di formulir hal. 66 tidak terdapat baris persetujuan `Control Person` terpisah)*.
+
+---
+
+<!-- page 68 -->
+## 8.4 Formulir `Sanction For Test` (`CPS-OPR-MP-FR-SOP-603-04 Rev.01` — Hal. 68–69)
+
+- **Kop Formulir:** `SANCTION FOR TEST`, Nomor Dokumen (`NO`), Nomor `KEY SAFE` (`NO`).
+- **Section 1:** `(i) LOCATION`, `(ii) PLANT/APPARATUS IDENTIFICATION`, `(iii) WORK / TESTING TO BE DONE`.
+- **Section 2:**
+  - `(i) PRECAUTIONS TAKEN TO ACHIEVE SAFETY FROM THE SYSTEM` → Titik isolasi, posisi `Earthing Devices`, *draining/venting/purging*/pelepasan *stored energy*, dan pemasangan `Caution Notices`.
+  - `(ii) SAFETY PRECAUTIONS WHICH MAYBE CHANGED BY THE RECIPIENT` → **Khusus SFT:** nyatakan titik-titik isolasi—termasuk posisi `Earthing Devices` dan sumber pasokan pengujian (*test supplies*)—yang boleh dipulihkan/diubah oleh penerima demi keperluan pengujian.
+  - `(iii) FURTHER PRECAUTIONS TO BE TAKEN DURING THE COURSE OF WORK/TESTING TO AVOID SYSTEM DERIVED HAZARDS` *(pada formulir tercetak `(ii)`)* → Langkah pengamanan lanjutan selama pengujian.
+- **Section 3 — `ISSUE` (Penerbitan):**
+  - Pernyataan khusus `SFT`: *"Untuk keperluan pengujian `Plant`/`Apparatus` yang dirinci pada Section 1, tanggung jawab memastikan `Safety From the System` serta keselamatan dari peralatan uji ditugaskan kepada `Authorised Person` yang membawahi pengujian."*
+  - Daftar item (`Key Safe Key`, `Safety Keys`, `Selected Person's Report`, `Other items`), persetujuan `Control Person(s)*`, dan tanda tangan `SAP`.
+- **Section 4 (`RECEIPT`), Section 5 (`CLEARANCE` — hal. 69), Section 6 (`CANCELLATION` — hal. 69), dan `TRANSFER RECORD`:** Format sama dengan Formulir di atas, diisi untuk penarikan tim pengujian dan pembatalan `SFT`.
+
+---
+
+<!-- page 70 -->
+## 8.5 Formulir Pernyataan `Working Party` (`CPS-OPR-MP-FR-SOP-603-05 Rev.01` — Hal. 70)
+
+- **Judul:** *Form of Declaration to be signed by `Competent Persons` in Charge of `Working Parties` Working Under a `Safety Document` Retained in a `Card Safe`* (Formulir Pernyataan untuk Ditandatangani oleh `Competent Persons` yang Membawahi `Working Parties` di Bawah `Safety Document` yang Disimpan di `Card Safe`).
+- **Header:** Pilihan `*PERMIT TO WORK / LIMITED WORK CERTIFICATE` (`*Coret yang tidak perlu`) & Nomor Dokumen.
+- **Kolom Kiri (Mulai Kerja / Penerimaan oleh `Working Party` Tambahan):**
+  - Pernyataan: *"Saya telah membaca `Safety Document` di atas dan, sebagai `Competent Person` yang membawahi `Working Party` tambahan, memahami dan menerima tanggung jawab saya di bawahnya."*
+  - Kolom tanda tangan: Paraf/Tanda tangan `Nominated Supervisor` · Tanda tangan `Competent Person` (Nama, Dept/Perusahaan) · Jam & Tanggal.
+- **Kolom Kanan (Selesai Kerja / Penarikan `Working Party`):**
+  - Pernyataan: *"Sebagai `Competent Person` yang membawahi suatu `Working Party`, saya mensertifikasi bahwa seluruh personel dalam `Working Party` saya telah ditarik mundur dari dan diperingatkan untuk tidak bekerja pada `Plant`/`Apparatus` pada Section 1 `Safety Document` di atas. Seluruh perlengkapan, perkakas, dan material lepas yang digunakan oleh `Working Party` saya telah disingkirkan, pelindung dan pintu akses telah dipasang kembali kecuali sebagaimana dinyatakan."*
+  - Kolom tanda tangan: Tanda tangan `Competent Person` · Jam & Tanggal · Pengecualian (*Exceptions*).
+
+---
+
+<!-- page 71 -->
+## 8.6 Formulir `Verbal Permit Log` (`CPS-OPR-MP-FR-SOP-603-06 Rev.01` — Hal. 71)
+
+Tabel buku log untuk mencatat pekerjaan di bawah `Verbal Instruction` (tanpa `Safety Document`), berisi kolom:
+- `No` · `WO Number` (Nomor Work Order) · `WO Description` (Uraian Pekerjaan) · `SAP Incharge` (`SAP` penanggung jawab) · `CP Incharge` (`CP` penanggung jawab) · `Start Work` (`Date` & `Time`) · `Closing Work` (`Date` & `Time`) · `Cancel Verbal Permit` · `Remark` (Catatan).
+
+---
+
+<!-- page 72 -->
+## 8.7 Formulir `Safety Precautions Record Sheet (SPRS)` (`CPS-OPR-MP-FR-SOP-603-07 Rev.00` — Hal. 72)
+
+Lembar pencatatan pelaksanaan isolasi/pengamanan oleh `Authorised Person` sebelum `Safety Document` diterbitkan dan saat pemulihan (*de-isolation*):
+- **Header:** `SAFETY PRECAUTIONS RECORD SHEET No.`, `KEY SAFE No.`, `Location: CIREBON POWER STATION`, `Unit: UNIT 1`, `Plant`, `Work To Be Done`, `Permit Type`.
+- **Tabel Isolasi / Pengamanan:** Kolom untuk nomor `Safety Key` (`Safety Key No`), daftar langkah pengamanan/isolasi, serta tanda tangan/tanggal saat **Isolasi (`Isol`)** dan **De-isolasi (`De-Isol`)** (`Sig/Date`).
+- **Bagian Bawah:** `ADDITIONAL DETAIL` (Rincian Tambahan) serta blok pengesahan `CONTROL PERSON` (`Sign`, `Name`, `Date/Time`).

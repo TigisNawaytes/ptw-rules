@@ -1,0 +1,192 @@
+# 7.5 Procedure for Safety Document and Keys (Prosedur Dokumen Keselamatan dan Kunci)
+
+## 7.5.1 General (Umum)
+- **7.5.1.1** Bagian `7.5` dari Aturan ini memuat prosedur yang berkaitan dengan `Safety Documents` dan `Keys`. Personel yang terlibat dalam prosedur ini harus memahami dan menjalankan perannya masing-masing dengan benar.
+- **7.5.1.2** Aturan ini berfokus pada prinsip-prinsip pencapaian keselamatan dari `Danger` bawaan `Plant` dan `Apparatus`. Tata cara rinci tentang bagaimana tujuan, tanggung jawab, dan persyaratan pada Bagian `7.4`–`7.6` harus dipenuhi `wajib (shall)` tunduk pada *Local management instructions*.
+- **7.5.1.3** Tercakup dalam Bagian `7.5` adalah prosedur yang memungkinkan lebih dari satu `Working Party` bekerja di bawah suatu `Safety Document` yang sesuai, serta
+<!-- page 28 -->
+  prosedur pengalihan (*transfer*) `Safety Documents`. Untuk kepentingan kedua prosedur tersebut, `Safety Documents` dibagi menjadi dua kategori:
+  - *(i)* `Safety Documents` yang, karena sifat pekerjaannya, wajib disimpan secara pribadi (*retained personally*) oleh penerimanya (`recipient`), yang mengambil alih kendali penuh atas pekerjaan beserta seluruh personel yang bekerja di bawah ketentuan dokumen tersebut. Apabila `Safety Document` semacam ini dialihkan (`transferred`), seorang `Senior Authorised Person` akan memberikan `Personal Supervision` atas prosedur penerbitan ulang (*reissue*) tersebut;
+  - *(ii)* `Safety Documents` yang disimpan dalam penyimpanan aman (`card safe retained`) oleh `Nominated Supervisors` namun tetap terpajang (*on display*), dan di bawah dokumen tersebut—setelah pekerjaan dimulai—`Working Parties` lain dapat ditugaskan bekerja sepanjang kondisi tertentu dipenuhi. Dalam kasus ini, kesinambungan kerja yang aman dialihkan secara efektif lintas pola kerja (*working patterns*) melalui sistem gembok/kunci yang dipasang dan dilepas pada `Card Safes` oleh `Competent Persons` yang membawahi `Working Parties` serta kepatuhan mereka terhadap kondisi yang ditetapkan.
+
+## 7.5.2 Limited Work Certificate (`LWC`)
+
+### 7.5.2.1 Preparation (Penyiapan)
+- **7.5.2.1.1** Setelah selesainya setiap langkah pengamanan yang dinilai perlu untuk melengkapi instruksi tertulis guna mencapai `Safety from the System`, `Authorised Person(s)` yang bertanggung jawab `wajib (shall)` mengisi dan menandatangani catatan mengenai langkah pengamanan yang telah diambil.
+- **7.5.2.1.2** Apabila sesuai, `Keys` `wajib (shall)` ditempatkan di dalam suatu `Key Safe` yang `wajib (shall)` dikunci (`Locked`) dengan sebuah `Key Safe Key`. Dalam hal tersebut, `Senior Authorised Person` `wajib (shall)` mengamankan `Key Safe` tersebut menggunakan `Control Key`.
+- **7.5.2.1.3** `Senior Authorised Person` `wajib (shall)` menetapkan batas-batas pekerjaan, pengujian, atau area kerja yang diperlukan untuk mencapai
+<!-- page 29 -->
+  `Safety from the System` pada Section 2(i) dari `Limited Work Certificate`, beserta rincian langkah pengamanan apa pun yang telah diterapkan.
+- **7.5.2.1.4** Apabila `Senior Authorised Person` memandang perlu, sebuah laporan `wajib (shall)` dimintakan dari `Selected Person` mengenai langkah pengamanan tambahan untuk menyingkirkan atau mencegah `Danger`.
+- **7.5.2.1.5** Setiap langkah pengamanan tambahan yang harus diambil selama berlangsungnya pekerjaan atau pengujian untuk mempertahankan `Safety from the System` `wajib (shall)` dicantumkan oleh `Senior Authorised Person` pada Section 2(ii) dari `Limited Work Certificate`. Hal ini `wajib (shall)` mencakup langkah pengamanan yang berasal dari laporan `Selected Person`.
+- **7.5.2.1.6** `Senior Authorised Person` `wajib (shall)` melengkapi Section 1 dan Section 2 dari `Limited Work Certificate`, dengan memperoleh rincian dan konfirmasi langkah pengamanan yang telah diambil dari `Authorised Person(s)` apabila sesuai.
+- **7.5.2.1.7** Pada saat menandatangani Section 2 dari `Limited Work Certificate`, `Senior Authorised Person` `wajib (shall)` menuliskan rincian pada Section 3 dokumen tersebut mengenai—apabila sesuai—`Key Safe Key`, `Safety Keys`, `Selected Person's Report`, serta item lain yang akan diterbitkan bersama `Limited Work Certificate`.
+
+### 7.5.2.2 Issue and Receipt (Penerbitan dan Penerimaan)
+- **7.5.2.2.1** Apabila pekerjaan atau pengujian yang terkait dengan `Limited Work Certificate` dapat memengaruhi `Plant` dan/atau `Apparatus` yang sedang beroperasi, `Senior Authorised Person` `wajib (shall)` memperoleh persetujuan (*agreement*) dari `Control Person` untuk pekerjaan atau pengujian tersebut.
+- **7.5.2.2.2** Seorang `Senior Authorised Person` `wajib (shall)` menandatangani Section 3 dari `Limited Work Certificate` dan `wajib (shall)` menerbitkannya bersama
+<!-- page 30 -->
+  `Keys`, `Selected Person's Report`, serta item terkait lainnya.
+- **7.5.2.2.3** Penerima (`recipient`) `Limited Work Certificate` `wajib (shall)` menandatangani Section 4 dokumen tersebut dan menyimpannya dalam penjagaan aman bersama item-item terkait yang diterbitkan dan tercantum pada dokumen.
+- **7.5.2.2.4** Apabila suatu `Limited Work Certificate` diterbitkan:
+  - *(i)* untuk pekerjaan atau pengujian yang berdekatan erat dengan, namun di luar `Safety Distance` dari, konduktor `High Voltage` terbuka, **atau**
+  - *(ii)* seorang `Senior Authorised Person` telah memutuskan bahwa prosedur pengalihannya (`transfer`) `wajib (shall)` diberikan `Personal Supervision` oleh `Senior Authorised Person`,
+
+  maka penerima `Limited Work Certificate` tersebut `wajib (shall)` menyimpan dokumen itu beserta setiap `Keys` di bawah penguasaannya sendiri (`Personally Retained`). Selama pekerjaan atau pengujian di bawah `Limited Work Certificate` berlangsung, personel tambahan dapat melaksanakan pekerjaan atau pengujian di bawah `Limited Work Certificate` tersebut hanya setelah mereka menerima instruksi yang memadai dari `Nominated Supervisor`—yang memiliki pengetahuan cukup mengenai pekerjaan/pengujian yang akan dilakukan serta isi `Limited Work Certificate`—dan telah melapor secara langsung (*personally reported*) kepada penerima `Limited Work Certificate` tersebut. Penerima `Limited Work Certificate` `wajib (shall)` memastikan sendiri bahwa mereka memahami batas-batas pekerjaan atau pengujian dan persyaratan yang ditetapkan oleh `Limited Work Certificate` sebelum memberi izin kepada mereka untuk memulai pekerjaan atau pengujian di bawah kendalinya dalam `Working Party`-nya. Personel tersebut `wajib (shall)` melaporkan kepada penerima `Limited Work Certificate` mengenai status pekerjaan atau pengujian yang menjadi tanggung jawabnya ketika selesai atau dihentikan.
+
+<!-- page 31 -->
+- **7.5.2.2.5** Apabila suatu `Limited Work Certificate` tidak disimpan secara pribadi oleh penerimanya, `Working Parties` lain dapat melaksanakan pekerjaan atau pengujian di bawah ketentuan `Limited Work Certificate` yang sudah ada asalkan syarat-syarat berikut dipenuhi:
+  - *(i)* Sebelum pekerjaan atau pengujian dimulai, penerima awal `Limited Work Certificate` `wajib (shall)` terlebih dahulu menempatkan dan mengamankan `Limited Work Certificate` beserta `Key Safe Key` (jika ada) di dalam suatu `Card Safe` selama masa kerja `Working Party`-nya;
+  - *(ii)* Sebelum pekerjaan atau pengujian dimulai, `Limited Work Certificate` beserta `Key Safe Key` (jika ada) `wajib (shall)` telah diamankan secara tambahan di dalam `Card Safe` dengan gembok milik `Nominated Supervisor` yang `wajib (shall)` tetap terpasang hingga `Limited Work Certificate` tersebut diperlukan untuk `Cancellation` atau `Suspension`. Kunci gembok `Nominated Supervisor` `wajib (shall)` disimpan dalam penjagaan aman bersama `Card Safe` oleh para `Nominated Supervisors` sepanjang seluruh rangkaian pekerjaan atau pengujian di bawah `Limited Work Certificate` tersebut;
+  - *(iii)* Setiap `Competent Person` lain yang membawahi suatu `Working Party` `wajib (shall)`, sebelum memulai pekerjaan atau pengujian, diberi instruksi secara memadai oleh `Nominated Supervisor` yang memiliki pengetahuan cukup tentang pekerjaan/pengujian yang akan dilakukan dan isi `Limited Work Certificate`. `Nominated Supervisor` `wajib (shall)` memastikan bahwa `Competent Person` tersebut membaca dan memahami `Limited Work Certificate`;
+  - *(iv)* Setiap `Competent Person` lain yang membawahi suatu `Working Party` `wajib (shall)` kemudian menandatangani pernyataan bahwa ia telah membaca dan memahami batas-batas pekerjaan atau pengujian serta
+<!-- page 32 -->
+    persyaratan yang ditetapkan oleh `Limited Work Certificate`;
+  - *(v)* Setelah pekerjaan atau pengujian oleh suatu `Working Party` selesai, `Competent Person` yang bertanggung jawab `wajib (shall)` memastikan bahwa `Working Party`-nya telah diinstruksikan menghentikan pekerjaan dan telah ditarik mundur. Ia `wajib (shall)` juga, apabila sesuai, memastikan penyingkiran seluruh perkakas, perlengkapan, dan material lepas serta pemasangan kembali seluruh pelindung (*guards*) dan pintu akses untuk bagian pekerjaan atau pengujiannya. Ia `wajib (shall)` kemudian menandatangani pernyataan bahwa tindakan-tindakan tersebut telah diselesaikan.
+
+### 7.5.2.3 Transfer (Pengalihan)
+- **7.5.2.3.1** Sebuah `Limited Work Certificate` `wajib (shall)` disimpan secara pribadi (`Personally Retained`) oleh penerimanya dalam salah satu keadaan berikut:
+  - *(i)* Apabila diterbitkan untuk pekerjaan atau pengujian yang berdekatan erat dengan, namun di luar `Safety Distance` dari, konduktor `High Voltage` terbuka;
+  - *(ii)* Apabila `Senior Authorised Person` yang mengisi Section 2 dari `Limited Work Certificate` telah menyatakan bahwa dokumen tersebut harus dialihkan di bawah `Personal Supervision` seorang `Senior Authorised Person`.
+- **7.5.2.3.2** Apabila pekerjaan atau pengujian akan dilanjutkan oleh `Competent Person` selain penerima awal, maka sebelum pekerjaan atau pengujian dilanjutkan, `Limited Work Certificate` tersebut `wajib (shall)` dialihkan kepada penerima baru dengan tata cara berikut:
+  - *(i)* Part 1 dari `Transfer Record` `wajib (shall)` diisi oleh penerima `Limited Work Certificate`, yang kemudian `wajib (shall)` menyerahkannya kepada `Nominated Supervisor` untuk disimpan dalam penjagaan aman bersama dokumen, `Keys`, dan,
+<!-- page 33 -->
+    apabila sesuai, item lain yang tercantum pada `Limited Work Certificate`;
+  - *(ii)* Apabila prosedur pengalihan akan dilaksanakan, seorang `Nominated Supervisor` `wajib (shall)` menyerahkan kepada `Competent Person` yang akan menjadi penerima baru: `Limited Work Certificate`, dokumen terkait, `Keys`, dan item yang sesuai. Seorang `Senior Authorised Person` `wajib (shall)` kemudian menunaikan tanggung jawab yang sama kepada penerima baru `Limited Work Certificate` tersebut seolah-olah `Limited Work Certificate` itu diterbitkan untuk pertama kalinya. Penerima baru `wajib (shall)` kemudian melengkapi bagiannya pada Part 3 dari `Transfer Record` di hadapan `Senior Authorised Person`;
+  - *(iii)* `Senior Authorised Person` `wajib (shall)` melengkapi bagiannya pada Part 3 dari `Transfer Record` yang mengonfirmasi `Personal Supervision` dan selesainya pengalihan.
+- **7.5.2.3.3** Dalam keadaan yang ditetapkan dalam *local management instruction*, apabila prosedur pengalihan untuk suatu `Limited Work Certificate` yang dipegang secara pribadi telah dimulai sebagaimana pada `7.5.4.3.2(i)` *[Catatan: salah ketik di dokumen asli; semestinya merujuk `7.5.2.3.2(i)`]* dan `Competent Person` yang menandatangani Part 1 dari `Transfer Record` diminta melanjutkan pekerjaan atau pengujian tersebut, `Nominated Supervisor` dapat menerbitkan ulang `Limited Work Certificate` itu. Dalam hal ini, `Nominated Supervisor` `wajib (shall)` menyerahkan kembali `Limited Work Certificate`, dokumen terkait, `Keys`, dan item yang sesuai kepada `Competent Person`, dan `Competent Person` tersebut `wajib (shall)` menandatangani Part 3 dari `Transfer Record` untuk mengambil kembali tanggung jawabnya sebagai penerima.
+- **7.5.2.3.4** Seluruh `Limited Work Certificate` lainnya yang tidak disimpan secara pribadi oleh penerimanya `hanya boleh (shall only)` dialihkan melalui prosedur penguncian yang terkait dengan `Card Safes`. Apabila perlu menangguhkan (*suspend*) pekerjaan atau pengujian di bawah
+<!-- page 34 -->
+  `Limited Work Certificate` semacam itu, `Limited Work Certificate` tersebut `wajib (shall)` dialihkan kepada `Senior Authorised Person` sesuai `7.5.4.4` *[Catatan: rujukan asli tertulis `7.5.4.4`; prosedur `Suspension` LWC ada di `7.5.2.4`]*.
+
+### 7.5.2.4 Suspension and Subsequent Reissue (Penangguhan dan Penerbitan Ulang Berikutnya)
+- **7.5.2.4.1** Apabila dipandang perlu menghentikan sementara pekerjaan atau pengujian, sebuah `Limited Work Certificate` dapat ditangguhkan (*suspended*) dengan mengalihkannya bersama seluruh dokumen, `Keys`, dan item terkait lainnya kepada seorang `Senior Authorised Person` yang akan menyimpan semuanya dalam penjagaan aman. Part 1 dan Part 2 dari `Transfer Record` `wajib (shall)` diisi oleh `Persons` yang sesuai.
+- **7.5.2.4.2** Apabila pekerjaan atau pengujian akan dilanjutkan kembali, langkah pengamanan yang mewujudkan `Safety from the System` `wajib (shall)` terlebih dahulu dikonfirmasi oleh `Senior Authorised Person` yang akan menerbitkan ulang `Limited Work Certificate` tersebut.
+- **7.5.2.4.3** `Limited Work Certificate` tersebut `wajib (shall)` kemudian dialihkan oleh `Senior Authorised Person` kepada penerimanya bersama seluruh dokumen, `Keys`, dan item terkait lainnya, serta Part 3 dari `Transfer Record` `wajib (shall)` diisi oleh `Persons` yang sesuai. `Senior Authorised Person` yang melakukan pengalihan `wajib (shall)` menunaikan tanggung jawab yang sama kepada penerima `Limited Work Certificate` seolah-olah `Limited Work Certificate` itu diterbitkan untuk pertama kalinya.
+
+### 7.5.2.5 Clearance and Cancellation (Penyelesaian dan Pembatalan)
+- **7.5.2.5.1** Apabila pekerjaan atau pengujian telah selesai atau apabila `Senior Authorised Person` meminta `Limited Work Certificate` dibatalkan, seorang `Competent Person` `wajib (shall)` menandatangani Section 5 yang mengonfirmasi bahwa seluruh personel yang bekerja atau menguji di bawah `Limited Work Certificate` telah ditarik mundur dari, dan diperingatkan untuk tidak melanjutkan pekerjaan atau pengujian pada, `Plant`
+<!-- page 35 -->
+  dan/atau `Apparatus` yang dijelaskan di Section 1, serta mensertifikasi apakah lokasi kerja telah dibersihkan dari seluruh perkakas, perlengkapan, dan material lepas dan apakah seluruh pelindung (*guards*) serta pintu akses telah dipasang kembali. `Limited Work Certificate` bersama seluruh `Keys`, dokumen, atau item lain yang diterbitkan bersamanya `wajib (shall)` diserahkan kepada `Senior Authorised Person`.
+- **7.5.2.5.2** `Senior Authorised Person` `wajib (shall)` memberi tahu `Control Person(s)` mengenai selesainya pekerjaan atau pengujian serta pembatasan apa pun untuk mengembalikan `Plant` dan/atau `Apparatus` ke kondisi operasi (*service*), kemudian membatalkan (*cancel*) `Limited Work Certificate` dengan menandatangani Section 6.
+
+---
+
+## 7.5.3 Permit to Work (`PTW`) and Permit to Work with Restoration of Motive Power (`ROMP`)
+
+### 7.5.3.1 Preparation (Penyiapan)
+*(Catatan: pada dokumen asli sub-bab ini tercetak `7.5.4.1 Preparation`.)*
+- **7.5.3.1.1** Setelah selesainya langkah pengamanan yang diambil untuk mencapai `Safety from the System` dan sebelum diterbitkannya `Permit to Work`, `Authorised Person(s)` yang bertanggung jawab `wajib (shall)` mengisi dan menandatangani catatan langkah pengamanan yang telah diambil.
+- **7.5.3.1.2** `Keys` yang sesuai `wajib (shall)` ditempatkan di dalam suatu `Key Safe` yang `wajib (shall)` dikunci (`Locked`) dengan sebuah `Key Safe Key`. Apabila langkah pengamanan dilakukan di `Locations` jarak jauh (*remote*), `Keys` yang sesuai `wajib (shall)` dikunci (`Locked`) di dalam `Key Safe` di `Locations` jarak jauh tersebut dan `Key Safe Key`-nya disimpan dalam penjagaan aman.
+- **7.5.3.1.3** `Senior Authorised Person` `wajib (shall)`, apabila sesuai, mengamankan `Key Safe` lokal menggunakan `Control Key`.
+- **7.5.3.1.4** Apabila `Senior Authorised Person` memandang perlu, sebuah laporan `wajib (shall)` dimintakan dari `Selected Person` mengenai langkah pengamanan tambahan untuk menyingkirkan atau mencegah `Danger`.
+- **7.5.3.1.5** Setiap langkah pengamanan tambahan yang harus diambil selama berlangsungnya pekerjaan untuk mempertahankan `Safety from the System` `wajib (shall)`
+<!-- page 36 -->
+  dicantumkan oleh `Senior Authorised Person` pada Section 2 dari `Permit to Work`. Hal ini `wajib (shall)` mencakup langkah pengamanan yang berasal dari laporan `Selected Person` atau dari prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (*restoration of motive power supplies*).
+- **7.5.3.1.6** `Senior Authorised Person` `wajib (shall)` melengkapi Section 1 dan Section 2 dari `Permit to Work`, dengan memperoleh rincian serta konfirmasi langkah pengamanan yang telah diambil dari `Authorised Person(s)` dan/atau `Control Person(s)` yang berwenang.
+- **7.5.3.1.7** Apabila `Drain Earths` diperlukan, jumlah `Portable Drain Earths` yang akan diterbitkan `wajib (shall)` dicatat pada Section 3 dari `Permit to Work` dan sebuah `Earthing Schedule` terkait `wajib (shall)` disediakan.
+- **7.5.3.1.8** Pada saat menandatangani Section 2 dari `Permit to Work`, `Senior Authorised Person` `wajib (shall)` menuliskan rincian pada Section 3 dokumen tersebut mengenai—apabila sesuai—`Key Safe Key`, `Selected Person's Report`, `Earthing Schedule`, serta item lain yang akan diterbitkan bersama `Permit to Work`.
+
+### 7.5.3.2 Issue and Receipt (Penerbitan dan Penerimaan)
+- **7.5.3.2.1** `Senior Authorised Person` `wajib (shall)` mencatat pada Section 3 dari `Permit to Work` jumlah dan rincian setiap bendera dan gelang identitas sirkit (`Circuit Identification` flags and wristlets) yang akan diterbitkan bersama dokumen tersebut.
+- **7.5.3.2.2** `Senior Authorised Person` `wajib (shall)` menandatangani Section 3 dari `Permit to Work` dan `wajib (shall)` menerbitkannya bersama sebuah `Key Safe Key` dari `Key Safe`, kecuali apabila `Key Safe` berada di suatu `Location` jarak jauh. Ia `wajib (shall)` pula menerbitkan item-item yang tercantum pada `Permit to Work`, termasuk—jika diperlukan—prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`).
+<!-- page 37 -->
+- **7.5.3.2.3** Apabila diterbitkan `Permit to Work` yang mengizinkan pemulihan pasokan tenaga penggerak, `Keys` yang diperlukan untuk memenuhi syarat dan ketentuan `Permit to Work` tersebut `wajib (shall)` diserahkan kepada penerima dokumen.
+- **7.5.3.2.4** Penerima `Permit to Work` `wajib (shall)` menandatangani Section 4 dokumen tersebut dan menyimpannya dalam penjagaan aman bersama item-item terkait yang diterbitkan dan tercantum pada dokumen.
+- **7.5.3.2.5** Apabila suatu `Permit to Work` diterbitkan:
+  - *(i)* pada `H.V. Apparatus`, atau
+  - *(ii)* terkait dengan pemulihan pasokan tenaga penggerak (`ROMP`), atau
+  - *(iii)* seorang `Senior Authorised Person` telah memutuskan bahwa prosedur pengalihannya `wajib (shall)` diberikan `Personal Supervision` oleh `Senior Authorised Person`,
+
+  maka penerima `Permit to Work` tersebut `wajib (shall)` menyimpan dokumen itu beserta `Key Safe Key` di bawah penguasaannya sendiri (`Personally Retained`), kecuali apabila `Key Safe` berada di `Location` jarak jauh. Selama pekerjaan di bawah `Permit to Work` berlangsung, personel tambahan dapat bekerja di bawah `Permit to Work` tersebut hanya setelah mereka menerima instruksi yang memadai dari `Nominated Supervisor`—yang memiliki pengetahuan cukup mengenai pekerjaan yang akan dilakukan dan isi `Permit to Work`—serta telah melapor secara langsung (*personally reported*) kepada penerima `Permit to Work` tersebut. Penerima `Permit to Work` `wajib (shall)` memastikan sendiri bahwa mereka memahami batas-batas pekerjaan dan persyaratan yang ditetapkan oleh `Permit to Work` sebelum memberi izin bagi mereka untuk memulai pekerjaan di bawah kendalinya dalam `Working Party`-nya. Personel tersebut `wajib (shall)` melaporkan kepada penerima `Permit to Work` mengenai status pekerjaan yang menjadi tanggung jawabnya ketika selesai atau dihentikan.
+
+<!-- page 38 -->
+- **7.5.3.2.6** Apabila suatu `Permit to Work` tidak disimpan secara pribadi oleh penerimanya (`Card Safe Retained`), `Working Parties` lain dapat bekerja di bawah ketentuan `Permit to Work` yang sudah ada asalkan syarat-syarat berikut dipenuhi:
+  - *(i)* Sebelum pekerjaan dimulai, penerima awal `Permit to Work` `wajib (shall)` terlebih dahulu menempatkan dan mengamankan `Permit to Work` beserta `Key Safe Key` di dalam suatu `Card Safe` selama masa kerja `Working Party`-nya;
+  - *(ii)* Sebelum pekerjaan dimulai, `Permit to Work` beserta `Key Safe Key` `wajib (shall)` telah diamankan secara tambahan di dalam `Card Safe` dengan gembok milik `Nominated Supervisor` yang `wajib (shall)` tetap terpasang hingga `Permit to Work` tersebut diperlukan untuk `Cancellation` atau `Suspension`. Kunci gembok `Nominated Supervisor` `wajib (shall)` disimpan dalam penjagaan aman bersama `Card Safe` oleh para `Nominated Supervisors` sepanjang seluruh rangkaian pekerjaan di bawah `Permit to Work` tersebut;
+  - *(iii)* Setiap `Competent Person` lain yang membawahi suatu `Working Party` `wajib (shall)`, sebelum memulai pekerjaan, diberi instruksi secara memadai oleh `Nominated Supervisor` yang memiliki pengetahuan cukup tentang pekerjaan yang akan dilakukan dan isi `Permit to Work`. `Nominated Supervisor` `wajib (shall)` memastikan bahwa `Competent Person` tersebut membaca dan memahami `Permit to Work`;
+  - *(iv)* Setiap `Competent Person` lain yang membawahi suatu `Working Party` `wajib (shall)` kemudian menandatangani pernyataan bahwa ia telah membaca dan memahami batas-batas pekerjaan serta persyaratan yang ditetapkan oleh `Permit to Work`;
+<!-- page 39 -->
+  - *(v)* Setelah pekerjaan oleh suatu `Working Party` selesai, `Competent Person` yang bertanggung jawab `wajib (shall)` memastikan bahwa `Working Party`-nya telah diinstruksikan menghentikan pekerjaan dan telah ditarik mundur. Ia `wajib (shall)` juga, apabila sesuai, memastikan penyingkiran seluruh perkakas, perlengkapan, dan material lepas serta pemasangan kembali seluruh pelindung dan pintu akses untuk bagian pekerjaannya. Ia `wajib (shall)` kemudian menandatangani pernyataan bahwa tindakan-tindakan tersebut telah diselesaikan.
+
+### 7.5.3.3 Transfer (Pengalihan)
+- **7.5.3.3.1** Sebuah `Permit to Work` `wajib (shall)` disimpan secara pribadi (`Personally Retained`) oleh penerimanya dalam salah satu keadaan berikut:
+  - *(i)* apabila diterbitkan untuk pekerjaan pada `H.V. Apparatus`;
+  - *(ii)* apabila melibatkan pemulihan pasokan tenaga penggerak (`ROMP`);
+  - *(iii)* apabila `Senior Authorised Person` yang mengisi Section 2 dari `Permit to Work` telah menyatakan bahwa dokumen tersebut harus dialihkan di bawah `Personal Supervision` seorang `Senior Authorised Person`.
+- **7.5.3.3.2** Apabila pekerjaan akan dilanjutkan oleh `Competent Person` selain penerima awal, maka sebelum pekerjaan dilanjutkan, `Permit to Work` tersebut `wajib (shall)` dialihkan kepada penerima baru dengan tata cara berikut:
+  - *(i)* Part 1 dari `Transfer Record` `wajib (shall)` diisi oleh penerima `Permit to Work`, yang kemudian `wajib (shall)` menyerahkannya kepada `Nominated Supervisor` untuk disimpan dalam penjagaan aman bersama dokumen, `Keys`, dan, apabila sesuai, item lain yang tercantum pada `Permit to Work`;
+<!-- page 40 -->
+  - *(ii)* Apabila prosedur pengalihan akan dilaksanakan, seorang `Nominated Supervisor` `wajib (shall)` menyerahkan kepada `Competent Person` yang akan menjadi penerima baru: `Permit to Work`, dokumen terkait, `Keys`, dan item yang sesuai. Seorang `Senior Authorised Person` `wajib (shall)` kemudian menunaikan tanggung jawab yang sama kepada penerima baru `Permit to Work` tersebut seolah-olah `Permit to Work` itu diterbitkan untuk pertama kalinya. Penerima baru `wajib (shall)` kemudian melengkapi bagiannya pada Part 3 dari `Transfer Record` di hadapan `Senior Authorised Person`;
+  - *(iii)* `Senior Authorised Person` `wajib (shall)` melengkapi bagiannya pada Part 3 dari `Transfer Record` yang mengonfirmasi `Personal Supervision` dan selesainya pengalihan.
+- **7.5.3.3.3** Dalam keadaan yang ditetapkan dalam *local management instruction*, apabila prosedur pengalihan untuk suatu `Permit to Work` yang dipegang secara pribadi telah dimulai sebagaimana pada `7.5.2.3.2(i)` *[Catatan: merujuk pola Part 1 Transfer Record seperti pada `7.5.3.3.2(i)`]* dan `Competent Person` yang menandatangani Part 1 dari `Transfer Record` diminta melanjutkan pekerjaan tersebut, `Nominated Supervisor` dapat menerbitkan ulang `Permit to Work` itu. Dalam hal ini, `Nominated Supervisor` `wajib (shall)` menyerahkan kembali `Permit to Work`, dokumen terkait, `Keys`, dan item yang sesuai kepada `Competent Person`, dan `Competent Person` tersebut `wajib (shall)` menandatangani Part 3 dari `Transfer Record` untuk mengambil kembali tanggung jawabnya sebagai penerima.
+- **7.5.3.3.4** Seluruh `Permits to Work` lainnya yang tidak dipegang secara pribadi oleh penerimanya `hanya boleh (shall only)` dialihkan melalui prosedur penguncian yang terkait dengan `Card Safes`. Apabila perlu menangguhkan pekerjaan di bawah `Permit to Work` semacam itu, `Permit to Work` tersebut `wajib (shall)` dialihkan kepada `Senior Authorised Person` sesuai `5.2.4` *[Catatan: rujukan asli tertulis `5.2.4`; prosedur `Suspension` PTW ada di `7.5.3.4`]*.
+
+<!-- page 41 -->
+### 7.5.3.4 Suspension and Subsequent Reissue (Penangguhan dan Penerbitan Ulang Berikutnya)
+- **7.5.3.4.1** Apabila dipandang perlu menghentikan sementara pekerjaan, sebuah `Permit to Work` dapat ditangguhkan dengan mengalihkannya bersama seluruh dokumen, `Keys`, dan item terkait lainnya kepada seorang `Senior Authorised Person` yang akan menyimpan semuanya dalam penjagaan aman. Part 1 dan Part 2 dari `Transfer Record` `wajib (shall)` diisi oleh `Persons` yang sesuai.
+- **7.5.3.4.2** Apabila pekerjaan akan dilanjutkan kembali, langkah pengamanan yang mewujudkan `Safety from the System` `wajib (shall)` terlebih dahulu dikonfirmasi oleh `Senior Authorised Person` yang akan menerbitkan ulang `Permit to Work` tersebut.
+- **7.5.3.4.3** `Permit to Work` tersebut `wajib (shall)` kemudian dialihkan oleh `Senior Authorised Person` kepada penerimanya bersama seluruh dokumen, `Keys`, dan item terkait lainnya, serta Part 3 dari `Transfer Record` `wajib (shall)` diisi oleh `Persons` yang sesuai. `Senior Authorised Person` yang melakukan pengalihan `wajib (shall)` menunaikan tanggung jawab yang sama kepada penerima `Permit to Work` seolah-olah `Permit to Work` itu diterbitkan untuk pertama kalinya.
+
+### 7.5.3.5 Clearance and Cancellation (Penyelesaian dan Pembatalan)
+- **7.5.3.5.1** Apabila pekerjaan telah selesai atau apabila `Senior Authorised Person` meminta suatu `Permit to Work` dibatalkan, seorang `Competent Person` `wajib (shall)` menandatangani Section 5 yang mengonfirmasi bahwa seluruh personel yang bekerja di bawah `Permit to Work` telah ditarik mundur dari, dan diperingatkan untuk tidak bekerja pada, `Plant` dan/atau `Apparatus` yang dijelaskan di Section 1, serta mensertifikasi apakah lokasi kerja telah dibersihkan dari seluruh perkakas, perlengkapan, `Drain Earths`, dan material lepas dan apakah seluruh pelindung serta pintu akses telah dipasang kembali. `Permit to Work`
+<!-- page 42 -->
+  bersama seluruh `Keys`, `Earthing Schedule`, prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`), atau laporan `Selected Person` yang terkait `wajib (shall)` diserahkan kepada `Senior Authorised Person`. Setiap bendera dan gelang `Circuit Identification` serta `Drain Earths` yang diterbitkan `wajib (shall)` dipertanggungjawabkan atau diserahkan kembali.
+- **7.5.3.5.2** `Senior Authorised Person` `wajib (shall)` memberi tahu `Control Person(s)` mengenai selesainya pekerjaan dan pembatasan apa pun untuk mengembalikan `Plant` dan/atau `Apparatus` ke kondisi operasi (*service*), kemudian membatalkan `Permit to Work` dengan menandatangani Section 6.
+- **7.5.3.5.3** Sebagai tambahan atas `7.5.2.5.1` *[Catatan: merujuk `7.5.3.5.1`]* untuk pekerjaan yang melibatkan pekerjaan internal (*internal work*) pada peralatan berikut:
+  - `All fans ID, FD, PA` (seluruh fan ID, FD, PA)
+  - `Main turbine` (turbin utama)
+  - `Gas Air Heater`
+  - `CWP internal work` (pekerjaan internal CWP)
+  - `Cooling Tower`
+
+  `wajib (shall)` ikut ditandatangani (*undersigned*) oleh `Nominated Engineer` pada Section 5 dari `Permit to Work`.
+
+---
+
+## 7.5.4 Sanction for Test (`SFT`)
+
+### 7.5.4.1 Preparation (Penyiapan)
+- **7.5.4.1.1** Setelah selesainya langkah pengamanan yang diambil untuk mencapai `Safety from the System` dan sebelum diterbitkannya `Sanction for Test`, `Competent Person` yang bertanggung jawab `wajib (shall)` mengisi dan menandatangani catatan langkah pengamanan yang telah diambil.
+- **7.5.4.1.2** `Keys` yang sesuai `wajib (shall)` ditempatkan di dalam suatu `Key Safe` yang `wajib (shall)` dikunci (`Locked`) dengan sebuah `Key Safe Key`. Apabila langkah pengamanan dilakukan di `Locations` jarak jauh, `Keys` yang sesuai `wajib (shall)` dikunci (`Locked`) di dalam `Key Safe` di `Locations` jarak jauh tersebut dan `Key Safe Key`-nya disimpan dalam penjagaan aman.
+<!-- page 43 -->
+- **7.5.4.1.3** `Senior Authorised Person` `wajib (shall)`, apabila sesuai, mengamankan `Key Safe` lokal menggunakan `Control Key`.
+- **7.5.4.1.4** Apabila `Senior Authorised Person` memandang perlu, sebuah laporan `wajib (shall)` dimintakan dari `Selected Person` mengenai langkah pengamanan tambahan untuk menyingkirkan atau mencegah `Danger`.
+- **7.5.4.1.5** Setiap langkah pengamanan tambahan yang diidentifikasi sebelum dimulainya pengujian untuk mempertahankan `Safety from the System`—termasuk yang berasal dari laporan `Selected Person`—`wajib (shall)` dicantumkan oleh `Senior Authorised Person` pada Section 2(ii) dari `Sanction for Test`.
+- **7.5.4.1.6** `Senior Authorised Person` `wajib (shall)` melengkapi Section 1 dan Section 2 dari `Sanction for Test`, dengan memperoleh rincian dan konfirmasi langkah pengamanan yang telah diambil dari `Competent Person(s)` dan/atau `Control Person(s)` yang berwenang.
+
+### 7.5.4.2 Issue and Receipt (Penerbitan dan Penerimaan)
+- **7.5.4.2.1** `Senior Authorised Person` `wajib (shall)` melengkapi Section 3 dari `Sanction for Test`.
+- **7.5.4.2.2** Apabila `Drain Earths` diperlukan, jumlah `Portable Drain Earths` yang diterbitkan `wajib (shall)` dicatat pada `Sanction for Test` dan sebuah `Earthing Schedule` terkait `wajib (shall)` disediakan.
+- **7.5.4.2.3** Jumlah setiap bendera dan gelang `Circuit Identification` yang diterbitkan `wajib (shall)` dicatat pada `Sanction for Test`.
+- **7.5.4.2.4** `Senior Authorised Person` `wajib (shall)` menandatangani Section 3 dari `Sanction for Test` dan `wajib (shall)` menerbitkannya bersama sebuah `Key Safe Key` dari `Key Safe`, kecuali apabila `Key Safe` berada di `Location` jarak jauh. Ia `wajib (shall)`, apabila sesuai, pula menerbitkan item-item yang tercantum pada `Sanction for Test`.
+- **7.5.4.2.5** Kunci-kunci yang memungkinkan pengoperasian `Plant` dan/atau `Apparatus`, pemulihan pasokan pengujian, atau perubahan terhadap
+<!-- page 44 -->
+  langkah pengamanan sebagaimana ditetapkan pada `Sanction for Test` `wajib (shall)` diserahkan kepada penerima `Sanction for Test`.
+- **7.5.4.2.6** Penerima `Sanction for Test` `wajib (shall)` menandatangani Section 4 dokumen tersebut dan menyimpannya dalam penjagaan aman bersama item-item terkait yang diterbitkan dan tercantum pada dokumen.
+
+### 7.5.4.3 Transfer (Pengalihan)
+- **7.5.4.3.1** Apabila pengujian akan dilanjutkan oleh `Competent Person` selain penerima `Sanction for Test`, dokumen tersebut dapat dialihkan kepada `Person` tersebut oleh penerima di bawah `Personal Supervision` dari `Senior Authorised Person` yang `wajib (shall)` menunaikan tanggung jawab yang sama kepada penerima baru `Sanction for Test` seolah-olah `Sanction for Test` itu diterbitkan untuk pertama kalinya; atau `Sanction for Test` tersebut `wajib (shall)` diselesaikan (*cleared*) dan dibatalkan (*cancelled*) serta diterbitkan sebuah `Sanction for Test` baru.
+- **7.5.4.3.2** Setelah penerima mengalihkan `Sanction for Test` bersama dokumen, `Keys`, dan—apabila sesuai—item-item yang tercantum pada `Sanction for Test` kepada penerima baru, Part 1 dan Part 3 dari `Transfer Record` `wajib (shall)` ditandatangani masing-masing oleh penerima lama dan penerima baru.
+- **7.5.4.3.3** `Senior Authorised Person` `wajib (shall)` melengkapi bagiannya pada Part 3 dari `Transfer Record` yang mengonfirmasi `Personal Supervision` dan selesainya pengalihan.
+
+### 7.5.4.4 Clearance and Cancellation (Penyelesaian dan Pembatalan)
+- **7.5.4.4.1** Apabila pengujian telah selesai atau apabila `Senior Authorised Person` meminta `Sanction for Test` dibatalkan, seorang `Competent Person` `wajib (shall)` menandatangani Section 5 yang mengonfirmasi bahwa seluruh personel yang menguji di bawah `Sanction for Test` telah ditarik mundur dari, dan diperingatkan untuk tidak melanjutkan pengujian pada, `Plant` dan/atau `Apparatus` yang dijelaskan di Section 1,
+<!-- page 45 -->
+  serta mensertifikasi apakah area pengujian telah dibersihkan dari seluruh perkakas, perlengkapan, `Drain Earths`, dan material lepas dan apakah seluruh pelindung serta pintu akses telah dipasang kembali. Selain itu, seluruh pengecualian (*exceptions*) terhadap kondisi `System` yang diuji dibandingkan dengan kondisinya saat penerbitan `Sanction for Test` `wajib (shall)` dirinci sepenuhnya. `Sanction for Test`, `Keys` terkait, laporan `Selected Person` (jika ada), serta `Earthing Schedule` beserta jumlah yang sesuai dari `Portable Drain Earths`, bendera dan gelang `Circuit Identification` `wajib (shall)` dikembalikan kepada `Senior Authorised Person`.
+- **7.5.4.4.2** `Senior Authorised Person` `wajib (shall)` memberi tahu `Control Person(s)` mengenai selesainya pengujian, setiap perubahan pada kondisi `System` terkait, dan pembatasan apa pun untuk mengembalikan `Plant` dan/atau `Apparatus` ke kondisi operasi, kemudian membatalkan `Sanction for Test` dengan menandatangani Section 6.
+
+---
+
+## 7.5.5 Safety Document Instructions (Ketentuan Umum Dokumen Keselamatan)
+- **7.5.5.1** Pekerjaan atau pengujian di bawah kewenangan suatu `Safety Document` `wajib (shall)` dibatasi hanya pada yang dirinci dalam dokumen tersebut, dan hanya `Safety Documents` sebagaimana didefinisikan dalam Aturan ini yang `wajib (shall)` digunakan.
+- **7.5.5.2** Sebuah `Permit to Work` `wajib (shall)` disiapkan, diterbitkan, dibatalkan, dan ditangguhkan oleh seorang `Senior Authorised Person` dan, apabila sesuai, pengalihannya `wajib (shall)` diberikan `Personal Supervision` oleh seorang `Senior Authorised Person`.
+- **7.5.5.3** Sebuah `Permit to Work` `wajib (shall)` diterima, diselesaikan (*cleared*), dan—apabila sesuai—dialihkan oleh seorang `Competent Person`.
+- **7.5.5.4** Apabila sedang berlaku suatu `Permit to Work` yang mengizinkan pemulihan pasokan tenaga penggerak (`ROMP`), `tidak boleh ada (shall not be in force)` `Safety Document` lain yang berlaku pada unit `Plant` dan/atau `H.V. Apparatus` yang sama.
+- **7.5.5.5** Sebuah `Sanction for Test` `wajib (shall)` disiapkan, diterbitkan, dibatalkan, serta pengalihannya diberikan `Personal Supervision` oleh seorang `Senior Authorised Person`.
+<!-- page 46 -->
+- **7.5.5.6** Sebuah `Sanction for Test` `wajib (shall)` diterima, diselesaikan (*cleared*), dan—apabila sesuai—dialihkan oleh seorang `Authorised Person`. *[Catatan: di pasal `7.5.4` tertulis `Competent Person`, sedangkan di pasal ringkasan `7.5.5.6` tertulis `Authorised Person`.]*
+- **7.5.5.7** Apabila sedang berlaku suatu `Sanction for Test` pada `Plant` dan/atau `H.V. Apparatus`, `tidak boleh ada (shall not be in force)` `Safety Document` lain yang berlaku pada unit `Plant` dan/atau `H.V. Apparatus` yang sama.
+- **7.5.5.8** Sebuah `Limited Work Certificate` `wajib (shall)` disiapkan, diterbitkan, dibatalkan, dan ditangguhkan oleh seorang `Senior Authorised Person` dan, apabila sesuai, pengalihannya `wajib (shall)` diberikan `Personal Supervision` oleh seorang `Senior Authorised Person`.
+- **7.5.5.9** Sebuah `Limited Work Certificate` `wajib (shall)` diterima, diselesaikan (*cleared*) oleh seorang `Competent Person`, dan—apabila sesuai—dialihkan oleh seorang `Competent Person`.
+- **7.5.5.10** Apabila selama pengalihan atau penangguhan, suatu `Safety Document` berada dalam kendali `Senior Authorised Person` yang mendapati perlunya mengakses `Key Safe` menggunakan `Key Safe Key` yang terkait dengan `Safety Document` tersebut, ia `wajib (shall)`, sebelum melakukannya, membatalkan (*cancel*) `Safety Document` tersebut.

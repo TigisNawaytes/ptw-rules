@@ -1,0 +1,149 @@
+# 7.6 Responsibilities of Person for PTW Rules Implementation (Tanggung Jawab Setiap Peran)
+
+## 7.6.1 General (Umum)
+- **7.6.1.1** Merupakan kewajiban seluruh `Persons` yang terkait dengan pekerjaan atau pengujian pada `Plant` dan `Apparatus` yang tercakup dalam Aturan ini untuk menerapkan Aturan ini dan memperhatikan dokumen wajib maupun dokumen panduan pendukungnya.
+- **7.6.1.2** Tanggung jawab yang dibebankan kepada `Persons` demi keberhasilan penerapan `PTW Rules` dapat mencakup seluruh atau hanya sebagian dari rincian pada bagian ini, bergantung pada peran masing-masing individu.
+- **7.6.1.3** *Certificate of Authorisation* atau *Nomination Certificate* tertulis yang diberikan kepada `Persons` yang termasuk dalam Part 3 dari Aturan ini `wajib (shall)` menunjukkan batas ruang lingkup perannya dalam menerapkan `PTW Rules`.
+- **7.6.1.4** `Persons` yang terlibat dalam mencapai `Safety from the System` agar pekerjaan atau pengujian dapat dimulai pada `Plant` dan `Apparatus`, serta
+<!-- page 47 -->
+  pemulihan (*restoration*) kembali ke kondisi operasi setelahnya, akan terlibat dalam bidang tanggung jawab yang terpisah dan dapat diidentifikasi dengan jelas. Secara garis besar bidang tersebut adalah:
+  - *(i) ‘Safety Co-ordination’ (Koordinasi Keselamatan):* meliputi, sebelum pekerjaan dimulai, pemberian instruksi untuk menerapkan langkah pengamanan dan, setelah pekerjaan selesai, pemberian instruksi untuk mencabut langkah pengamanan;
+  - *(ii) ‘Making Safe / Restoration of Plant and Apparatus’ (Pengamanan / Pemulihan Peralatan):* meliputi, sebelum pekerjaan dimulai, pengambilan tindakan untuk membuat `Plant` dan `Apparatus` aman dikerjakan serta menerbitkan `Safety Document`, dan setelah pekerjaan selesai serta `Safety Document` dibatalkan, pengambilan tindakan untuk mengembalikan `Plant` dan `Apparatus` beroperasi kembali;
+  - *(iii) ‘Work’ (Pelaksanaan Kerja):* meliputi penerimaan `Safety Document`, pelaksanaan pekerjaan yang diperlukan hingga selesai atau dihentikan, serta—setelah area kerja dibersihkan—penyelesaian (`Clearance`) atas `Safety Document`.
+
+---
+
+## 7.6.2 Competent Persons (`CP`)
+- **7.6.2.1** Tanggung jawab `Competent Persons` mencakup hal-hal yang dirinci di bawah ini. Mereka harus memastikan bahwa tanggung jawab ini—yang merupakan bagian dari `Safety Rules`—diterapkan.
+  - **7.6.2.1.1** `Competent Persons` `wajib (shall)` mematuhi `PTW Rules` ini saat melaksanakan pekerjaan atau pengujian, baik instruksi diterbitkan secara lisan (`Verbal`) maupun tertulis.
+  - **7.6.2.1.2** `Competent Persons` `wajib (shall)` menggunakan metode kerja yang aman, sarana akses yang aman, serta alat pelindung diri (APD/PPE) yang disediakan demi keselamatan mereka.
+  - **7.6.2.1.3** `Competent Persons`, ketika bertindak sebagai penerima (`recipients`) `Safety Documents` atau ketika membawahi `Working Parties` tambahan di bawah `Safety Documents`, `wajib (shall)`:
+<!-- page 48 -->
+    - *(i)* Memahami isi dokumen serta setiap tindakan lanjutan yang timbul dari isi dokumen tersebut. Ketentuan ini `wajib (shall)` berlaku pula untuk `Selected Person's Report`, `Earthing Schedule`, setiap instruksi atau prosedur tertulis mengenai metode pekerjaan atau pengujian, maupun prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`);
+    - *(ii)* Selama berlangsungnya pekerjaan, mematuhi—dan menginstruksikan pihak lain di bawah kendalinya untuk mematuhi—setiap syarat, instruksi, atau batas yang tercantum pada `Safety Documents`. Ketentuan ini `wajib (shall)` berlaku pula untuk `Selected Person's Report`, `Earthing Schedule`, setiap instruksi atau prosedur tertulis mengenai metode pekerjaan atau pengujian, maupun prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`);
+    - *(iii)* Apabila sesuai, menyimpan `Safety Documents` beserta dokumen dan `Keys` terkait dalam penjagaan aman serta menerapkan setiap prosedur tertulis secara benar untuk mewujudkannya;
+    - *(iv)* Saat membawahi pekerjaan atau pengujian, memberikan `Immediate Supervision`—atau sebagai alternatif, memberikan `Personal Supervision` sebagaimana ditetapkan oleh `Senior Authorised Person`. Selama berlangsungnya pekerjaan atau pengujian, memutuskan apakah pekerjaan yang semula diberi `Immediate Supervision` `wajib (shall)` ditingkatkan menjadi `Personal Supervision`, bergantung pada apakah personel yang bekerja atau menguji di bawah kendali `Competent Person` tersebut memahami syarat, instruksi, atau batas yang tercantum pada `Safety Documents`;
+<!-- page 49 -->
+    - *(v)* Memperingatkan seluruh personel secepat mungkin untuk menarik diri dan tidak bekerja pada `Plant` dan `Apparatus` terkait hingga pemberitahuan lebih lanjut apabila selama berlangsungnya pekerjaan atau pengujian muncul atau diduga muncul bahaya (*hazard*) yang dapat menimbulkan `Danger`. Situasi ini `wajib (shall)` segera dilaporkan oleh `Competent Persons` kepada `Person` yang menerbitkan `Verbal Instructions` atau `Safety Documents` tersebut, atau kepada `Senior Authorised Person` lainnya.
+  - **7.6.2.1.4** `Competent Persons` yang akan bekerja di bawah `Safety Document` yang dipegang secara pribadi oleh `Competent Person` lain `wajib (shall)` memberi tahu `Competent Person` pemegang dokumen tersebut mengenai kehadiran dan rencana pekerjaannya. `Competent Person` yang menjadi penerima `Safety Document` tersebut harus memastikan bahwa seluruh personel tambahan yang ditugaskan bekerja memahami batas-batas pekerjaan dan persyaratan `Safety Document` sebelum menerima mereka ke dalam `Working Party`-nya.
+  - **7.6.2.1.5** `Competent Persons` yang melakukan `Clearance` atas `Safety Documents` `hanya boleh (shall only)` melakukannya setelah seluruh personel yang bekerja di bawah `Verbal Instructions` atau `Safety Documents` ditarik mundur dari, dan diperingatkan untuk tidak bekerja pada, `Plant` dan `Apparatus` terkait. Apabila sesuai, mereka `wajib (shall)` memastikan bahwa seluruh perkakas, perlengkapan, dan material lepas telah disingkirkan, pelindung (*guards*) dan pintu akses telah dipasang kembali, lokasi kerja ditinggalkan dalam kondisi rapi, serta pengecualian yang sesuai telah dicatat pada bagian *clearance* dari `Verbal Instructions` atau `Safety Documents`. Mereka `wajib (shall)` pula mempertanggungjawabkan atau mengembalikan seluruh `Keys`, dokumen, dan item lain yang terkait dengan `Verbal Instructions` atau `Safety Documents`.
+  - **7.6.2.1.6** `Competent Persons`, ketika berpartisipasi dalam prosedur pengalihan (`transfer`) atau penangguhan (`suspension`) suatu `Safety Document`, `wajib (shall)` memastikan bahwa:
+<!-- page 50 -->
+    - *(i)* Seluruh personel yang bekerja di bawah `Safety Document` telah ditarik mundur dari dan diperingatkan untuk tidak bekerja pada `Plant` dan `Apparatus` terkait; seluruh `Keys`, dokumen, dan item terkait lainnya telah diserahkan atau dipertanggungjawabkan kepada `Nominated Supervisor` saat mengalihkan `Safety Document`, atau kepada `Senior Authorised Person` saat menangguhkan `Safety Document`; dan Part 1 dari `Transfer Record` telah ditandatangani;
+    - *(ii)* Sebagai penerima baru setelah penerbitan ulang `Safety Document` yang dialihkan atau ditangguhkan, penerbitan ulang tersebut dilaksanakan hanya di bawah `Personal Supervision` dari `Senior Authorised Person` dan, sebagai penerima, Part 3 dari `Transfer Record` ditandatangani;
+    - *(iii)* Apabila mengambil kembali tanggung jawab sebagai penerima menurut pasal `7.5.2.3.3` atau `7.5.4.3.3` *(lihat pula `7.5.3.3.3`)*, Part 3 dari `Transfer Record` ditandatangani.
+
+---
+
+## 7.6.3 Nominated Supervisors (`NS`)
+- **7.6.3.1** Selain tanggung jawab sebagai `Competent Persons`, `Nominated Supervisors` `wajib (shall)` memiliki tanggung jawab yang dirinci di bawah ini:
+  - **7.6.3.1.1** Sebelum menugaskan `Working Parties` bekerja, melaksanakan langkah-langkah yang diperlukan untuk mewujudkan `General Safety` di dan sekitar tempat kerja serta menginstruksikan `Competent Persons` yang membawahi `Working Parties` mengenai ketentuan `General Safety` yang harus dijaga sepanjang pekerjaan.
+  - **7.6.3.1.2** Apabila menugaskan personel tambahan untuk bekerja di bawah `Safety Document` yang disimpan secara pribadi (`Personally Retained`), menginstruksikan personel tambahan tersebut agar melapor kepada penerima `Safety Document` supaya mereka dapat bergabung ke dalam `Working Party` yang sudah ada. `Nominated Supervisor` `wajib (shall)` mencatat nama seluruh personel yang
+<!-- page 51 -->
+    diinstruksikan dengan cara ini beserta identitas `Safety Document`-nya, sesuai *local management instruction*.
+  - **7.6.3.1.3** Menyimpan dalam penjagaan aman `Safety Documents` yang dipegang secara pribadi, `Keys`, dan item terkait yang diserahkan untuk pengalihan (`transfer`), dan ketika pekerjaan harus dimulai kembali, menyerahkan `Safety Documents`, `Keys`, serta item terkait tersebut kepada `Competent Person` yang akan menjadi penerima baru dan menginstruksikan `Competent Person` tersebut melapor kepada `Senior Authorised Person` untuk melaksanakan prosedur pengalihan. Apabila `Competent Person` yang menandatangani Part 1 dari `Transfer Record` akan mengambil kembali tanggung jawabnya sebagai penerima menurut `7.5.2.3.3` atau `7.5.4.3.3`, `Nominated Supervisor` `wajib (shall)`, setelah menyerahkan kembali `Safety Document`, `Keys`, dan item terkait, memastikan bahwa `Competent Person` tersebut menandatangani Part 3 dari `Transfer Record`.
+  - **7.6.3.1.4** Sebelum pekerjaan dimulai di bawah `Safety Document` yang tidak disimpan dalam penguasaan pribadi penerimanya (`Card Safe Retained`), secara tambahan mengamankan `Card Safe` yang berisi `Safety Document` dan `Key Safe Key` tersebut dengan gembok `Nominated Supervisor`. Para `Nominated Supervisors` memiliki tanggung jawab bersama (*collective responsibility*) untuk menyimpan `Card Safes` beserta kunci gembok `Nominated Supervisor` dalam penjagaan aman.
+  - **7.6.3.1.5** Menginstruksikan `Competent Persons` yang membawahi `Working Parties` tambahan untuk bekerja di bawah `Safety Documents` yang tersimpan dalam `Card Safes`, dan memastikan bahwa setiap `Competent Person` yang membawahi `Working Party` tambahan membaca `Safety Document` terkait, menandatangani pernyataan bahwa ia memahami batas-batas pekerjaan dan persyaratan yang ditetapkan oleh `Safety Document`, serta memasang gemboknya pada `Card Safe`. `Nominated Supervisor` `wajib (shall)` mengonfirmasi penyelesaian prosedur ini
+<!-- page 52 -->
+    dengan membubuhkan paraf (*initialling*) pada entri `Competent Person` tersebut di formulir pernyataan (`Working Party Form`).
+
+---
+
+## 7.6.4 Authorised Persons (`AP`)
+- **7.6.4.1** Selain tanggung jawab sebagai `Competent Persons`, `Authorised Persons` `wajib (shall)` memiliki sebagian atau seluruh tanggung jawab berikut dalam batas-batas yang ditetapkan oleh *certificate of authorisation* mereka:
+  - **7.6.4.1.1** Ketika berperan serta dalam mencapai `Safety from the System`, melaksanakan prosedur yang ditetapkan secara benar sebelum pekerjaan dimulai. Hal ini `wajib (shall)` meliputi:
+    - *(i)* Melaksanakan instruksi `Senior Authorised Person` dalam keadaan lain untuk menerapkan langkah pengamanan, lalu melaporkan kembali dan menandatangani catatan penyelesaian tindakan tersebut (lihat Lampiran 8.7 `CPS-OPR-MP-FR-SOP-602-07 SPRS Form` *[pada formulir hal. 72 tertulis `603-07`]*);
+    - *(ii)* Memenuhi persyaratan Section 5 dari Aturan ini.
+
+---
+
+## 7.6.5 Senior Authorised Persons (`SAP`)
+- **7.6.5.1** Selain tanggung jawab sebagai `Authorised Persons`, `Senior Authorised Persons` `wajib (shall)` memiliki sebagian atau seluruh tanggung jawab berikut dalam batas-batas yang ditetapkan oleh *certificate of authorisation* mereka:
+  - **7.6.5.1.1** Melaksanakan secara benar prosedur yang ditetapkan untuk melepaskan (*releasing*) `Plant` dan `Apparatus` guna pekerjaan atau pengujian dan memastikan bahwa seluruh langkah pengamanan yang mewujudkan `Safety from the System` telah selesai. Prosedur ini `wajib (shall)` meliputi proses:
+    - *(i)* Memperoleh persetujuan (*agreement*) dari `Control Person` atas pelepasan `Plant` dan `Apparatus`;
+<!-- page 53 -->
+    - *(ii)* Mengonfirmasi melalui `Control Person` bahwa langkah pengamanan di `Locations` jarak jauh (*remote*) telah selesai;
+    - *(iii)* Memenuhi persyaratan Section 5 dari Aturan ini;
+    - *(iv)* Memeriksa bersama `Control Person(s)` untuk memastikan bahwa langkah pengamanan yang telah diambil memadai bagi pekerjaan atau pengujian yang akan dilakukan apabila suatu `Safety Document` akan diterbitkan pada `High Voltage System` dengan lebih dari satu titik pasokan `High Voltage` (tidak termasuk kemungkinan arus balik dari *instrument/metering transformers*);
+    - *(v)* Menginstruksikan `Authorised Persons` untuk melaksanakan pengoperasian yang diperlukan guna menetapkan langkah pengamanan yang mewujudkan `Safety from the System` apabila suatu `Safety Document` akan diterbitkan pada `High Voltage Apparatus` dengan hanya satu titik pasokan `High Voltage` (tidak termasuk *instrument/metering transformers*), `Low Voltage Apparatus`, atau `Plant`, serta memperoleh konfirmasi bahwa setiap instruksi telah dilaksanakan.
+  - **7.6.5.1.2** Sebelum menerbitkan `Verbal Instructions` atau `Safety Documents`, `wajib (shall)`, apabila sesuai:
+    - *(i)* Memutuskan apakah `Drain Earths` diperlukan dan, jika ya, memastikan bahwa jumlah `Portable Drain Earths` yang tepat diterbitkan bersama sebuah `Earthing Schedule`;
+    - *(ii)* Memutuskan apakah `Plant` dan `Apparatus` `wajib (shall)` dibuat `Vented`, `Purged`, dan isinya diatur ke level yang menghindari `Danger`, serta tindakan apa pun yang harus diambil untuk menahan atau membuang energi tersimpan (*stored energy*);
+<!-- page 54 -->
+    - *(iii)* Memutuskan apakah perlu memanggil `Selected Person` untuk memberikan laporan yang merinci langkah pengamanan tambahan yang harus diambil serta memutuskan tindakan untuk melaksanakan rekomendasi yang dibuat;
+    - *(iv)* Memutuskan dalam kondisi apa langkah pengamanan yang telah diterapkan boleh dilepas selama berlangsungnya pekerjaan atau pengujian dan, apabila sesuai, merinci cara pelepasan dan pemasangan kembalinya sehingga `Safety from the System` tetap terjaga;
+    - *(v)* Memastikan bahwa `Safety from the System` telah tercapai atau akan tercapai ketika seluruh persyaratan `Safety Documents` diterapkan sepenuhnya;
+    - *(vi)* Memutuskan apakah perlu menetapkan prosedur pengalihan (`transfer procedure`);
+    - *(vii)* Memeriksa bahwa isi `Safety Document` yang akan diterbitkan sudah benar dan tidak ambigu;
+    - *(viii)* Menerapkan prosedur yang diperlukan untuk memastikan bahwa langkah pengamanan yang telah ditetapkan guna mencapai `Safety from the System` tetap terjaga selama masa berlakunya `Safety Documents`;
+    - *(ix)* Menerapkan prosedur untuk menjamin penyimpanan aman (`safe custody`) suatu `Safety Document` beserta `Keys` terkait antara saat penyiapan dan penerbitan;
+    - *(x)* Memperoleh persetujuan (*agreement*) dari `Control Person(s)` atas pekerjaan atau pengujian apa pun di bawah `Limited Work Certificate` yang dapat memengaruhi `Plant` dan/atau `Apparatus` yang sedang beroperasi;
+    - *(xi)* Memutuskan apakah `Personal Supervision` diperlukan.
+
+<!-- page 55 -->
+  - **7.6.5.1.3** Saat menerbitkan (`issuing`), atau menerbitkan ulang (`reissuing`) suatu `Safety Document` setelah pengalihan atau penangguhan:
+    - *(i)* Memastikan bahwa isi `Safety Document`, `Earthing Schedule`, serta setiap `Selected Person's Report` atau prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`) yang akan diterbitkan bersama `Safety Document` telah dijelaskan sepenuhnya kepada penerima dan memastikan sendiri bahwa penerima memahami isi tersebut;
+    - *(ii)* Menerbitkan `Safety Document` bersama—apabila sesuai—`Keys`, `Selected Person's Report`, `Earthing Schedule`, `Portable Drain Earths`, prosedur tertulis yang `Approved` untuk pemulihan pasokan tenaga penggerak (`ROMP`), bendera dan gelang `Circuit Identification` yang benar, serta memutuskan apakah pekerjaan di bawah `Permit to Work` atau `Limited Work Certificate` `wajib (shall)` diberikan `Immediate Supervision` atau `Personal Supervision` oleh penerimanya.
+  - **7.6.5.1.4** Saat memberikan `Personal Supervision` atas pengalihan suatu `Safety Document`, menunaikan tanggung jawab yang sama kepada penerima baru seolah-olah `Safety Document` tersebut diterbitkan untuk pertama kalinya.
+  - **7.6.5.1.5** Apabila suatu `Safety Document` akan ditangguhkan (`suspended`):
+    - *(i)* Menerima `Safety Document` berdasarkan prosedur pengalihan (`transfer procedure`);
+    - *(ii)* Memastikan bahwa `Safety Document`, `Key Safe Key`, serta seluruh dokumen dan `Keys` terkait ditempatkan dalam penjagaan aman sedemikian rupa sehingga langkah pengamanan tetap terlindungi selama masa penangguhan.
+<!-- page 56 -->
+  - **7.6.5.1.6** Apabila pekerjaan atau pengujian akan dilanjutkan kembali dan `Safety Document` akan diterbitkan ulang setelah penangguhan:
+    - *(i)* Memeriksa dan mengonfirmasi bahwa langkah pengamanan yang tercatat bagi `Safety Document` tersebut sesuai dengan yang tercantum dan masih berlaku;
+    - *(ii)* Mengalihkan `Safety Document` kepada seorang `Competent Person`, dengan menunaikan tanggung jawab yang sama kepada penerima seolah-olah `Safety Document` itu diterbitkan untuk pertama kalinya.
+  - **7.6.5.1.7** Saat membatalkan (`cancelling`) `Verbal Instructions` atau `Safety Documents`:
+    - *(i)* Memastikan sendiri bahwa persyaratan bagian *clearance* pada `Verbal Instructions` atau `Safety Documents` telah dilaksanakan dengan benar;
+    - *(ii)* Memeriksa bahwa seluruh item yang diterbitkan bersama `Safety Documents` telah dikembalikan atau dipertanggungjawabkan;
+    - *(iii)* Memastikan sendiri kondisi operasional `Plant` dan `Apparatus`;
+    - *(iv)* Memberi tahu `Control Person` mengenai selesainya pekerjaan atau pengujian, rincian pembatasan apa pun untuk mengembalikan `Plant` dan/atau `Apparatus` ke kondisi operasi, dan—dalam hal `Sanction for Test`—setiap perubahan pada kondisi `System` terkait.
+  - **7.6.5.1.8** Apabila cara mencapai `Safety from the System` adalah dengan membatasi pekerjaan, pengujian, atau area pelaksanaannya, memutuskan untuk menerbitkan `Limited Work Certificate` dalam situasi di mana `Verbal Instructions` mungkin tidak memadai.
+  - **7.6.5.1.9** Apabila pekerjaan atau pengujian akan dilakukan di luar `Safety Distance` dari konduktor `High Voltage` terbuka, memutuskan apakah perlu
+<!-- page 57 -->
+    menerbitkan `Limited Work Certificate` karena kedekatan jaraknya dengan batas `Safety Distance`.
+  - **7.6.5.1.10** Untuk pekerjaan atau pengujian pada `L.V. Apparatus`, menentukan apakah hal tersebut harus dilaksanakan sesuai `normal routine instructions`, oleh `Competent Person` di bawah `Verbal Instruction`, di bawah suatu `Safety Document`, atau di bawah `Personal Supervision`.
+  - **7.6.5.1.11** Memutuskan—dalam hal yang tidak ditetapkan lain—kategori `Person` yang `wajib (shall)` memberikan `Personal Supervision` pada situasi yang memerlukannya.
+
+---
+
+## 7.6.6 Control Person
+- **7.6.6.1** Tanggung jawab `Control Persons` dalam lingkup operasinya yang timbul dari penerapan `PTW Rules` ini adalah sebagai berikut:
+  - **7.6.6.1.1** Melaksanakan fungsi-fungsi berikut sebagaimana mestinya untuk `Location` di dalam area geografis yang ditetapkan oleh batas kendali (*control boundary*) sesuai *local management instructions*.
+  - **7.6.6.1.2** Menyetujui pelepasan (*release*) `Plant` dan `Apparatus` untuk keperluan pekerjaan atau pengujian.
+  - **7.6.6.1.3** Apabila suatu `Safety Document` akan diterbitkan untuk pekerjaan atau pengujian pada `High Voltage System` dengan lebih dari satu titik pasokan `High Voltage` (tidak termasuk kemungkinan arus balik dari *instrument/metering transformers*) dan zona `Isolated` berada di dalam batas kendali `Location`, melaksanakan prosedur yang ditetapkan untuk mencapai `Safety from the System`. Prosedur ini `wajib (shall)` meliputi proses:
+    - *(i)* Menginstruksikan `Authorised Persons` untuk melaksanakan pengoperasian yang diperlukan guna menetapkan langkah pengamanan yang mewujudkan `Safety from the System` dan memperoleh konfirmasi bahwa setiap instruksi telah dilaksanakan;
+<!-- page 58 -->
+    - *(ii)* Memeriksa bersama `Senior Authorised Person` untuk memastikan bahwa langkah pengamanan yang telah diambil memadai bagi pekerjaan yang akan dilakukan dan menandatangani catatan konfirmasi ini.
+  - **7.6.6.1.4** Menyetujui pekerjaan atau pengujian di bawah `Limited Work Certificate` yang dapat memengaruhi `Plant` dan/atau `Apparatus` yang sedang beroperasi.
+  - **7.6.6.1.5** Mengakui/menerima pemberitahuan selesainya pekerjaan atau pengujian di bawah suatu `Safety Document`, rincian pembatasan apa pun untuk mengembalikan `Plant` dan/atau `Apparatus` ke kondisi operasi, dan—dalam hal `Sanction for Test`—setiap perubahan pada kondisi `System` terkait.
+  - **7.6.6.1.6** Menjalankan peran sebagai *Safety Co-ordinator* pada antarmuka (*interface*) dengan Perusahaan Listrik Negara (**PLN** / *National Grid Company*). Hal ini `wajib (shall)` meliputi proses:
+    - *(i)* Berkonsultasi dengan petugas PLN yang menjalankan peran sebagai *PLN Safety Co-ordinator* untuk menyepakati, menginisiasi, dan mencatat tindakan yang diperlukan guna menetapkan dan menjaga langkah pengamanan pada `Plant` dan `Apparatus` yang saling terhubung melintasi batas kendali (*control boundary*);
+    - *(ii)* Menginstruksikan `Authorised Persons` untuk melaksanakan pengoperasian yang diperlukan guna menetapkan langkah pengamanan di dalam batas kendali CPS yang mewujudkan `Safety from the System` dan memperoleh konfirmasi bahwa setiap instruksi telah dilaksanakan;
+    - *(iii)* Menjalankan prosedur yang disepakati untuk mencatat langkah pengamanan antar-sistem (*inter-system safety precautions*);
+    - *(iv)* Memeriksa bersama `Senior Authorised Person`, apabila suatu `Safety Document` akan diterbitkan di dalam batas kendali CPS, untuk memastikan bahwa langkah
+<!-- page 59 -->
+      pengamanan yang telah diambil memadai bagi pekerjaan yang akan dilakukan dan menandatangani catatan konfirmasi ini;
+    - *(v)* Memeriksa ketepatan `Circuit Identification` sebagaimana dilaporkan dari `Locations` jarak jauh;
+    - *(vi)* Memeriksa bersama petugas PLN bahwa isi `Safety Document` yang akan diterbitkan oleh PLN di dalam batas kendali CPS mendefinisikan secara benar `Plant` dan `Apparatus` yang akan dilepaskan untuk pekerjaan atau pengujian beserta langkah pengamanan yang telah diambil;
+    - *(vii)* Memberikan `Consent` atas penerbitan `Safety Documents` oleh PLN pada `Plant` dan/atau `Apparatus` milik CPS dan mencatat rincian `Safety Documents` tersebut.
+  - **7.6.6.1.7** Mengoordinasi aktivitas keselamatan melintasi batas kepemilikan, pemeliharaan, dan tanggung jawab keselamatan selain pada antarmuka PLN guna mencapai standar keselamatan yang ditetapkan oleh `PTW Rules` ini sesuai prosedur yang disepakati secara lokal.
+
+---
+
+## 7.6.7 Selected Persons
+- **7.6.7.1** Seorang `Selected Person` bertanggung jawab menggunakan pengetahuan teknis dan pengalamannya yang sesuai untuk menyusun laporan serta rekomendasi guna mengatasi bahaya (*hazards*) yang dapat menghalangi pelaksanaan pekerjaan atau pengujian secara aman pada `Plant` dan `Apparatus` yang secara sistem sebenarnya telah dibuat aman (*otherwise been made safe*).
+- **7.6.7.2** Apabila, sebelum diterbitkannya suatu `Safety Document` atau selama berlangsungnya pekerjaan, dinilai perlu melakukan pemeriksaan bahaya pada `Plant` dan `Apparatus` atau area kerja, `Selected Person` `wajib (shall)` melaksanakan pengujian dan pemeriksaan apa pun yang dipandangnya perlu. Laporan tertulis `wajib (shall)` disiapkan oleh `Selected Person` yang akan bertanggung jawab memastikan
+<!-- page 60 -->
+  bahwa rekomendasinya, apabila diterapkan, akan menjamin kondisi kerja yang aman terkait bahaya tersebut.
+
+---
+
+## 7.6.8 Nominated Engineer (`NE`)
+- **7.6.8.1** Selain tanggung jawab sebagai `Nominated Supervisors`, `Nominated Engineer` `wajib (shall)` memiliki tanggung jawab yang dirinci di bawah ini:
+  - **7.6.8.1.1** Sebelum menugaskan `Working Parties` bekerja, melaksanakan langkah-langkah yang diperlukan untuk mewujudkan `General Safety` bersama `Nominated Supervisor` di dan sekitar tempat kerja serta menginstruksikan `Competent Persons` yang membawahi `Working Parties` mengenai ketentuan `General Safety` yang harus dijaga sepanjang pekerjaan.
+  - **7.6.8.1.2** Apabila menugaskan personel tambahan untuk bekerja di bawah `Safety Document` yang disimpan secara pribadi (`Personally Retained`), menginstruksikan personel tambahan tersebut agar melapor kepada penerima `Safety Document` supaya mereka dapat bergabung ke dalam `Working Party` yang sudah ada. `Nominated Engineer` atau `Nominated Supervisor` `wajib (shall)` mencatat nama seluruh personel yang diinstruksikan dengan cara ini beserta identitas `Safety Document`-nya, sesuai *local management instruction*.
+  - **7.6.8.1.3** Menyimpan dalam penjagaan aman `Safety Documents` yang dipegang secara pribadi, `Keys`, dan item terkait yang diserahkan untuk pengalihan (`transfer`), dan ketika pekerjaan harus dimulai kembali, menyerahkan `Safety Documents`, `Keys`, serta item terkait tersebut kepada `Competent Person` yang akan menjadi penerima baru dan menginstruksikan `Competent Person` tersebut melapor kepada `Senior Authorised Person` untuk melaksanakan prosedur pengalihan. Apabila `Competent Person` yang menandatangani Part 1 dari `Transfer Record` akan mengambil kembali tanggung jawabnya sebagai penerima menurut `7.5.2.3.3` atau `7.5.4.3.3`, `Nominated Engineer` atau `Nominated Supervisor` `wajib (shall)`, setelah menyerahkan kembali `Safety
+<!-- page 61 -->
+    Document`, `Keys`, dan item terkait, memastikan bahwa `Competent Person` tersebut menandatangani Part 3 dari `Transfer Record`.
+  - **7.6.8.1.4** `Nominated Engineer` atau `Nominated Supervisor` dapat menginstruksikan `Competent Persons` yang membawahi `Working Parties` tambahan untuk bekerja di bawah `Safety Documents` yang tersimpan dalam `Card Safes`, dan memastikan bahwa setiap `Competent Person` yang membawahi `Working Party` tambahan membaca `Safety Document` terkait, menandatangani pernyataan bahwa ia memahami batas-batas pekerjaan dan persyaratan yang ditetapkan oleh `Safety Document`, serta memasang gemboknya pada `Card Safe`. `Nominated Supervisor` `wajib (shall)` mengonfirmasi penyelesaian prosedur ini dengan membubuhkan paraf pada entri `Competent Person` tersebut di formulir pernyataan (lihat Lampiran `CPS-OPR-MP-FR-SOP-602-05 Working Party Form`).
+  - **7.6.8.1.5** Apabila pekerjaan selesai, `Nominated Engineer` harus menandatangani kolom `Clearance` bersama `Competent Person`, untuk memastikan tidak ada seorang pun yang masih tertinggal di dalam dan seluruh perkakas terkait pekerjaan telah ditarik keluar.
